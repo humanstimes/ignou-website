@@ -1,0 +1,6410 @@
+[
+  {
+    "code": "BAG",
+    "title": "Bachelor of Arts (General) - CBCS",
+    "assignments_count": 296,
+    "subjects_count": 134,
+    "sample_subjects": [
+      "BAALS-135",
+      "BABG-171",
+      "BANC-131",
+      "BANC-133",
+      "BANC-134",
+      "BANE-145",
+      "BANE-146",
+      "BANS-184",
+      "BECC-131",
+      "BECC-132",
+      "BECC-133",
+      "BECC-134",
+      "BECE-145",
+      "BECE-146",
+      "BECS-184"
+    ]
+  },
+  {
+    "code": "BDP",
+    "title": "Bachelor Degree Programme (BDP)",
+    "assignments_count": 172,
+    "subjects_count": 80,
+    "sample_subjects": [
+      "AED-1",
+      "AFW-1",
+      "AOR-01",
+      "ASP-01",
+      "AST-01",
+      "BCOA-001",
+      "BECE-002",
+      "BECE-107",
+      "BEGA-001",
+      "BEGE-101",
+      "BEGE-102",
+      "BEGE-103",
+      "BEGE-104",
+      "BEGE-105",
+      "BEGE-106"
+    ]
+  },
+  {
+    "code": "BAM",
+    "title": "Bachelor of Arts (Multidisciplinary) - FYUP",
+    "assignments_count": 163,
+    "subjects_count": 68,
+    "sample_subjects": [
+      "BABG-171",
+      "BANC-131",
+      "BANC-132",
+      "BANC-133",
+      "BANC-134",
+      "BANE-145",
+      "BANE-146",
+      "BANM-163",
+      "BANS-183",
+      "BANS-184",
+      "BECC-133",
+      "BECS-184",
+      "BEDSV-101",
+      "BEGAE-182",
+      "BEGC-133"
+    ]
+  },
+  {
+    "code": "MBA",
+    "title": "Master of Business Administration (MBA)",
+    "assignments_count": 116,
+    "subjects_count": 56,
+    "sample_subjects": [
+      "MMPB-005",
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014"
+    ]
+  },
+  {
+    "code": "MBAOL",
+    "title": "Master of Business Administration (Online)",
+    "assignments_count": 116,
+    "subjects_count": 56,
+    "sample_subjects": [
+      "MMPB-005",
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014"
+    ]
+  },
+  {
+    "code": "BAAPS",
+    "title": "IGNOU BAAPS Programme",
+    "assignments_count": 111,
+    "subjects_count": 50,
+    "sample_subjects": [
+      "BECC-131",
+      "BECC-132",
+      "BECC-133",
+      "BECC-134",
+      "BEGAE-182",
+      "BEGC-131",
+      "BEGC-132",
+      "BEGC-133",
+      "BEGC-134",
+      "BESC-131",
+      "BESC-132",
+      "BESC-133",
+      "BESC-134",
+      "BEVAE-181",
+      "BHDAE-182"
+    ]
+  },
+  {
+    "code": "BAFPY",
+    "title": "IGNOU BAFPY Programme",
+    "assignments_count": 93,
+    "subjects_count": 24,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BPYC-101",
+      "BPYC-102",
+      "BPYC-103",
+      "BPYC-104",
+      "BPYC-105",
+      "BPYC-106",
+      "BPYC-107"
+    ]
+  },
+  {
+    "code": "BSCG",
+    "title": "Bachelor of Science (General)",
+    "assignments_count": 93,
+    "subjects_count": 46,
+    "sample_subjects": [
+      "BBYCT-131",
+      "BBYCT-133",
+      "BBYCT-135",
+      "BBYCT-137",
+      "BBYET-141",
+      "BBYET-143",
+      "BCHCT-131",
+      "BCHCT-133",
+      "BCHCT-135",
+      "BCHCT-137",
+      "BCHET-141",
+      "BCHET-147",
+      "BCHET-149",
+      "BCHS-183",
+      "BEVAE-181"
+    ]
+  },
+  {
+    "code": "BAPAH",
+    "title": "BA (Honours) Public Administration",
+    "assignments_count": 89,
+    "subjects_count": 31,
+    "sample_subjects": [
+      "BAPC-103",
+      "BAPC-105",
+      "BAPC-106",
+      "BAPC-108",
+      "BAPC-109",
+      "BAPC-111",
+      "BPAC-101",
+      "BPAC-102",
+      "BPAC-103",
+      "BPAC-104",
+      "BPAC-105",
+      "BPAC-106",
+      "BPAC-107",
+      "BPAC-108",
+      "BPAC-109"
+    ]
+  },
+  {
+    "code": "MP",
+    "title": "IGNOU MP Programme",
+    "assignments_count": 87,
+    "subjects_count": 60,
+    "sample_subjects": [
+      "MFP-1",
+      "MFP-2",
+      "MFP-3",
+      "MFP-4",
+      "MFP-5",
+      "MS-01",
+      "MS-02",
+      "MS-03",
+      "MS-04",
+      "MS-05",
+      "MS-06",
+      "MS-07",
+      "MS-08",
+      "MS-09",
+      "MS-10"
+    ]
+  },
+  {
+    "code": "BAFPA",
+    "title": "IGNOU BAFPA Programme",
+    "assignments_count": 85,
+    "subjects_count": 27,
+    "sample_subjects": [
+      "BANM-163",
+      "BAPC-103",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPAC-101",
+      "BPAC-102",
+      "BPAC-104",
+      "BPAC-108",
+      "BPAC-109",
+      "BPAC-110",
+      "BPAC-112",
+      "BPAC-133",
+      "BPAE-141",
+      "BPAE-142",
+      "BPAE-144"
+    ]
+  },
+  {
+    "code": "BSCM",
+    "title": "Bachelor of Science (Multidisciplinary)",
+    "assignments_count": 82,
+    "subjects_count": 39,
+    "sample_subjects": [
+      "BANM-163",
+      "BBYCT-131",
+      "BBYCT-133",
+      "BBYCT-135",
+      "BBYCT-137",
+      "BCHCT-131",
+      "BCHCT-133",
+      "BCHCT-135",
+      "BCHCT-137",
+      "BCHET-147",
+      "BCHS-183",
+      "BEDSV-101",
+      "BGGCT-131",
+      "BGGCT-132",
+      "BGGCT-133"
+    ]
+  },
+  {
+    "code": "BAFSK",
+    "title": "IGNOU BAFSK Programme",
+    "assignments_count": 81,
+    "subjects_count": 37,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSKAE-181",
+      "BSKAE-182",
+      "BSKC-101",
+      "BSKC-103",
+      "BSKC-104",
+      "BSKC-106",
+      "BSKC-107"
+    ]
+  },
+  {
+    "code": "BSCANH",
+    "title": "B.Sc (Honours) Anthropology",
+    "assignments_count": 81,
+    "subjects_count": 21,
+    "sample_subjects": [
+      "BANC-101",
+      "BANC-102",
+      "BANC-103",
+      "BANC-104",
+      "BANC-105",
+      "BANC-106",
+      "BANC-107",
+      "BANC-108",
+      "BANC-109",
+      "BANC-110",
+      "BANC-111",
+      "BANC-112",
+      "BANC-113",
+      "BANC-114",
+      "BANE-141"
+    ]
+  },
+  {
+    "code": "MAEDU",
+    "title": "Master of Arts (Education)",
+    "assignments_count": 81,
+    "subjects_count": 36,
+    "sample_subjects": [
+      "MAE-001",
+      "MAE-002",
+      "MAE-003",
+      "MAE-004",
+      "MES-011",
+      "MES-012",
+      "MES-013",
+      "MES-014",
+      "MES-015",
+      "MES-016",
+      "MES-031",
+      "MES-032",
+      "MES-033",
+      "MES-034",
+      "MES-041"
+    ]
+  },
+  {
+    "code": "MAEC",
+    "title": "Master of Arts (Economics - NEP)",
+    "assignments_count": 75,
+    "subjects_count": 21,
+    "sample_subjects": [
+      "MCS-224",
+      "MCS-226",
+      "MEC-101",
+      "MEC-102",
+      "MEC-104",
+      "MEC-106",
+      "MEC-107",
+      "MEC-109",
+      "MEC-110",
+      "MEC-203",
+      "MEC-205",
+      "MECE-101",
+      "MECE-102",
+      "MECE-103",
+      "MECE-104"
+    ]
+  },
+  {
+    "code": "BCAOL",
+    "title": "Bachelor of Computer Applications (Online)",
+    "assignments_count": 72,
+    "subjects_count": 39,
+    "sample_subjects": [
+      "BCS-011",
+      "BCS-012",
+      "BCS-031",
+      "BCS-040",
+      "BCS-041",
+      "BCS-042",
+      "BCS-051",
+      "BCS-052",
+      "BCS-053",
+      "BCS-054",
+      "BCS-055",
+      "BCS-062",
+      "BCSL-013",
+      "BCSL-021",
+      "BCSL-022"
+    ]
+  },
+  {
+    "code": "BAHIH",
+    "title": "BA (Honours) History",
+    "assignments_count": 69,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "BHIC-101",
+      "BHIC-102",
+      "BHIC-103",
+      "BHIC-104",
+      "BHIC-105",
+      "BHIC-106",
+      "BHIC-107",
+      "BHIC-108",
+      "BHIC-109",
+      "BHIC-110",
+      "BHIC-111",
+      "BHIC-112",
+      "BHIC-113",
+      "BHIC-114",
+      "BHIE-141"
+    ]
+  },
+  {
+    "code": "BAG(CBCS)",
+    "title": "IGNOU BAG(CBCS) Programme",
+    "assignments_count": 66,
+    "subjects_count": 45,
+    "sample_subjects": [
+      "BAALA-135",
+      "BBGLA-135",
+      "BBHLA-135",
+      "BEGC-133",
+      "BEGE-142",
+      "BEGG-173",
+      "BEGLA-136",
+      "BGULA-135",
+      "BHDC-103",
+      "BHDC-106",
+      "BHDC-107",
+      "BHDC-110",
+      "BHDC-112",
+      "BHDC-113",
+      "BHDC-114"
+    ]
+  },
+  {
+    "code": "BASKH",
+    "title": "IGNOU BASKH Programme",
+    "assignments_count": 65,
+    "subjects_count": 31,
+    "sample_subjects": [
+      "BSKAE-181",
+      "BSKAE-182",
+      "BSKC-101",
+      "BSKC-102",
+      "BSKC-103",
+      "BSKC-104",
+      "BSKC-105",
+      "BSKC-106",
+      "BSKC-107",
+      "BSKC-108",
+      "BSKC-109",
+      "BSKC-110",
+      "BSKC-111",
+      "BSKC-112",
+      "BSKC-113"
+    ]
+  },
+  {
+    "code": "MSW",
+    "title": "Master of Social Work (MSW)",
+    "assignments_count": 64,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MSW-001",
+      "MSW-002",
+      "MSW-003",
+      "MSW-004",
+      "MSW-005",
+      "MSW-006",
+      "MSW-007",
+      "MSW-008",
+      "MSW-009",
+      "MSW-017",
+      "MSW-032",
+      "MSWE-001",
+      "MSWE-002",
+      "MSWE-003",
+      "MSWE-007"
+    ]
+  },
+  {
+    "code": "BAFPS",
+    "title": "IGNOU BAFPS Programme",
+    "assignments_count": 63,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BPSC-102",
+      "BPSC-104",
+      "BPSC-105",
+      "BPSC-109",
+      "BPSC-132",
+      "BPSC-133",
+      "BPSE-143"
+    ]
+  },
+  {
+    "code": "BAPSH",
+    "title": "BA (Honours) Political Science",
+    "assignments_count": 61,
+    "subjects_count": 21,
+    "sample_subjects": [
+      "BPSC-101",
+      "BPSC-102",
+      "BPSC-103",
+      "BPSC-104",
+      "BPSC-105",
+      "BPSC-107",
+      "BPSC-109",
+      "BPSC-110",
+      "BPSC-111",
+      "BPSC-112",
+      "BPSC-113",
+      "BPSC-114",
+      "BPSC-131",
+      "BPSC-132",
+      "BPSC-133"
+    ]
+  },
+  {
+    "code": "MAHI",
+    "title": "Master of Arts (History - NEP)",
+    "assignments_count": 61,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "MHI-04",
+      "MHI-06",
+      "MHI-1",
+      "MHI-101",
+      "MHI-102",
+      "MHI-103",
+      "MHI-104",
+      "MHI-105",
+      "MHI-106",
+      "MHI-107",
+      "MHI-108",
+      "MHI-109",
+      "MHI-110",
+      "MHI-111",
+      "MHI-2"
+    ]
+  },
+  {
+    "code": "MBAOM",
+    "title": "MBA (Operations Management)",
+    "assignments_count": 61,
+    "subjects_count": 27,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPC-015"
+    ]
+  },
+  {
+    "code": "BASOH",
+    "title": "BA (Honours) Sociology",
+    "assignments_count": 60,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BSOC-101",
+      "BSOC-102",
+      "BSOC-103",
+      "BSOC-104",
+      "BSOC-105",
+      "BSOC-106",
+      "BSOC-107",
+      "BSOC-108",
+      "BSOC-109",
+      "BSOC-110",
+      "BSOC-111",
+      "BSOC-112",
+      "BSOC-113",
+      "BSOC-114",
+      "BSOC-133"
+    ]
+  },
+  {
+    "code": "BBA",
+    "title": "Bachelor of Business Administration",
+    "assignments_count": 60,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOC-132",
+      "BCOC-133",
+      "BCOE-141",
+      "BCOE-142",
+      "BCOE-143",
+      "BCOE-144",
+      "BCOG-171",
+      "BCOS-183",
+      "BCOS-184",
+      "BCOS-185",
+      "BCOS-186",
+      "BEGLA-136",
+      "BEVAE-181",
+      "BMP-001"
+    ]
+  },
+  {
+    "code": "BCOMF",
+    "title": "Bachelor of Commerce (FYUP)",
+    "assignments_count": 60,
+    "subjects_count": 29,
+    "sample_subjects": [
+      "BANM-163",
+      "BCOC-131",
+      "BCOC-132",
+      "BCOC-133",
+      "BCOC-134",
+      "BCOC-135",
+      "BCOC-136",
+      "BCOC-137",
+      "BCOC-138",
+      "BCOE-141",
+      "BCOE-142",
+      "BCOS-183",
+      "BCOS-184",
+      "BCOS-185",
+      "BCOS-186"
+    ]
+  },
+  {
+    "code": "MAGD",
+    "title": "IGNOU MAGD Programme",
+    "assignments_count": 59,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "MGS-001",
+      "MGS-2",
+      "MGS-3",
+      "MGS-4",
+      "MGS-5",
+      "MGSE-001",
+      "MGSE-002",
+      "MGSE-003",
+      "MGSE-004",
+      "MGSE-006",
+      "MGSE-007",
+      "MGSE-009",
+      "MGSE-010",
+      "MGSE-013",
+      "MGSE-020"
+    ]
+  },
+  {
+    "code": "MBAFM",
+    "title": "MBA (Financial Management)",
+    "assignments_count": 58,
+    "subjects_count": 29,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPC-015"
+    ]
+  },
+  {
+    "code": "BAEGH",
+    "title": "BA (Honours) English",
+    "assignments_count": 57,
+    "subjects_count": 22,
+    "sample_subjects": [
+      "BEGAE-182",
+      "BEGC-101",
+      "BEGC-102",
+      "BEGC-103",
+      "BEGC-104",
+      "BEGC-105",
+      "BEGC-106",
+      "BEGC-107",
+      "BEGC-108",
+      "BEGC-109",
+      "BEGC-110",
+      "BEGC-111",
+      "BEGC-112",
+      "BEGC-113",
+      "BEGC-114"
+    ]
+  },
+  {
+    "code": "BAFHI",
+    "title": "IGNOU BAFHI Programme",
+    "assignments_count": 56,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BHIC-105",
+      "BHIC-107",
+      "BHIC-110",
+      "BHIC-112",
+      "BHIE-144",
+      "BHIM-161",
+      "BHIM-162",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163"
+    ]
+  },
+  {
+    "code": "MBAHM",
+    "title": "MBA (Human Resource Management)",
+    "assignments_count": 56,
+    "subjects_count": 27,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPC-015"
+    ]
+  },
+  {
+    "code": "BAFPC",
+    "title": "IGNOU BAFPC Programme",
+    "assignments_count": 55,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-105",
+      "BPCC-107",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCC-132",
+      "BPCE-142",
+      "BPCG-171",
+      "BPCM-161",
+      "BPCM-162",
+      "BPCM-163",
+      "BSTM-161"
+    ]
+  },
+  {
+    "code": "MBALS",
+    "title": "IGNOU MBALS Programme",
+    "assignments_count": 55,
+    "subjects_count": 26,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPC-015"
+    ]
+  },
+  {
+    "code": "MBAMM",
+    "title": "MBA (Marketing Management)",
+    "assignments_count": 55,
+    "subjects_count": 28,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPC-015"
+    ]
+  },
+  {
+    "code": "BCA_NEW",
+    "title": "Bachelor of Computer Applications (BCA New)",
+    "assignments_count": 54,
+    "subjects_count": 28,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOS-184",
+      "BCS-012",
+      "BCS-040",
+      "BCS-041",
+      "BCS-042",
+      "BCS-053",
+      "BCS-111",
+      "BCS-131",
+      "BCS-151",
+      "BCSL-013",
+      "BCSL-135",
+      "BCSL-146",
+      "BCSL-147",
+      "BCSL-159"
+    ]
+  },
+  {
+    "code": "MBF",
+    "title": "Master of Business Administration (Banking & Finance)",
+    "assignments_count": 53,
+    "subjects_count": 28,
+    "sample_subjects": [
+      "MMPB-001",
+      "MMPB-002",
+      "MMPB-003",
+      "MMPB-004",
+      "MMPB-005",
+      "MMPB-006",
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009"
+    ]
+  },
+  {
+    "code": "BAFUD",
+    "title": "IGNOU BAFUD Programme",
+    "assignments_count": 52,
+    "subjects_count": 26,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BUDAE-181",
+      "BUDAE-182",
+      "BUDAE-183",
+      "BUDC-101",
+      "BUDC-102"
+    ]
+  },
+  {
+    "code": "MSCIS",
+    "title": "IGNOU MSCIS Programme",
+    "assignments_count": 51,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "MCS-226",
+      "MSE-024",
+      "MSE-029",
+      "MSE-030",
+      "MSE-031",
+      "MSE-033",
+      "MSE-034",
+      "MSE-035",
+      "MSE-036",
+      "MSEI-021",
+      "MSEI-022",
+      "MSEI-023",
+      "MSEI-025",
+      "MSEI-026",
+      "MSEI-027"
+    ]
+  },
+  {
+    "code": "BAFJDM",
+    "title": "IGNOU BAFJDM Programme",
+    "assignments_count": 49,
+    "subjects_count": 32,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BNM-021",
+      "BNM-022",
+      "BNM-023",
+      "BNM-024",
+      "BNM-025",
+      "BNM-026",
+      "BNM-027",
+      "BNM-028",
+      "BNM-029",
+      "BNM-030",
+      "BNM-031",
+      "BNM-032"
+    ]
+  },
+  {
+    "code": "BAPCH",
+    "title": "BA (Honours) Psychology",
+    "assignments_count": 49,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "BPCC-101",
+      "BPCC-102",
+      "BPCC-103",
+      "BPCC-104",
+      "BPCC-106",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCC-111",
+      "BPCC-112",
+      "BPCC-113",
+      "BPCC-114",
+      "BPCE-141",
+      "BPCE-142",
+      "BPCE-143"
+    ]
+  },
+  {
+    "code": "BBARIL",
+    "title": "BBA (Retailing)",
+    "assignments_count": 49,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "BCOE-141",
+      "BCOS-184",
+      "BCOS-185",
+      "BEVAE-181",
+      "BRL-101",
+      "BRL-102",
+      "BRL-103",
+      "BRL-104",
+      "BRL-105",
+      "BRL-107",
+      "BRL-108",
+      "BRL-109",
+      "BRL-110",
+      "BRL-111",
+      "BRL-112"
+    ]
+  },
+  {
+    "code": "BFSW",
+    "title": "IGNOU BFSW Programme",
+    "assignments_count": 49,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BSW-121",
+      "BSW-123",
+      "BSW-124",
+      "BSW-125",
+      "BSW-127"
+    ]
+  },
+  {
+    "code": "MCA_NEW",
+    "title": "Master of Computer Applications (MCA New)",
+    "assignments_count": 49,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "MCS-201",
+      "MCS-208",
+      "MCS-211",
+      "MCS-212",
+      "MCS-213",
+      "MCS-214",
+      "MCS-215",
+      "MCS-218",
+      "MCS-219",
+      "MCS-220",
+      "MCS-221",
+      "MCS-224",
+      "MCS-225",
+      "MCS-226",
+      "MCS-227"
+    ]
+  },
+  {
+    "code": "BSC",
+    "title": "IGNOU BSC Programme",
+    "assignments_count": 48,
+    "subjects_count": 24,
+    "sample_subjects": [
+      "AHE-001",
+      "APM-001",
+      "BPHE-101/PHE-01",
+      "BPHE-104/PHE-04",
+      "BPHE-106/PHE-06",
+      "LSE-01",
+      "LSE-02",
+      "LSE-03",
+      "LSE-05",
+      "LSE-06",
+      "LSE-07",
+      "LSE-09",
+      "LSE-10",
+      "LSE-12",
+      "LSE-13"
+    ]
+  },
+  {
+    "code": "MBAABM",
+    "title": "IGNOU MBAABM Programme",
+    "assignments_count": 48,
+    "subjects_count": 27,
+    "sample_subjects": [
+      "MAM-051",
+      "MAM-052",
+      "MAM-057",
+      "MAM-061",
+      "MAM-062",
+      "MAM-063",
+      "MAM-064",
+      "MAM-065",
+      "MAM-066",
+      "MAM-067",
+      "MAM-068",
+      "MAM-069",
+      "MAM-070",
+      "MMPC-001",
+      "MMPC-002"
+    ]
+  },
+  {
+    "code": "MCAOL",
+    "title": "Master of Computer Applications (Online)",
+    "assignments_count": 48,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "MCS-201",
+      "MCS-208",
+      "MCS-211",
+      "MCS-212",
+      "MCS-213",
+      "MCS-214",
+      "MCS-215",
+      "MCS-218",
+      "MCS-219",
+      "MCS-220",
+      "MCS-221",
+      "MCS-224",
+      "MCS-225",
+      "MCS-226",
+      "MCS-227"
+    ]
+  },
+  {
+    "code": "MLIS",
+    "title": "Master of Library and Information Science",
+    "assignments_count": 48,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MLI-101",
+      "MLI-102",
+      "MLIE-101",
+      "MLIE-102",
+      "MLIE-103",
+      "MLIE-104",
+      "MLIE-105",
+      "MLIE-106",
+      "MLII-101",
+      "MLII-102",
+      "MLII-103",
+      "MLII-104"
+    ]
+  },
+  {
+    "code": "MSWC",
+    "title": "Master of Social Work (Counselling)",
+    "assignments_count": 48,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MSW-001",
+      "MSW-002",
+      "MSW-005",
+      "MSW-008",
+      "MSW-009",
+      "MSW-012",
+      "MSW-013",
+      "MSW-014",
+      "MSW-015",
+      "MSW-016"
+    ]
+  },
+  {
+    "code": "BAFEG",
+    "title": "IGNOU BAFEG Programme",
+    "assignments_count": 47,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BEGC-101",
+      "BEGC-102",
+      "BEGC-103",
+      "BEGC-104",
+      "BEGC-105",
+      "BEGC-107",
+      "BEGC-108",
+      "BEGC-112",
+      "BEGC-113",
+      "BEGM-161",
+      "BEGM-162",
+      "BEGM-163",
+      "BHIM-163"
+    ]
+  },
+  {
+    "code": "BAFSO",
+    "title": "IGNOU BAFSO Programme",
+    "assignments_count": 46,
+    "subjects_count": 25,
+    "sample_subjects": [
+      "BABG-171",
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSOC-101",
+      "BSOC-102",
+      "BSOC-103",
+      "BSOC-104",
+      "BSOC-111",
+      "BSOC-113"
+    ]
+  },
+  {
+    "code": "BAUDH",
+    "title": "IGNOU BAUDH Programme",
+    "assignments_count": 46,
+    "subjects_count": 24,
+    "sample_subjects": [
+      "BPCG-173",
+      "BPCG-174",
+      "BSOS-184",
+      "BUDAE-181",
+      "BUDAE-182",
+      "BUDC-101",
+      "BUDC-102",
+      "BUDC-103",
+      "BUDC-104",
+      "BUDC-105",
+      "BUDC-106",
+      "BUDC-107",
+      "BUDC-108",
+      "BUDC-109",
+      "BUDC-110"
+    ]
+  },
+  {
+    "code": "BSCFAN",
+    "title": "IGNOU BSCFAN Programme",
+    "assignments_count": 46,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "BANC-107",
+      "BANC-108",
+      "BANM-161",
+      "BANM-162",
+      "BANM-163",
+      "BANS-183",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162"
+    ]
+  },
+  {
+    "code": "BSCFMT",
+    "title": "IGNOU BSCFMT Programme",
+    "assignments_count": 46,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BMTC-101",
+      "BMTC-102",
+      "BMTC-103",
+      "BMTC-131",
+      "BMTC-132",
+      "BMTC-133",
+      "BMTC-134",
+      "BMTE-141",
+      "BMTE-144",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110"
+    ]
+  },
+  {
+    "code": "MBACN",
+    "title": "IGNOU MBACN Programme",
+    "assignments_count": 46,
+    "subjects_count": 22,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006",
+      "MMPC-007",
+      "MMPC-008",
+      "MMPC-009",
+      "MMPC-010",
+      "MMPC-011",
+      "MMPC-012",
+      "MMPC-013",
+      "MMPC-014",
+      "MMPL-001"
+    ]
+  },
+  {
+    "code": "BCA_NEWOL",
+    "title": "IGNOU BCA_NEWOL Programme",
+    "assignments_count": 45,
+    "subjects_count": 28,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOS-184",
+      "BCS-012",
+      "BCS-040",
+      "BCS-041",
+      "BCS-042",
+      "BCS-053",
+      "BCS-111",
+      "BCS-131",
+      "BCS-151",
+      "BCSL-013",
+      "BCSL-135",
+      "BCSL-146",
+      "BCSL-147",
+      "BCSL-159"
+    ]
+  },
+  {
+    "code": "MCOM",
+    "title": "Master of Commerce (M.Com)",
+    "assignments_count": 45,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "IBO-01",
+      "IBO-02",
+      "IBO-03",
+      "IBO-04",
+      "IBO-05",
+      "IBO-06",
+      "MCO-01",
+      "MCO-03",
+      "MCO-04",
+      "MCO-05",
+      "MCO-06",
+      "MCO-07",
+      "MCO-15",
+      "MCO-21",
+      "MCO-22"
+    ]
+  },
+  {
+    "code": "MCOMOL",
+    "title": "Master of Commerce (Online)",
+    "assignments_count": 45,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "IBO-01",
+      "IBO-02",
+      "IBO-03",
+      "IBO-04",
+      "IBO-05",
+      "IBO-06",
+      "MCO-01",
+      "MCO-03",
+      "MCO-04",
+      "MCO-05",
+      "MCO-06",
+      "MCO-07",
+      "MCO-15",
+      "MCO-21",
+      "MCO-22"
+    ]
+  },
+  {
+    "code": "BSCBCH",
+    "title": "B.Sc (Honours) Biochemistry",
+    "assignments_count": 44,
+    "subjects_count": 22,
+    "sample_subjects": [
+      "BBCCT-101",
+      "BBCCT-103",
+      "BBCCT-105",
+      "BBCCT-107",
+      "BBCCT-109",
+      "BBCCT-111",
+      "BBCCT-113",
+      "BBCCT-115",
+      "BBCCT-117",
+      "BBCCT-119",
+      "BBCCT-121",
+      "BBCCT-123",
+      "BBCCT-125",
+      "BBCCT-127",
+      "BBCET-141"
+    ]
+  },
+  {
+    "code": "BSCFBC",
+    "title": "IGNOU BSCFBC Programme",
+    "assignments_count": 44,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BANM-163",
+      "BBCCT-101",
+      "BBCCT-103",
+      "BBCCT-115",
+      "BBCCT-123",
+      "BBCET-145",
+      "BBCS-183",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161"
+    ]
+  },
+  {
+    "code": "BCOMG",
+    "title": "Bachelor of Commerce (General)",
+    "assignments_count": 43,
+    "subjects_count": 21,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOC-132",
+      "BCOC-133",
+      "BCOC-134",
+      "BCOC-135",
+      "BCOC-136",
+      "BCOC-137",
+      "BCOC-138",
+      "BCOE-141",
+      "BCOE-142",
+      "BCOE-143",
+      "BCOE-144",
+      "BCOG-171",
+      "BCOG-172",
+      "BCOLA-138"
+    ]
+  },
+  {
+    "code": "MAPC",
+    "title": "Master of Arts (Psychology)",
+    "assignments_count": 42,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BPCE-142",
+      "MPC-001",
+      "MPC-002",
+      "MPC-003",
+      "MPC-004",
+      "MPC-005",
+      "MPC-006",
+      "MPCE-011",
+      "MPCE-012",
+      "MPCE-013",
+      "MPCE-021",
+      "MPCE-022",
+      "MPCE-023",
+      "MPCE-031",
+      "MPCE-032"
+    ]
+  },
+  {
+    "code": "MBAHCHM",
+    "title": "IGNOU MBAHCHM Programme",
+    "assignments_count": 42,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "MHH-011",
+      "MHH-012",
+      "MHH-013",
+      "MHH-014",
+      "MHH-015",
+      "MHH-016",
+      "MHH-017",
+      "MHH-018",
+      "MHH-019",
+      "MMPC-001",
+      "MMPC-002",
+      "MMPC-003",
+      "MMPC-004",
+      "MMPC-005",
+      "MMPC-006"
+    ]
+  },
+  {
+    "code": "BAECH",
+    "title": "BA (Honours) Economics",
+    "assignments_count": 41,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BECC-101",
+      "BECC-102",
+      "BECC-103",
+      "BECC-104",
+      "BECC-105",
+      "BECC-106",
+      "BECC-107",
+      "BECC-108",
+      "BECC-109",
+      "BECC-110",
+      "BECC-111",
+      "BECC-112",
+      "BECC-113",
+      "BECC-114",
+      "BECE-141"
+    ]
+  },
+  {
+    "code": "BAFEC",
+    "title": "IGNOU BAFEC Programme",
+    "assignments_count": 41,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BANM-163",
+      "BECC-115",
+      "BECC-116",
+      "BECC-117",
+      "BECC-118",
+      "BECM-161",
+      "BECM-162",
+      "BECS-184",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163"
+    ]
+  },
+  {
+    "code": "BAFHD",
+    "title": "IGNOU BAFHD Programme",
+    "assignments_count": 41,
+    "subjects_count": 19,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BHDAE-182",
+      "BHDC-104",
+      "BHDC-105",
+      "BHDE-142",
+      "BHDG-173",
+      "BHDM-161",
+      "BHDM-162",
+      "BHDM-163",
+      "BHDS-184",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110"
+    ]
+  },
+  {
+    "code": "BFTTM",
+    "title": "IGNOU BFTTM Programme",
+    "assignments_count": 41,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BFO-018",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BTSC-101",
+      "BTSC-102",
+      "BTSC-103",
+      "BTSC-104"
+    ]
+  },
+  {
+    "code": "BSCFFSQM",
+    "title": "IGNOU BSCFFSQM Programme",
+    "assignments_count": 41,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BPVC-101",
+      "BPVC-102",
+      "BPVC-103",
+      "BPVC-104",
+      "BPVC-105",
+      "BPVC-106",
+      "BPVC-107"
+    ]
+  },
+  {
+    "code": "MEG",
+    "title": "Master of Arts (English)",
+    "assignments_count": 41,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BEGA-001",
+      "MEG-01",
+      "MEG-02",
+      "MEG-03",
+      "MEG-04",
+      "MEG-05",
+      "MEG-06",
+      "MEG-07",
+      "MEG-08",
+      "MEG-09",
+      "MEG-10",
+      "MEG-11",
+      "MEG-12",
+      "MEG-13",
+      "MEG-14"
+    ]
+  },
+  {
+    "code": "MPS",
+    "title": "Master of Arts (Political Science)",
+    "assignments_count": 40,
+    "subjects_count": 19,
+    "sample_subjects": [
+      "MED-002",
+      "MED-008",
+      "MPS-003",
+      "MPS-1",
+      "MPS-2",
+      "MPS-3",
+      "MPS-4",
+      "MPSE-001",
+      "MPSE-002",
+      "MPSE-003",
+      "MPSE-004",
+      "MPSE-005",
+      "MPSE-006",
+      "MPSE-007",
+      "MPSE-008"
+    ]
+  },
+  {
+    "code": "MSO",
+    "title": "Master of Arts (Sociology)",
+    "assignments_count": 40,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "MPA-016",
+      "MPA-16",
+      "MPS-3",
+      "MSO-001",
+      "MSO-002",
+      "MSO-003",
+      "MSO-004",
+      "MSOE-001",
+      "MSOE-002",
+      "MSOE-003",
+      "MSOE-004",
+      "MSOE-1",
+      "MSOE-2",
+      "MSOE-3",
+      "MSOE-4"
+    ]
+  },
+  {
+    "code": "BAHDH",
+    "title": "BA (Honours) Hindi",
+    "assignments_count": 39,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BHDA-101",
+      "BHDAE-182",
+      "BHDC-101",
+      "BHDC-102",
+      "BHDC-103",
+      "BHDC-104",
+      "BHDC-105",
+      "BHDC-108",
+      "BHDC-109",
+      "BHDC-110",
+      "BHDC-111",
+      "BHDC-112",
+      "BHDC-113",
+      "BHDC-114",
+      "BHDC-131"
+    ]
+  },
+  {
+    "code": "MAJMC",
+    "title": "IGNOU MAJMC Programme",
+    "assignments_count": 39,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-025",
+      "MJM-026",
+      "MJM-027",
+      "MJM-028",
+      "MJM-029",
+      "MJM-030",
+      "MJM-031",
+      "MJM-120",
+      "MJM-124",
+      "MJM-126"
+    ]
+  },
+  {
+    "code": "MSCGG",
+    "title": "IGNOU MSCGG Programme",
+    "assignments_count": 39,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MGG-001",
+      "MGG-002",
+      "MGG-003",
+      "MGG-004",
+      "MGG-005",
+      "MGG-006",
+      "MGG-007",
+      "MGG-008",
+      "MGG-009",
+      "MGG-010",
+      "MGG-011",
+      "MGG-012",
+      "MGG-013",
+      "MGGE-002",
+      "MGGE-003"
+    ]
+  },
+  {
+    "code": "MACSR",
+    "title": "IGNOU MACSR Programme",
+    "assignments_count": 38,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MDV-004",
+      "MDV-102",
+      "MDV-108",
+      "MDV-109",
+      "MDV-110",
+      "MDV-111",
+      "MDV-115",
+      "MEDS-042",
+      "MEDS-051",
+      "MEDS-052",
+      "MEDS-053",
+      "MEDS-054",
+      "MEDS-055",
+      "MEDSE-046",
+      "MPCE-031"
+    ]
+  },
+  {
+    "code": "MAJMCOL",
+    "title": "IGNOU MAJMCOL Programme",
+    "assignments_count": 38,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-025",
+      "MJM-026",
+      "MJM-027",
+      "MJM-028",
+      "MJM-029",
+      "MJM-030",
+      "MJM-031",
+      "MJM-120",
+      "MJM-124"
+    ]
+  },
+  {
+    "code": "BAGS",
+    "title": "IGNOU BAGS Programme",
+    "assignments_count": 37,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "BGDG-172",
+      "BGS-002",
+      "BGS-003",
+      "BGS-004",
+      "BGS-005",
+      "BGS-011",
+      "BGS-012",
+      "BGS-013",
+      "BHDAE-182",
+      "BPAS-186",
+      "BWEE-006",
+      "BWEE-007",
+      "BWEE-008",
+      "BWEF-002",
+      "MWG-111"
+    ]
+  },
+  {
+    "code": "BAMSME",
+    "title": "IGNOU BAMSME Programme",
+    "assignments_count": 37,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BERC-131",
+      "BERC-132",
+      "BERE-141",
+      "BERE-142",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162"
+    ]
+  },
+  {
+    "code": "BAFEDU",
+    "title": "IGNOU BAFEDU Programme",
+    "assignments_count": 36,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BESC-101",
+      "BESC-102",
+      "BESC-103",
+      "BESC-104",
+      "BESC-105",
+      "BESC-106",
+      "BESM-161",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163"
+    ]
+  },
+  {
+    "code": "BAFHSC",
+    "title": "IGNOU BAFHSC Programme",
+    "assignments_count": 36,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BHCC-121",
+      "BHCC-122",
+      "BHCC-124",
+      "BHCC-126",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BTTS-183"
+    ]
+  },
+  {
+    "code": "MAPY",
+    "title": "IGNOU MAPY Programme",
+    "assignments_count": 36,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MPY-001",
+      "MPY-002",
+      "MPYE-001",
+      "MPYE-002",
+      "MPYE-003",
+      "MPYE-004",
+      "MPYE-005",
+      "MPYE-006",
+      "MPYE-007",
+      "MPYE-008",
+      "MPYE-009",
+      "MPYE-010",
+      "MPYE-011",
+      "MPYE-012",
+      "MPYE-013"
+    ]
+  },
+  {
+    "code": "PGDDRRM",
+    "title": "IGNOU PGDDRRM Programme",
+    "assignments_count": 36,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MPA-031",
+      "MPA-032",
+      "MPA-033",
+      "MPA-034",
+      "MPA-035",
+      "MPA-036",
+      "MPA-037",
+      "MPA-038",
+      "MPA-039",
+      "MPA-040"
+    ]
+  },
+  {
+    "code": "B.ED",
+    "title": "Bachelor of Education (B.Ed)",
+    "assignments_count": 35,
+    "subjects_count": 19,
+    "sample_subjects": [
+      "BES-121",
+      "BES-122",
+      "BES-123",
+      "BES-124",
+      "BES-125",
+      "BES-126",
+      "BES-127",
+      "BES-128",
+      "BES-129",
+      "BES-141",
+      "BES-142",
+      "BES-143",
+      "BES-144",
+      "BES-145",
+      "BESE-131"
+    ]
+  },
+  {
+    "code": "MAH",
+    "title": "Master of Arts (History)",
+    "assignments_count": 35,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MHI-01",
+      "MHI-02",
+      "MHI-03",
+      "MHI-04",
+      "MHI-05",
+      "MHI-06",
+      "MHI-08",
+      "MHI-09",
+      "MHI-10"
+    ]
+  },
+  {
+    "code": "MHD",
+    "title": "Master of Arts (Hindi)",
+    "assignments_count": 35,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "BHDC-107",
+      "BHDS-184",
+      "MHD-01",
+      "MHD-02",
+      "MHD-03",
+      "MHD-04",
+      "MHD-05",
+      "MHD-06",
+      "MHD-07",
+      "MHD-09",
+      "MHD-10",
+      "MHD-11",
+      "MHD-12",
+      "MHD-13",
+      "MHD-14"
+    ]
+  },
+  {
+    "code": "MHDOL",
+    "title": "Master of Arts (Hindi - Online)",
+    "assignments_count": 35,
+    "subjects_count": 23,
+    "sample_subjects": [
+      "BHDC-107",
+      "BHDS-184",
+      "MHD-01",
+      "MHD-02",
+      "MHD-03",
+      "MHD-04",
+      "MHD-05",
+      "MHD-06",
+      "MHD-09",
+      "MHD-10",
+      "MHD-11",
+      "MHD-12",
+      "MHD-13",
+      "MHD-14",
+      "MHD-15"
+    ]
+  },
+  {
+    "code": "BPAFHM",
+    "title": "IGNOU BPAFHM Programme",
+    "assignments_count": 34,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BHMCT-101",
+      "BHMCT-103",
+      "BHMCT-105",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BTTS-183"
+    ]
+  },
+  {
+    "code": "BAFFSM",
+    "title": "IGNOU BAFFSM Programme",
+    "assignments_count": 33,
+    "subjects_count": 20,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BFO-003",
+      "BFO-005",
+      "BFO-007",
+      "BFO-008",
+      "BFO-010",
+      "BFO-014",
+      "BFO-015",
+      "BFO-017",
+      "BFO-018",
+      "BFOC-101",
+      "BFOC-102",
+      "BPCC-108",
+      "BPCC-109"
+    ]
+  },
+  {
+    "code": "MAER",
+    "title": "IGNOU MAER Programme",
+    "assignments_count": 32,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "MER-001",
+      "MER-002",
+      "MER-003",
+      "MER-004",
+      "MER-005",
+      "MER-006",
+      "MER-007",
+      "MER-008",
+      "MER-009",
+      "MER-010",
+      "MER-011",
+      "MER-012",
+      "MER-013",
+      "MER-014",
+      "MER-015"
+    ]
+  },
+  {
+    "code": "BAFSM",
+    "title": "IGNOU BAFSM Programme",
+    "assignments_count": 31,
+    "subjects_count": 25,
+    "sample_subjects": [
+      "BEGAE-182",
+      "BEGLA-136",
+      "BEVAE-181",
+      "BFO-001",
+      "BFO-002",
+      "BFO-003",
+      "BFO-004",
+      "BFO-005",
+      "BFO-006",
+      "BFO-007",
+      "BFO-008",
+      "BFO-009",
+      "BFO-010",
+      "BFO-011",
+      "BFO-012"
+    ]
+  },
+  {
+    "code": "MABGS",
+    "title": "IGNOU MABGS Programme",
+    "assignments_count": 31,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "BPAC-114",
+      "BPAG-171",
+      "BPAG-172",
+      "MBG-001",
+      "MBG-002",
+      "MBG-003",
+      "MBG-004",
+      "MBG-005",
+      "MBG-006",
+      "MBG-007",
+      "MBG-008",
+      "MBG-009",
+      "MBG-010"
+    ]
+  },
+  {
+    "code": "MEC",
+    "title": "Master of Arts (Economics)",
+    "assignments_count": 31,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MEC-001",
+      "MEC-002",
+      "MEC-004",
+      "MEC-006",
+      "MEC-007",
+      "MEC-008",
+      "MEC-103",
+      "MEC-107",
+      "MEC-109",
+      "MEC-205",
+      "MECE-001",
+      "MECE-003",
+      "MECE-004",
+      "MEDSE-046",
+      "MGSE-009"
+    ]
+  },
+  {
+    "code": "MPA",
+    "title": "Master of Arts (Public Administration)",
+    "assignments_count": 31,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MPA-011",
+      "MPA-012",
+      "MPA-013",
+      "MPA-014",
+      "MPA-015",
+      "MPA-016",
+      "MPA-017",
+      "MPA-018"
+    ]
+  },
+  {
+    "code": "BSCAEY",
+    "title": "IGNOU BSCAEY Programme",
+    "assignments_count": 30,
+    "subjects_count": 29,
+    "sample_subjects": [
+      "BEGAE-182",
+      "BEVAE-181",
+      "BEY-001",
+      "BEY-002",
+      "BEY-003",
+      "BEY-004",
+      "BEY-005",
+      "BEY-006",
+      "BEY-007",
+      "BEY-008",
+      "BEY-009",
+      "BEY-010",
+      "BEY-011",
+      "BEY-012",
+      "BEY-013"
+    ]
+  },
+  {
+    "code": "MAANY",
+    "title": "IGNOU MAANY Programme",
+    "assignments_count": 30,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MAN-101",
+      "MAN-102",
+      "MAN-103",
+      "MAN-104",
+      "MAN-105",
+      "MAN-106",
+      "MAN-107",
+      "MAN-108",
+      "MAN-109",
+      "MAN-110"
+    ]
+  },
+  {
+    "code": "BAFVTM",
+    "title": "IGNOU BAFVTM Programme",
+    "assignments_count": 28,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "BANM-163",
+      "BEDSV-101",
+      "BMDG-171",
+      "BPCC-108",
+      "BPCC-109",
+      "BPCC-110",
+      "BPCM-161",
+      "BPCM-163",
+      "BSTM-161",
+      "BSTM-162",
+      "BTTS-183"
+    ]
+  },
+  {
+    "code": "DWED",
+    "title": "IGNOU DWED Programme",
+    "assignments_count": 28,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BWEE-004",
+      "BWEE-005",
+      "BWEE-006",
+      "BWEE-007",
+      "BWEE-008",
+      "BWEE-012",
+      "BWEF-002"
+    ]
+  },
+  {
+    "code": "MAAE",
+    "title": "IGNOU MAAE Programme",
+    "assignments_count": 28,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "MAE-001",
+      "MAE-002",
+      "MAE-003",
+      "MAE-004",
+      "MAE-005",
+      "MAE-006",
+      "MAEE-001",
+      "MAEE-002",
+      "MAEE-003",
+      "MES-016",
+      "MES-131",
+      "MESE-061",
+      "MESE-062",
+      "MLL-001"
+    ]
+  },
+  {
+    "code": "MAWGSR",
+    "title": "IGNOU MAWGSR Programme",
+    "assignments_count": 28,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MWG-002",
+      "MWG-005",
+      "MWG-101",
+      "MWG-102",
+      "MWG-103",
+      "MWG-104",
+      "MWG-106",
+      "MWG-107",
+      "MWG-108",
+      "MWG-109",
+      "MWG-110",
+      "MWG-111"
+    ]
+  },
+  {
+    "code": "BAASK",
+    "title": "IGNOU BAASK Programme",
+    "assignments_count": 27,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "BCOS-184",
+      "BESE-141",
+      "BHDG-173",
+      "BSKC-107",
+      "BSKC-111",
+      "BSKC-131",
+      "BSKC-132",
+      "BSKC-133",
+      "BSKC-134",
+      "BSKC-186",
+      "BSKE-141",
+      "BSKE-151",
+      "BSKG-180",
+      "BSKLA-135",
+      "BSKS-186"
+    ]
+  },
+  {
+    "code": "PGDINDS",
+    "title": "IGNOU PGDINDS Programme",
+    "assignments_count": 27,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MEV-001",
+      "MEV-002",
+      "MEV-005",
+      "MIS-021",
+      "MIS-022",
+      "MIS-023",
+      "MIS-024",
+      "MIS-025",
+      "MIS-026"
+    ]
+  },
+  {
+    "code": "MAAUD",
+    "title": "IGNOU MAAUD Programme",
+    "assignments_count": 26,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "MUD-001",
+      "MUD-002",
+      "MUD-007",
+      "MUD-009",
+      "MUD-011",
+      "MUD-021",
+      "MUD-022",
+      "MUD-023",
+      "MUD-024",
+      "MUD-025",
+      "MUD-026",
+      "MUD-027",
+      "MUD-028",
+      "MUDE-029",
+      "MUDE-030"
+    ]
+  },
+  {
+    "code": "MATS",
+    "title": "IGNOU MATS Programme",
+    "assignments_count": 26,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "MEG-14",
+      "MEG-15",
+      "MTT-010",
+      "MTT-011",
+      "MTT-012",
+      "MTT-013",
+      "MTT-014",
+      "MTT-015",
+      "MTT-016",
+      "MTT-017",
+      "MTT-018",
+      "MTT-019",
+      "MTT-020",
+      "MTT-021"
+    ]
+  },
+  {
+    "code": "MATSOL",
+    "title": "IGNOU MATSOL Programme",
+    "assignments_count": 26,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "MEG-14",
+      "MEG-15",
+      "MTT-010",
+      "MTT-011",
+      "MTT-012",
+      "MTT-013",
+      "MTT-014",
+      "MTT-015",
+      "MTT-016",
+      "MTT-017",
+      "MTT-018",
+      "MTT-019",
+      "MTT-020",
+      "MTT-021"
+    ]
+  },
+  {
+    "code": "MSCIDS",
+    "title": "IGNOU MSCIDS Programme",
+    "assignments_count": 26,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MEV-001",
+      "MEV-002",
+      "MEV-005",
+      "MEV-016",
+      "MIS-021",
+      "MIS-022",
+      "MIS-023",
+      "MIS-024",
+      "MIS-025",
+      "MIS-026",
+      "MIS-031",
+      "MIS-032",
+      "MIS-033",
+      "MIS-034",
+      "MIS-035"
+    ]
+  },
+  {
+    "code": "MSWOL",
+    "title": "IGNOU MSWOL Programme",
+    "assignments_count": 26,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MSW-001",
+      "MSW-002",
+      "MSW-003",
+      "MSW-004",
+      "MSW-005",
+      "MSW-006",
+      "MSW-007",
+      "MSW-008",
+      "MSW-009",
+      "MSW-017",
+      "MSW-032",
+      "MSWE-001",
+      "MSWE-002",
+      "MSWE-003",
+      "MSWE-007"
+    ]
+  },
+  {
+    "code": "BSWGOL",
+    "title": "IGNOU BSWGOL Programme",
+    "assignments_count": 25,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "BSW-122",
+      "BSW-123",
+      "BSW-124",
+      "BSW-125",
+      "BSW-126",
+      "BSW-127",
+      "BSW-128",
+      "BSW-129",
+      "BSW-130",
+      "BSW-131"
+    ]
+  },
+  {
+    "code": "MADVS",
+    "title": "IGNOU MADVS Programme",
+    "assignments_count": 25,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "MDV-004",
+      "MDV-101",
+      "MDV-102",
+      "MDV-103",
+      "MDV-105",
+      "MDV-106",
+      "MDV-108",
+      "MDV-109",
+      "MDV-110",
+      "MDV-111",
+      "MDV-115",
+      "MEDS-041",
+      "MEDS-042"
+    ]
+  },
+  {
+    "code": "MAJDM",
+    "title": "IGNOU MAJDM Programme",
+    "assignments_count": 25,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-023",
+      "MJM-025",
+      "MNM-003",
+      "MNM-011",
+      "MNM-013",
+      "MNM-014",
+      "MNM-030",
+      "MNM-031",
+      "MNM-032",
+      "MNM-033",
+      "MNM-034",
+      "MNM-035",
+      "MNM-036",
+      "MNM-037"
+    ]
+  },
+  {
+    "code": "MAJDMOL",
+    "title": "IGNOU MAJDMOL Programme",
+    "assignments_count": 25,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-023",
+      "MJM-025",
+      "MNM-003",
+      "MNM-011",
+      "MNM-013",
+      "MNM-014",
+      "MNM-030",
+      "MNM-031",
+      "MNM-032",
+      "MNM-033",
+      "MNM-034",
+      "MNM-035",
+      "MNM-036",
+      "MNM-037"
+    ]
+  },
+  {
+    "code": "MAPFHS",
+    "title": "IGNOU MAPFHS Programme",
+    "assignments_count": 25,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "MANE-004",
+      "MEDS-047",
+      "MEDS-071",
+      "MEDS-072",
+      "MEDS-073",
+      "MEDS-074",
+      "MEDS-075",
+      "MEDS-076",
+      "MEDS-077",
+      "MSOE-002",
+      "MWG-111"
+    ]
+  },
+  {
+    "code": "MSCCHEM",
+    "title": "IGNOU MSCCHEM Programme",
+    "assignments_count": 25,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MCH-011",
+      "MCH-012",
+      "MCH-013",
+      "MCH-014",
+      "MCH-015",
+      "MCH-016",
+      "MCH-017",
+      "MCH-018",
+      "MCH-019",
+      "MCH-020",
+      "MCH-021",
+      "MCH-022",
+      "MCH-023",
+      "MCH-024",
+      "MCH-025"
+    ]
+  },
+  {
+    "code": "PGDIOM",
+    "title": "IGNOU PGDIOM Programme",
+    "assignments_count": 25,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MMPC-005",
+      "MMPC-008",
+      "MMPO-001",
+      "MMPO-002",
+      "MMPO-003",
+      "MMPO-004",
+      "MMPO-005",
+      "MMPO-006",
+      "MMPO-007",
+      "MMPO-008"
+    ]
+  },
+  {
+    "code": "BSCAPS",
+    "title": "IGNOU BSCAPS Programme",
+    "assignments_count": 24,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "BCHCT-133",
+      "BCHCT-137",
+      "BEVAE-181",
+      "BGGCT-131",
+      "BGGCT-132",
+      "BGGCT-135",
+      "BMTC-131",
+      "BMTC-132",
+      "BMTC-134",
+      "BPHCT-131",
+      "BPHCT-133",
+      "BPHCT-135",
+      "BPHCT-137"
+    ]
+  },
+  {
+    "code": "CHCWM",
+    "title": "IGNOU CHCWM Programme",
+    "assignments_count": 24,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BHM-101",
+      "BHM-102",
+      "BHME-101",
+      "BHME-102",
+      "BHME-103",
+      "BHME-104",
+      "BHME-105",
+      "BHME-106"
+    ]
+  },
+  {
+    "code": "DDT",
+    "title": "IGNOU DDT Programme",
+    "assignments_count": 24,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BPVI-011",
+      "BPVI-012",
+      "BPVI-013",
+      "BPVI-014",
+      "BPVI-015",
+      "BPVI-016",
+      "BPVI-017",
+      "BPVI-018"
+    ]
+  },
+  {
+    "code": "MAAN",
+    "title": "IGNOU MAAN Programme",
+    "assignments_count": 24,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MAN-001",
+      "MAN-002",
+      "MANE-001",
+      "MANE-002",
+      "MANE-003",
+      "MANE-004",
+      "MANE-005",
+      "MANE-006",
+      "MANE-007",
+      "MANI-001",
+      "MANI-002",
+      "MANI-003"
+    ]
+  },
+  {
+    "code": "MCOM-OLD",
+    "title": "IGNOU MCOM-OLD Programme",
+    "assignments_count": 24,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "IBO-01",
+      "IBO-02",
+      "IBO-03",
+      "IBO-04",
+      "IBO-05",
+      "IBO-06",
+      "MCO-01",
+      "MCO-03",
+      "MCO-04",
+      "MCO-05",
+      "MCO-06",
+      "MCO-07"
+    ]
+  },
+  {
+    "code": "MSCPH",
+    "title": "IGNOU MSCPH Programme",
+    "assignments_count": 24,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "MPH-001",
+      "MPH-002",
+      "MPH-003",
+      "MPH-004",
+      "MPH-005",
+      "MPH-006",
+      "MPH-007",
+      "MPH-008",
+      "MPH-011",
+      "MPH-012",
+      "MPH-013",
+      "MPH-014",
+      "MPH-016",
+      "MPH-017",
+      "MPHE-025"
+    ]
+  },
+  {
+    "code": "MSK",
+    "title": "IGNOU MSK Programme",
+    "assignments_count": 24,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "MSK-001",
+      "MSK-002",
+      "MSK-003",
+      "MSK-004",
+      "MSK-005",
+      "MSK-006",
+      "MSK-007",
+      "MSK-008",
+      "MSK-011",
+      "MSK-012",
+      "MSK-021",
+      "MSKE-009",
+      "MSKE-010"
+    ]
+  },
+  {
+    "code": "PGDCOUN",
+    "title": "IGNOU PGDCOUN Programme",
+    "assignments_count": 24,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MSW-001",
+      "MSW-012",
+      "MSW-013",
+      "MSW-014",
+      "MSW-015",
+      "MSW-016"
+    ]
+  },
+  {
+    "code": "PGDIFM",
+    "title": "IGNOU PGDIFM Programme",
+    "assignments_count": 24,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MMPC-004",
+      "MMPC-014",
+      "MMPF-001",
+      "MMPF-002",
+      "MMPF-003",
+      "MMPF-004",
+      "MMPF-005",
+      "MMPF-006",
+      "MMPF-007",
+      "MMPF-008",
+      "MMPF-010",
+      "MMPF-011"
+    ]
+  },
+  {
+    "code": "BCOMOL",
+    "title": "IGNOU BCOMOL Programme",
+    "assignments_count": 23,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "BCOC-133",
+      "BCOC-134",
+      "BCOC-137",
+      "BCOC-138",
+      "BCOE-141",
+      "BCOE-142",
+      "BCOE-144",
+      "BCOG-171",
+      "BCOG-172",
+      "BCOS-183",
+      "BCOS-184",
+      "BCOS-185",
+      "BCOS-186",
+      "MES-131"
+    ]
+  },
+  {
+    "code": "PGDCA_NEW",
+    "title": "Post Graduate Diploma in Computer Applications (PGDCA)",
+    "assignments_count": 23,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MCS-201",
+      "MCS-202",
+      "MCS-203",
+      "MCS-206",
+      "MCS-207",
+      "MCS-208",
+      "MCSL-204",
+      "MCSL-205",
+      "MCSL-209",
+      "MCSL-210"
+    ]
+  },
+  {
+    "code": "PGDIMM",
+    "title": "IGNOU PGDIMM Programme",
+    "assignments_count": 23,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-006",
+      "MMPM-001",
+      "MMPM-002",
+      "MMPM-003",
+      "MMPM-004",
+      "MMPM-005",
+      "MMPM-006",
+      "MMPM-007",
+      "MMPM-008",
+      "MMPM-009"
+    ]
+  },
+  {
+    "code": "PGDISM",
+    "title": "IGNOU PGDISM Programme",
+    "assignments_count": 23,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MMPB-005",
+      "MMPC-001",
+      "MMPC-006",
+      "MMPF-006",
+      "MMPF-011",
+      "MMPH-002",
+      "MMPM-005",
+      "MMPM-008",
+      "MMPM-009",
+      "MMPO-005"
+    ]
+  },
+  {
+    "code": "BTMAPS",
+    "title": "IGNOU BTMAPS Programme",
+    "assignments_count": 22,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "BEGAE-182",
+      "BEVAE-181",
+      "BHDAE-182",
+      "BSSS-183",
+      "BTMC-131",
+      "BTMC-132",
+      "BTMC-133",
+      "BTMC-134",
+      "BTMC-135",
+      "BTMC-136",
+      "BTMC-137",
+      "BTMC-138"
+    ]
+  },
+  {
+    "code": "MASO",
+    "title": "Master of Arts (Sociology - NEP)",
+    "assignments_count": 22,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MSO-101",
+      "MSO-102",
+      "MSO-103",
+      "MSO-104",
+      "MSO-106",
+      "MSO-107",
+      "MSO-108",
+      "MSO-109",
+      "MSOE-105",
+      "MSOE-110"
+    ]
+  },
+  {
+    "code": "MSCZOO",
+    "title": "IGNOU MSCZOO Programme",
+    "assignments_count": 22,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "MZO-001",
+      "MZO-002",
+      "MZO-003",
+      "MZO-004",
+      "MZO-005",
+      "MZO-006",
+      "MZO-007",
+      "MZO-008",
+      "MZO-009",
+      "MZOE-001",
+      "MZOE-002",
+      "MZOE-003",
+      "MZOE-004",
+      "MZOE-005",
+      "MZOE-006"
+    ]
+  },
+  {
+    "code": "PGDIHRM",
+    "title": "IGNOU PGDIHRM Programme",
+    "assignments_count": 22,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MMPC-001",
+      "MMPC-011",
+      "MMPH-001",
+      "MMPH-002",
+      "MMPH-003",
+      "MMPH-004",
+      "MMPH-005",
+      "MMPH-006",
+      "MMPH-007",
+      "MMPH-009"
+    ]
+  },
+  {
+    "code": "BDPP",
+    "title": "IGNOU BDPP Programme",
+    "assignments_count": 21,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "ATR-001",
+      "BEGA-001",
+      "BEGE-102",
+      "BEGE-104",
+      "BEGE-105",
+      "BEGE-106",
+      "BEGE-108",
+      "BULE-001",
+      "BULE-002",
+      "BULE-004",
+      "BULE-006",
+      "EHD-05",
+      "EHD-06",
+      "EHD-07",
+      "EHD-08"
+    ]
+  },
+  {
+    "code": "PGDIS",
+    "title": "IGNOU PGDIS Programme",
+    "assignments_count": 21,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MSE-024",
+      "MSEI-021",
+      "MSEI-022",
+      "MSEI-023",
+      "MSEI-025",
+      "MSEI-026",
+      "MSEI-027"
+    ]
+  },
+  {
+    "code": "PGJMC",
+    "title": "IGNOU PGJMC Programme",
+    "assignments_count": 21,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-025",
+      "MJM-120",
+      "MJM-124"
+    ]
+  },
+  {
+    "code": "PGJMCOL",
+    "title": "IGNOU PGJMCOL Programme",
+    "assignments_count": 21,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-025",
+      "MJM-120",
+      "MJM-124"
+    ]
+  },
+  {
+    "code": "CTE",
+    "title": "IGNOU CTE Programme",
+    "assignments_count": 20,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "CTE-01",
+      "CTE-02",
+      "CTE-03",
+      "CTE-04",
+      "CTE-05",
+      "CTE-101",
+      "CTE-102",
+      "CTE-103",
+      "CTE-104",
+      "CTE-105"
+    ]
+  },
+  {
+    "code": "MAJEM",
+    "title": "IGNOU MAJEM Programme",
+    "assignments_count": 20,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-028",
+      "MJM-031",
+      "MNM-002",
+      "MNM-003",
+      "MNM-004"
+    ]
+  },
+  {
+    "code": "MARDOL",
+    "title": "IGNOU MARDOL Programme",
+    "assignments_count": 20,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MRD-004",
+      "MRD-201",
+      "MRD-202",
+      "MRD-203",
+      "MRDE-002",
+      "MRDE-003",
+      "MRDE-004",
+      "MRDE-201",
+      "MRDE-202",
+      "MRDE-203"
+    ]
+  },
+  {
+    "code": "MGPS",
+    "title": "IGNOU MGPS Programme",
+    "assignments_count": 20,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MGP-001",
+      "MGP-002",
+      "MGP-003",
+      "MGP-004",
+      "MGP-005",
+      "MGPE-009",
+      "MGPE-012",
+      "MGPE-014",
+      "MGPE-015",
+      "MGPE-016"
+    ]
+  },
+  {
+    "code": "MSCBCH",
+    "title": "IGNOU MSCBCH Programme",
+    "assignments_count": 20,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "MBC-001",
+      "MBC-002",
+      "MBC-003",
+      "MBC-004",
+      "MBC-005",
+      "MBC-006",
+      "MBC-007",
+      "MBC-008",
+      "MBC-009",
+      "MBC-010",
+      "MBC-011",
+      "MBCE-012",
+      "MBCE-013",
+      "MBCE-014",
+      "MBCE-015"
+    ]
+  },
+  {
+    "code": "MSCDFSM",
+    "title": "IGNOU MSCDFSM Programme",
+    "assignments_count": 20,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MFN-001",
+      "MFN-002",
+      "MFN-003",
+      "MFN-004",
+      "MFN-005",
+      "MFN-006",
+      "MFN-007",
+      "MFN-008",
+      "MFN-009",
+      "MFN-10"
+    ]
+  },
+  {
+    "code": "MSCGI",
+    "title": "IGNOU MSCGI Programme",
+    "assignments_count": 20,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "MGY-005",
+      "MGY-006",
+      "MGY-007",
+      "MGY-009",
+      "MGY-010",
+      "MGY-011",
+      "MGY-013",
+      "MGY-014",
+      "MGY-101",
+      "MGY-102",
+      "MGY-103",
+      "MGYE-021",
+      "MGYE-041",
+      "MGYE-042"
+    ]
+  },
+  {
+    "code": "PGDUPDL",
+    "title": "IGNOU PGDUPDL Programme",
+    "assignments_count": 20,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEDS-041",
+      "MEDS-042",
+      "MEDS-043",
+      "MEDS-044",
+      "MEDSE-046"
+    ]
+  },
+  {
+    "code": "BFTTMOL",
+    "title": "IGNOU BFTTMOL Programme",
+    "assignments_count": 19,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "BFO-018",
+      "BPYG-101",
+      "BPYI-101",
+      "BPYM-163",
+      "BTSC-101",
+      "BTSC-102",
+      "BTSC-103",
+      "BTSC-104",
+      "BTSC-105",
+      "BTSC-106",
+      "BTTS-183"
+    ]
+  },
+  {
+    "code": "MAUD",
+    "title": "IGNOU MAUD Programme",
+    "assignments_count": 19,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MUD-001",
+      "MUD-002",
+      "MUD-003",
+      "MUD-004",
+      "MUD-005",
+      "MUD-006",
+      "MUD-007",
+      "MUD-008",
+      "MUD-009",
+      "MUD-010",
+      "MUD-011",
+      "MUD-012"
+    ]
+  },
+  {
+    "code": "MSCFSQM",
+    "title": "IGNOU MSCFSQM Programme",
+    "assignments_count": 19,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MVP-001",
+      "MVP-002",
+      "MVP-003",
+      "MVP-004",
+      "MVP-005",
+      "MVP-006",
+      "MVP-007",
+      "MVP-008",
+      "MVP-009",
+      "MVPI-001"
+    ]
+  },
+  {
+    "code": "MSCRWEE",
+    "title": "IGNOU MSCRWEE Programme",
+    "assignments_count": 19,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MCS-224",
+      "MCS-226",
+      "MCS-227",
+      "MCS-231",
+      "MED-003",
+      "MEV-003",
+      "MEV-021",
+      "MEVE-001",
+      "MRW-001",
+      "MRW-002",
+      "MRW-003",
+      "MRW-004",
+      "MRW-005",
+      "MRW-006",
+      "MRW-007"
+    ]
+  },
+  {
+    "code": "MTTM",
+    "title": "IGNOU MTTM Programme",
+    "assignments_count": 19,
+    "subjects_count": 19,
+    "sample_subjects": [
+      "MTTM-1",
+      "MTTM-10",
+      "MTTM-11",
+      "MTTM-115",
+      "MTTM-12",
+      "MTTM-13",
+      "MTTM-14",
+      "MTTM-2",
+      "MTTM-3",
+      "MTTM-4",
+      "MTTM-5",
+      "MTTM-6",
+      "MTTM-7",
+      "MTTM-8",
+      "MTTM-9"
+    ]
+  },
+  {
+    "code": "BLIS",
+    "title": "Bachelor of Library and Information Science",
+    "assignments_count": 18,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "BLI-221",
+      "BLI-222",
+      "BLI-223",
+      "BLI-224",
+      "BLI-225",
+      "BLIE-226",
+      "BLIE-227",
+      "BLIE-228",
+      "BLIE-229"
+    ]
+  },
+  {
+    "code": "BLISOL",
+    "title": "IGNOU BLISOL Programme",
+    "assignments_count": 18,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "BLI-221",
+      "BLI-222",
+      "BLI-223",
+      "BLI-224",
+      "BLI-225",
+      "BLIE-226",
+      "BLIE-227",
+      "BLIE-228",
+      "BLIE-229"
+    ]
+  },
+  {
+    "code": "DIPP",
+    "title": "IGNOU DIPP Programme",
+    "assignments_count": 18,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "BLE-001",
+      "BLE-002",
+      "BLE-003",
+      "BLE-004",
+      "BLE-101",
+      "BLE-102",
+      "BLE-103",
+      "BLE-104",
+      "BLEP-001",
+      "BLEP-105"
+    ]
+  },
+  {
+    "code": "MAHV",
+    "title": "IGNOU MAHV Programme",
+    "assignments_count": 18,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "BHDC-107",
+      "BHDS-184",
+      "MHD-02",
+      "MHD-03",
+      "MHD-05",
+      "MHD-14",
+      "MHD-15",
+      "MHV-007",
+      "MHV-008",
+      "MHV-009",
+      "MHV-10"
+    ]
+  },
+  {
+    "code": "MAMIDI",
+    "title": "IGNOU MAMIDI Programme",
+    "assignments_count": 18,
+    "subjects_count": 17,
+    "sample_subjects": [
+      "MDI-001",
+      "MDI-002",
+      "MDI-003",
+      "MDI-004",
+      "MDI-005",
+      "MDI-006",
+      "MDI-007",
+      "MDI-008",
+      "MDI-009",
+      "MDI-010",
+      "MDIE-001",
+      "MDIE-002",
+      "MPSE-001",
+      "MPSE-005",
+      "MPSE-009"
+    ]
+  },
+  {
+    "code": "MSCAST",
+    "title": "IGNOU MSCAST Programme",
+    "assignments_count": 18,
+    "subjects_count": 18,
+    "sample_subjects": [
+      "MST-011",
+      "MST-012",
+      "MST-013",
+      "MST-014",
+      "MST-015",
+      "MST-016",
+      "MST-017",
+      "MST-018",
+      "MST-019",
+      "MST-020",
+      "MST-021",
+      "MST-022",
+      "MST-023",
+      "MST-024",
+      "MST-025"
+    ]
+  },
+  {
+    "code": "PGJMCT",
+    "title": "IGNOU PGJMCT Programme",
+    "assignments_count": 18,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-022",
+      "MJM-023",
+      "MJM-025",
+      "MJM-120"
+    ]
+  },
+  {
+    "code": "QPNM",
+    "title": "IGNOU QPNM Programme",
+    "assignments_count": 18,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "NMN-101",
+      "NMN-102",
+      "NMN-103"
+    ]
+  },
+  {
+    "code": "BSCN(PB)",
+    "title": "IGNOU BSCN(PB) Programme",
+    "assignments_count": 17,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "BNS-201",
+      "BNS-202",
+      "BNS-203",
+      "BNS-204",
+      "BNS-205",
+      "BNS-206",
+      "BNS-207",
+      "BNS-208",
+      "BNS-209",
+      "BNS-210",
+      "BNS-211"
+    ]
+  },
+  {
+    "code": "BTS",
+    "title": "Bachelor of Arts (Tourism Studies)",
+    "assignments_count": 17,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "BTMS-185",
+      "FUD-1",
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6",
+      "TS-7"
+    ]
+  },
+  {
+    "code": "MASS",
+    "title": "IGNOU MASS Programme",
+    "assignments_count": 17,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MEDS-044",
+      "MEDS-051",
+      "MEV-025",
+      "MEVE-016",
+      "MSD-011",
+      "MSD-012",
+      "MSD-013",
+      "MSD-014",
+      "MSD-015",
+      "MSD-016",
+      "MSD-017",
+      "MSD-019",
+      "MSD-020",
+      "MSD-021",
+      "MSD-022"
+    ]
+  },
+  {
+    "code": "MAUS",
+    "title": "IGNOU MAUS Programme",
+    "assignments_count": 17,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MEDS-041",
+      "MEDS-042",
+      "MEDS-043",
+      "MEDS-044",
+      "MEDS-047",
+      "MEDS-048",
+      "MEDS-049",
+      "MEDSE-046"
+    ]
+  },
+  {
+    "code": "MEGOL",
+    "title": "Master of Arts (English - Online)",
+    "assignments_count": 17,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MEG-01",
+      "MEG-02",
+      "MEG-03",
+      "MEG-05",
+      "MEG-06",
+      "MEG-07",
+      "MEG-14",
+      "MEG-15"
+    ]
+  },
+  {
+    "code": "MIL",
+    "title": "IGNOU MIL Programme",
+    "assignments_count": 17,
+    "subjects_count": 14,
+    "sample_subjects": [
+      "BAALA-135",
+      "BBGLA-135",
+      "BBHLA-135",
+      "BGULA-135",
+      "BKDLA-135",
+      "BKMLA-135",
+      "BMPLA-135",
+      "BMRLA-135",
+      "BMYLA-135",
+      "BNPLA-135",
+      "BODLA-135",
+      "BPBLA-135",
+      "BTGLA-135",
+      "BTLLA-135"
+    ]
+  },
+  {
+    "code": "MSCCFT",
+    "title": "IGNOU MSCCFT Programme",
+    "assignments_count": 17,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MCFT-001",
+      "MCFT-002",
+      "MCFT-003",
+      "MCFT-004",
+      "MCFT-005",
+      "MCFT-006",
+      "MCFT-007",
+      "MCFTE-001",
+      "MCFTE-002",
+      "MCFTE-003"
+    ]
+  },
+  {
+    "code": "PGDIDM",
+    "title": "IGNOU PGDIDM Programme",
+    "assignments_count": 17,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-023",
+      "MJM-025",
+      "MNM-003",
+      "MNM-011",
+      "MNM-013",
+      "MNM-014",
+      "MNM-037"
+    ]
+  },
+  {
+    "code": "PGDIDMOL",
+    "title": "IGNOU PGDIDMOL Programme",
+    "assignments_count": 17,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MJM-021",
+      "MJM-023",
+      "MJM-025",
+      "MNM-003",
+      "MNM-011",
+      "MNM-013",
+      "MNM-014",
+      "MNM-037"
+    ]
+  },
+  {
+    "code": "PGSKT",
+    "title": "IGNOU PGSKT Programme",
+    "assignments_count": 17,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BHMCT-105",
+      "BSKAE-181",
+      "BSKG-178",
+      "MSK-021",
+      "MSK-022",
+      "MSK-023",
+      "MSK-024",
+      "MSK-025"
+    ]
+  },
+  {
+    "code": "BSW",
+    "title": "IGNOU BSW Programme",
+    "assignments_count": 16,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BSWE-001",
+      "BSWE-002",
+      "BSWE-003",
+      "BSWE-004",
+      "BSWE-005",
+      "BSWE-006"
+    ]
+  },
+  {
+    "code": "BTSOL",
+    "title": "IGNOU BTSOL Programme",
+    "assignments_count": 16,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BTMS-185",
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6",
+      "TS-7"
+    ]
+  },
+  {
+    "code": "DVAPFV",
+    "title": "IGNOU DVAPFV Programme",
+    "assignments_count": 16,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BPVI-001",
+      "BPVI-002",
+      "BPVI-003",
+      "BPVI-004",
+      "BPVI-005",
+      "BPVI-006",
+      "BPVI-007",
+      "BPVI-008"
+    ]
+  },
+  {
+    "code": "MAFCS",
+    "title": "IGNOU MAFCS Programme",
+    "assignments_count": 16,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MFC-001",
+      "MFC-002",
+      "MFC-003",
+      "MFC-004",
+      "MFC-006",
+      "MFC-007",
+      "MFC-008",
+      "MFC-009"
+    ]
+  },
+  {
+    "code": "MSCANCHEM",
+    "title": "IGNOU MSCANCHEM Programme",
+    "assignments_count": 16,
+    "subjects_count": 13,
+    "sample_subjects": [
+      "MCH-001",
+      "MCH-002",
+      "MCH-012",
+      "MCH-013",
+      "MCH-014",
+      "MCH-015",
+      "MCH-016",
+      "MCH-017",
+      "MCH-018",
+      "MCH-019",
+      "MCH-022",
+      "MCH-023",
+      "MCH-024"
+    ]
+  },
+  {
+    "code": "MSCMACS",
+    "title": "IGNOU MSCMACS Programme",
+    "assignments_count": 16,
+    "subjects_count": 16,
+    "sample_subjects": [
+      "MMT-001",
+      "MMT-002",
+      "MMT-003",
+      "MMT-004",
+      "MMT-005",
+      "MMT-006",
+      "MMT-007",
+      "MMT-008",
+      "MMT-009",
+      "MMTE-001",
+      "MMTE-002",
+      "MMTE-003",
+      "MMTE-004",
+      "MMTE-005",
+      "MMTE-006"
+    ]
+  },
+  {
+    "code": "BAAUD",
+    "title": "IGNOU BAAUD Programme",
+    "assignments_count": 15,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "BUDC-131",
+      "BUDC-132",
+      "BUDC-133",
+      "BUDC-134",
+      "BUDLA-135",
+      "BUDS-184",
+      "BUDS-186",
+      "BUDS-189",
+      "OULE-005"
+    ]
+  },
+  {
+    "code": "BBA-RETAILING-OLD",
+    "title": "IGNOU BBA-RETAILING-OLD Programme",
+    "assignments_count": 15,
+    "subjects_count": 15,
+    "sample_subjects": [
+      "AMK-01",
+      "BCOA-001",
+      "BRL-001",
+      "BRL-002",
+      "BRL-003",
+      "BRL-004",
+      "BRL-006",
+      "BRL-007",
+      "BRL-008",
+      "BRL-010",
+      "BRL-011",
+      "BRL-012",
+      "BRL-013",
+      "BRL-015",
+      "ECO-01"
+    ]
+  },
+  {
+    "code": "DCE",
+    "title": "IGNOU DCE Programme",
+    "assignments_count": 15,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "DCE-01",
+      "DCE-02",
+      "DCE-03",
+      "DCE-04",
+      "DCE-05"
+    ]
+  },
+  {
+    "code": "PGDPFHS",
+    "title": "IGNOU PGDPFHS Programme",
+    "assignments_count": 15,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEDS-071",
+      "MEDS-072",
+      "MEDS-073",
+      "MEDS-074",
+      "MEDS-075"
+    ]
+  },
+  {
+    "code": "DCYP",
+    "title": "IGNOU DCYP Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "DCYP-1",
+      "DCYP-2",
+      "DCYP-3",
+      "DCYP-4",
+      "DCYP-5",
+      "DCYP-6",
+      "DCYP-7"
+    ]
+  },
+  {
+    "code": "DFDR",
+    "title": "IGNOU DFDR Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BFD-074",
+      "BFD-076",
+      "BFD-077",
+      "BFD-078",
+      "BFDI-071",
+      "BFDI-072",
+      "BFDI-073"
+    ]
+  },
+  {
+    "code": "DWM",
+    "title": "IGNOU DWM Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BNRI-101",
+      "BNRI-102",
+      "BNRI-103",
+      "BNRI-104",
+      "BNRI-105",
+      "BNRI-106",
+      "BNRI-107"
+    ]
+  },
+  {
+    "code": "MAHUE",
+    "title": "IGNOU MAHUE Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MHU-001",
+      "MHU-002",
+      "MHU-003",
+      "MHU-004",
+      "MHU-005",
+      "MHU-006",
+      "MHU-007"
+    ]
+  },
+  {
+    "code": "PGDAST",
+    "title": "IGNOU PGDAST Programme",
+    "assignments_count": 14,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MST-001",
+      "MST-002",
+      "MST-003",
+      "MST-004",
+      "MST-005",
+      "MSTE-001",
+      "MSTE-002",
+      "MSTE-003",
+      "MSTE-004"
+    ]
+  },
+  {
+    "code": "PGDDM",
+    "title": "IGNOU PGDDM Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MPA-001",
+      "MPA-002",
+      "MPA-003",
+      "MPA-004",
+      "MPA-005",
+      "MPA-006",
+      "MPA-007"
+    ]
+  },
+  {
+    "code": "PGDHRM",
+    "title": "IGNOU PGDHRM Programme",
+    "assignments_count": 14,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MS-21",
+      "MS-22",
+      "MS-23",
+      "MS-24",
+      "MS-25",
+      "MS-26",
+      "MS-27",
+      "MS-28",
+      "MS-29"
+    ]
+  },
+  {
+    "code": "PGDHUE",
+    "title": "IGNOU PGDHUE Programme",
+    "assignments_count": 14,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MHU-001",
+      "MHU-002",
+      "MHU-003",
+      "MHU-004",
+      "MHU-005",
+      "MHU-006",
+      "MHU-007"
+    ]
+  },
+  {
+    "code": "PGDSHST",
+    "title": "IGNOU PGDSHST Programme",
+    "assignments_count": 14,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MTT-001",
+      "MTT-041",
+      "MTT-042",
+      "MTT-043",
+      "MTT-044",
+      "MTT-045",
+      "MTTP-004",
+      "MTTP-005"
+    ]
+  },
+  {
+    "code": "BCOMFOL",
+    "title": "IGNOU BCOMFOL Programme",
+    "assignments_count": 13,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOC-132",
+      "BCOC-136",
+      "BCOE-141",
+      "BCOS-183",
+      "BCOS-184",
+      "BCOS-185",
+      "BCOS-186",
+      "BRL-101"
+    ]
+  },
+  {
+    "code": "CLTA",
+    "title": "IGNOU CLTA Programme",
+    "assignments_count": 13,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BAB-101",
+      "BAB-102",
+      "BAB-103",
+      "BAB-104",
+      "BABG-171"
+    ]
+  },
+  {
+    "code": "CRD",
+    "title": "IGNOU CRD Programme",
+    "assignments_count": 13,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MRD-201",
+      "MRD-202",
+      "MRD-203",
+      "MRDE-201"
+    ]
+  },
+  {
+    "code": "CRDOL",
+    "title": "IGNOU CRDOL Programme",
+    "assignments_count": 13,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MRD-201",
+      "MRD-202",
+      "MRD-203",
+      "MRDE-201"
+    ]
+  },
+  {
+    "code": "MADJ",
+    "title": "IGNOU MADJ Programme",
+    "assignments_count": 13,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MDC-001",
+      "MDC-002",
+      "MDC-003",
+      "MDC-004",
+      "MDC-005",
+      "MDC-006",
+      "MDCE-006",
+      "MDJ-001",
+      "MDJ-002",
+      "MDJ-003",
+      "MGSE-010",
+      "MRDE-203"
+    ]
+  },
+  {
+    "code": "PGDET",
+    "title": "IGNOU PGDET Programme",
+    "assignments_count": 13,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MES-131",
+      "MES-132",
+      "MES-133",
+      "MES-134"
+    ]
+  },
+  {
+    "code": "PGDRD",
+    "title": "Post Graduate Diploma in Rural Development",
+    "assignments_count": 13,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MRD-201",
+      "MRD-202",
+      "MRD-203",
+      "MRDE-201",
+      "MRDE-202",
+      "MRDE-203"
+    ]
+  },
+  {
+    "code": "ACISE",
+    "title": "IGNOU ACISE Programme",
+    "assignments_count": 12,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "OSEI-041",
+      "OSEI-042",
+      "OSEI-043",
+      "OSEI-044"
+    ]
+  },
+  {
+    "code": "BAM(FYUP)",
+    "title": "IGNOU BAM(FYUP) Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BEGC-131",
+      "BEGC-132",
+      "BEGS-185",
+      "BESM-162",
+      "BHDM-161",
+      "BHIS-183"
+    ]
+  },
+  {
+    "code": "BAVTM",
+    "title": "IGNOU BAVTM Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BTME-141",
+      "BTME-143",
+      "BTME-144",
+      "BTMG-171",
+      "BTMG-172",
+      "BTMS-185"
+    ]
+  },
+  {
+    "code": "CAFE",
+    "title": "IGNOU CAFE Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BFE-101",
+      "BFE-102",
+      "BFEE-101",
+      "BFEE-102",
+      "BFEE-103",
+      "BFEE-104"
+    ]
+  },
+  {
+    "code": "CVAP",
+    "title": "IGNOU CVAP Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "OVA-001",
+      "OVA-002",
+      "OVA-003",
+      "OVAL-004",
+      "OVAL-005",
+      "OVAL-006"
+    ]
+  },
+  {
+    "code": "DAFE",
+    "title": "IGNOU DAFE Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BFE-101",
+      "BFE-102",
+      "BFEE-101",
+      "BFEE-102",
+      "BFEE-103",
+      "BFEE-104"
+    ]
+  },
+  {
+    "code": "DECE",
+    "title": "Diploma in Early Childhood Care and Education",
+    "assignments_count": 12,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "DECE-01",
+      "DECE-02",
+      "DECE-03"
+    ]
+  },
+  {
+    "code": "DTS",
+    "title": "IGNOU DTS Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6"
+    ]
+  },
+  {
+    "code": "DTSOL",
+    "title": "IGNOU DTSOL Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6"
+    ]
+  },
+  {
+    "code": "MAHD",
+    "title": "IGNOU MAHD Programme",
+    "assignments_count": 12,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MHD-02",
+      "MHD-03",
+      "MHD-05",
+      "MHD-14",
+      "MHD-15",
+      "MHD-21",
+      "MHD-22",
+      "MHD-23",
+      "MHD-24"
+    ]
+  },
+  {
+    "code": "MARUS",
+    "title": "IGNOU MARUS Programme",
+    "assignments_count": 12,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MRU-001",
+      "MRU-002",
+      "MRU-003",
+      "MRU-004",
+      "MRU-005",
+      "MRU-006",
+      "MRU-007",
+      "MRU-008",
+      "MRU-009",
+      "MRU-010",
+      "MRU-011",
+      "MRUP-012"
+    ]
+  },
+  {
+    "code": "MSCDSA",
+    "title": "IGNOU MSCDSA Programme",
+    "assignments_count": 12,
+    "subjects_count": 12,
+    "sample_subjects": [
+      "MCS-061",
+      "MCS-062",
+      "MCS-063",
+      "MCS-066",
+      "MCS-067",
+      "MCS-068",
+      "MCS-207",
+      "MCS-224",
+      "MCSL-064",
+      "MCSL-065",
+      "MCSL-069",
+      "MCSL-070"
+    ]
+  },
+  {
+    "code": "PGDCJ-OLD",
+    "title": "IGNOU PGDCJ-OLD Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MLE-011",
+      "MLE-012",
+      "MLE-013",
+      "MLE-014",
+      "MLE-015",
+      "MLE-016"
+    ]
+  },
+  {
+    "code": "PGDDVS",
+    "title": "IGNOU PGDDVS Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MDV-004",
+      "MDV-101",
+      "MDV-102",
+      "MDV-103",
+      "MDV-106",
+      "MDV-109"
+    ]
+  },
+  {
+    "code": "PGDEMA",
+    "title": "IGNOU PGDEMA Programme",
+    "assignments_count": 12,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MES-041",
+      "MES-042",
+      "MES-043",
+      "MES-044",
+      "MES-045",
+      "MES-046",
+      "MES-047",
+      "MES-048"
+    ]
+  },
+  {
+    "code": "PGDGI",
+    "title": "IGNOU PGDGI Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MGY-005",
+      "MGY-006",
+      "MGY-007",
+      "MGY-101",
+      "MGY-102",
+      "MGY-103"
+    ]
+  },
+  {
+    "code": "PGDRDOL",
+    "title": "IGNOU PGDRDOL Programme",
+    "assignments_count": 12,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MRD-201",
+      "MRD-202",
+      "MRD-203",
+      "MRDE-201",
+      "MRDE-202",
+      "MRDE-203"
+    ]
+  },
+  {
+    "code": "MAENOH",
+    "title": "IGNOU MAENOH Programme",
+    "assignments_count": 11,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "MEV-001",
+      "MEV-002",
+      "MEV-003",
+      "MEV-004",
+      "MEV-005",
+      "MEVE-001",
+      "MEVE-002",
+      "MEVE-003",
+      "MEVE-004",
+      "MEVE-005",
+      "MGY-001"
+    ]
+  },
+  {
+    "code": "MAFL",
+    "title": "IGNOU MAFL Programme",
+    "assignments_count": 11,
+    "subjects_count": 11,
+    "sample_subjects": [
+      "BFLS-183",
+      "MFL-001",
+      "MFL-002",
+      "MFL-003",
+      "MFL-004",
+      "MFL-005",
+      "MFL-007",
+      "MFL-009",
+      "MFL-010",
+      "MFLI-008",
+      "MFLP-011"
+    ]
+  },
+  {
+    "code": "MFAP",
+    "title": "IGNOU MFAP Programme",
+    "assignments_count": 11,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MVA-020",
+      "MVA-023",
+      "MVAL-021",
+      "MVAL-022",
+      "MVAL-024",
+      "MVAL-025",
+      "MVAL-028"
+    ]
+  },
+  {
+    "code": "PGDBP",
+    "title": "IGNOU PGDBP Programme",
+    "assignments_count": 11,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MBP-001",
+      "MBP-002",
+      "MBP-003",
+      "MBP-004",
+      "MBP-005",
+      "MBP-006",
+      "MBP-007"
+    ]
+  },
+  {
+    "code": "PGDIBO",
+    "title": "Post Graduate Diploma in International Business Operations",
+    "assignments_count": 11,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "IBO-01",
+      "IBO-02",
+      "IBO-03",
+      "IBO-04",
+      "IBO-05",
+      "IBO-06"
+    ]
+  },
+  {
+    "code": "PGDMIDI",
+    "title": "IGNOU PGDMIDI Programme",
+    "assignments_count": 11,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MDI-001",
+      "MDI-002",
+      "MDI-003",
+      "MDI-004",
+      "MDI-005",
+      "MDI-006",
+      "MDIE-001",
+      "MDIE-002",
+      "MPSE-001",
+      "MPSE-005"
+    ]
+  },
+  {
+    "code": "CIT",
+    "title": "IGNOU CIT Programme",
+    "assignments_count": 10,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "CIT-001",
+      "CIT-002",
+      "CIT-003",
+      "CITL-001"
+    ]
+  },
+  {
+    "code": "CITOL",
+    "title": "IGNOU CITOL Programme",
+    "assignments_count": 10,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "CIT-001",
+      "CIT-002",
+      "CIT-003",
+      "CITL-001"
+    ]
+  },
+  {
+    "code": "CVG",
+    "title": "IGNOU CVG Programme",
+    "assignments_count": 10,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "CVG-001",
+      "CVG-002",
+      "CVG-003",
+      "CVG-004"
+    ]
+  },
+  {
+    "code": "DOHRT",
+    "title": "IGNOU DOHRT Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BAP-002",
+      "BAPI-004",
+      "BAPI-005",
+      "BAPI-006",
+      "BAPI-007"
+    ]
+  },
+  {
+    "code": "DSCDM",
+    "title": "IGNOU DSCDM Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MIO-001",
+      "MIO-002",
+      "MIO-003",
+      "MIO-004",
+      "MIO-005"
+    ]
+  },
+  {
+    "code": "DUL",
+    "title": "IGNOU DUL Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "OUL-003",
+      "OULE-001",
+      "OULE-002",
+      "OULE-005",
+      "OULP-001"
+    ]
+  },
+  {
+    "code": "DULOL",
+    "title": "IGNOU DULOL Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "OUL-003",
+      "OULE-001",
+      "OULE-002",
+      "OULE-005",
+      "OULP-001"
+    ]
+  },
+  {
+    "code": "MAHN",
+    "title": "IGNOU MAHN Programme",
+    "assignments_count": 10,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MHN-001",
+      "MHN-002",
+      "MHN-003",
+      "MHN-004",
+      "MHN-005",
+      "MHN-006",
+      "MHN-007",
+      "MHN-008",
+      "MHN-009",
+      "MHN-010"
+    ]
+  },
+  {
+    "code": "MSCHSC",
+    "title": "IGNOU MSCHSC Programme",
+    "assignments_count": 10,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MDV-110",
+      "MHC-001",
+      "MHC-002",
+      "MHC-003",
+      "MHC-004",
+      "MHC-005",
+      "MHC-006",
+      "MHC-007",
+      "MHC-008",
+      "MHC-009"
+    ]
+  },
+  {
+    "code": "PGCGPSOL",
+    "title": "IGNOU PGCGPSOL Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MGPE-007",
+      "MGPE-008",
+      "MGPE-010",
+      "MGPE-011",
+      "MGPE-013"
+    ]
+  },
+  {
+    "code": "PGDAB",
+    "title": "IGNOU PGDAB Programme",
+    "assignments_count": 10,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MAM-051",
+      "MAM-052",
+      "MAM-053",
+      "MAM-054",
+      "MAM-055",
+      "MAM-056",
+      "MAM-057"
+    ]
+  },
+  {
+    "code": "PGDAML",
+    "title": "IGNOU PGDAML Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEG-05",
+      "MEG-06",
+      "MEG-11",
+      "MEG-17",
+      "MEG-18"
+    ]
+  },
+  {
+    "code": "PGDCFT",
+    "title": "IGNOU PGDCFT Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MCFT-001",
+      "MCFT-002",
+      "MCFT-003",
+      "MCFT-004",
+      "MCFT-005"
+    ]
+  },
+  {
+    "code": "PGDECFE",
+    "title": "IGNOU PGDECFE Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MCD-001",
+      "MCD-002",
+      "MCD-003",
+      "MCD-004",
+      "MCD-005"
+    ]
+  },
+  {
+    "code": "PGDENOH",
+    "title": "IGNOU PGDENOH Programme",
+    "assignments_count": 10,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MEV-001",
+      "MEV-002",
+      "MEV-003",
+      "MEV-004",
+      "MEV-005",
+      "MEVE-001",
+      "MEVE-002",
+      "MEVE-003",
+      "MEVE-004",
+      "MEVE-005"
+    ]
+  },
+  {
+    "code": "PGDENOHOL",
+    "title": "IGNOU PGDENOHOL Programme",
+    "assignments_count": 10,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MEV-001",
+      "MEV-002",
+      "MEV-003",
+      "MEV-004",
+      "MEV-005",
+      "MEVE-001",
+      "MEVE-002",
+      "MEVE-003",
+      "MEVE-004",
+      "MEVE-005"
+    ]
+  },
+  {
+    "code": "PGDFSQM",
+    "title": "IGNOU PGDFSQM Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MVP-001",
+      "MVP-002",
+      "MVP-003",
+      "MVP-004",
+      "MVPI-001"
+    ]
+  },
+  {
+    "code": "PGDGPSOL",
+    "title": "IGNOU PGDGPSOL Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MGPE-007",
+      "MGPE-008",
+      "MGPE-010",
+      "MGPE-011",
+      "MGPE-013"
+    ]
+  },
+  {
+    "code": "PGDNLEG",
+    "title": "IGNOU PGDNLEG Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEG-05",
+      "MEG-08",
+      "MEG-09",
+      "MEG-12",
+      "MEG-19"
+    ]
+  },
+  {
+    "code": "PGDSLM",
+    "title": "IGNOU PGDSLM Programme",
+    "assignments_count": 10,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MES-004",
+      "MES-005",
+      "MES-006",
+      "MES-007",
+      "MES-008"
+    ]
+  },
+  {
+    "code": "PGDSS",
+    "title": "IGNOU PGDSS Programme",
+    "assignments_count": 10,
+    "subjects_count": 10,
+    "sample_subjects": [
+      "MSD-011",
+      "MSD-012",
+      "MSD-013",
+      "MSD-014",
+      "MSD-015",
+      "MSD-016",
+      "MSD-017",
+      "MSD-019",
+      "MSD-020",
+      "MSD-021"
+    ]
+  },
+  {
+    "code": "PGDT",
+    "title": "Post Graduate Diploma in Translation",
+    "assignments_count": 10,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MTT-051",
+      "MTT-052",
+      "MTT-053",
+      "MTTP-054"
+    ]
+  },
+  {
+    "code": "PGDWGSR",
+    "title": "IGNOU PGDWGSR Programme",
+    "assignments_count": 10,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MWG-101",
+      "MWG-102",
+      "MWG-103",
+      "MWG-104"
+    ]
+  },
+  {
+    "code": "CPATHA",
+    "title": "IGNOU CPATHA Programme",
+    "assignments_count": 9,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "OTH-001",
+      "OVA-001",
+      "OVA-002"
+    ]
+  },
+  {
+    "code": "MADE",
+    "title": "IGNOU MADE Programme",
+    "assignments_count": 9,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MDE-411",
+      "MDE-412",
+      "MDE-413",
+      "MDE-414",
+      "MDE-415",
+      "MDE-416",
+      "MDE-417",
+      "MDE-419",
+      "MDE-518"
+    ]
+  },
+  {
+    "code": "MADEOL",
+    "title": "IGNOU MADEOL Programme",
+    "assignments_count": 9,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MDE-411",
+      "MDE-412",
+      "MDE-413",
+      "MDE-414",
+      "MDE-415",
+      "MDE-416",
+      "MDE-417",
+      "MDE-419",
+      "MDE-518"
+    ]
+  },
+  {
+    "code": "MADP",
+    "title": "IGNOU MADP Programme",
+    "assignments_count": 9,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MVA-026",
+      "MVA-029",
+      "MVAL-027",
+      "MVAL-028",
+      "MVAL-030",
+      "MVAL-031"
+    ]
+  },
+  {
+    "code": "MAGPSOL",
+    "title": "IGNOU MAGPSOL Programme",
+    "assignments_count": 9,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MGPE-007",
+      "MGPE-008",
+      "MGPE-010",
+      "MGPE-011",
+      "MGPE-013"
+    ]
+  },
+  {
+    "code": "MSCENV",
+    "title": "IGNOU MSCENV Programme",
+    "assignments_count": 9,
+    "subjects_count": 9,
+    "sample_subjects": [
+      "MEV-011",
+      "MEV-012",
+      "MEV-013",
+      "MEV-014",
+      "MEV-015",
+      "MEV-016",
+      "MEV-017",
+      "MEV-018",
+      "MEV-019"
+    ]
+  },
+  {
+    "code": "MSKOL",
+    "title": "IGNOU MSKOL Programme",
+    "assignments_count": 9,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MSK-001",
+      "MSK-002",
+      "MSK-003",
+      "MSK-004",
+      "MSK-005",
+      "MSK-006",
+      "MSK-007",
+      "MSK-008"
+    ]
+  },
+  {
+    "code": "PGDESD",
+    "title": "IGNOU PGDESD Programme",
+    "assignments_count": 9,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MED-001",
+      "MED-002",
+      "MED-003",
+      "MED-004",
+      "MED-005",
+      "MED-006",
+      "MED-007",
+      "MED-008"
+    ]
+  },
+  {
+    "code": "BATS",
+    "title": "IGNOU BATS Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BTMS-185",
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6",
+      "TS-7"
+    ]
+  },
+  {
+    "code": "BATSOL",
+    "title": "IGNOU BATSOL Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BTMS-185",
+      "TS-1",
+      "TS-2",
+      "TS-3",
+      "TS-4",
+      "TS-5",
+      "TS-6",
+      "TS-7"
+    ]
+  },
+  {
+    "code": "CCJSW",
+    "title": "IGNOU CCJSW Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MLE-016",
+      "MSW-131",
+      "MSW-132",
+      "MSW-133"
+    ]
+  },
+  {
+    "code": "CIG",
+    "title": "IGNOU CIG Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "NES-101",
+      "NES-102",
+      "NES-103",
+      "NES-104"
+    ]
+  },
+  {
+    "code": "CIS",
+    "title": "IGNOU CIS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BLP-001",
+      "BLP-004",
+      "BLPI-002",
+      "BLPI-003"
+    ]
+  },
+  {
+    "code": "CLIS",
+    "title": "IGNOU CLIS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BLI-011",
+      "BLII-012",
+      "BLII-013",
+      "BLII-014"
+    ]
+  },
+  {
+    "code": "CSCDM",
+    "title": "IGNOU CSCDM Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MIO-001",
+      "MIO-002",
+      "MIO-003",
+      "MIO-004"
+    ]
+  },
+  {
+    "code": "CSWATT",
+    "title": "IGNOU CSWATT Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BWA-001",
+      "BWA-002",
+      "BWA-003",
+      "BWA-004"
+    ]
+  },
+  {
+    "code": "CTRBS",
+    "title": "IGNOU CTRBS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BSW-041",
+      "BSW-042",
+      "BSW-043",
+      "BSW-044"
+    ]
+  },
+  {
+    "code": "CTRBSOL",
+    "title": "IGNOU CTRBSOL Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BSW-041",
+      "BSW-042",
+      "BSW-043",
+      "BSW-044"
+    ]
+  },
+  {
+    "code": "DMT",
+    "title": "IGNOU DMT Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "BPVI-021",
+      "BPVI-022",
+      "BPVI-023",
+      "BPVI-024",
+      "BPVI-025",
+      "BPVI-026",
+      "BPVI-027",
+      "BPVI-028"
+    ]
+  },
+  {
+    "code": "DNHE",
+    "title": "Diploma in Nutrition and Health Education",
+    "assignments_count": 8,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "DNHE-1",
+      "DNHE-2",
+      "DNHE-3"
+    ]
+  },
+  {
+    "code": "DNHEOL",
+    "title": "IGNOU DNHEOL Programme",
+    "assignments_count": 8,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "DNHE-1",
+      "DNHE-2",
+      "DNHE-3"
+    ]
+  },
+  {
+    "code": "DPLAD",
+    "title": "IGNOU DPLAD Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BPR001",
+      "BPR002",
+      "BPR003",
+      "BPR005"
+    ]
+  },
+  {
+    "code": "DPVE",
+    "title": "IGNOU DPVE Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BEDS-005",
+      "BEDS-006",
+      "BEDS-101",
+      "BEDS-102"
+    ]
+  },
+  {
+    "code": "MAARB",
+    "title": "IGNOU MAARB Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MAL-001",
+      "MAL-002",
+      "MAL-003",
+      "MAL-005",
+      "MAL-006",
+      "MAL-007",
+      "MALP-004",
+      "MALP-008"
+    ]
+  },
+  {
+    "code": "MAJY",
+    "title": "IGNOU MAJY Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MJY-001",
+      "MJY-002",
+      "MJY-003",
+      "MJY-004",
+      "MJY-005",
+      "MJY-006",
+      "MJY-007",
+      "MJY-008"
+    ]
+  },
+  {
+    "code": "MAPS",
+    "title": "IGNOU MAPS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MPS-102",
+      "MPS-104",
+      "MPS-107",
+      "MPS-109"
+    ]
+  },
+  {
+    "code": "MARD",
+    "title": "IGNOU MARD Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MRD-004",
+      "MRDE-002",
+      "MRDE-003",
+      "MRDE-004"
+    ]
+  },
+  {
+    "code": "MAVS",
+    "title": "IGNOU MAVS Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MVS-001",
+      "MVS-002",
+      "MVS-003",
+      "MVS-004",
+      "MVS-005",
+      "MVS-006",
+      "MVS-007",
+      "MVS-008"
+    ]
+  },
+  {
+    "code": "PGCCL",
+    "title": "IGNOU PGCCL Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MIR-011",
+      "MIR-012",
+      "MIR-013",
+      "MIR-014",
+      "MIR-111",
+      "MIR-112",
+      "MIR-113",
+      "MIR-114"
+    ]
+  },
+  {
+    "code": "PGCINDS",
+    "title": "IGNOU PGCINDS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MIS-021",
+      "MIS-022",
+      "MIS-023",
+      "MIS-024"
+    ]
+  },
+  {
+    "code": "PGDAW",
+    "title": "IGNOU PGDAW Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MAW-001",
+      "MAW-002",
+      "MAW-003",
+      "MAW-004"
+    ]
+  },
+  {
+    "code": "PGDFCS",
+    "title": "IGNOU PGDFCS Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MFC-001",
+      "MFC-003",
+      "MFC-007",
+      "MFC-009"
+    ]
+  },
+  {
+    "code": "PGDHE",
+    "title": "IGNOU PGDHE Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MES-101",
+      "MES-102",
+      "MES-103",
+      "MES-104"
+    ]
+  },
+  {
+    "code": "PGDIPR",
+    "title": "IGNOU PGDIPR Programme",
+    "assignments_count": 8,
+    "subjects_count": 8,
+    "sample_subjects": [
+      "MIP-101",
+      "MIP-102",
+      "MIP-103",
+      "MIP-104",
+      "MIP-105",
+      "MIP-106",
+      "MIP-107",
+      "MIP-108"
+    ]
+  },
+  {
+    "code": "PGDMH",
+    "title": "IGNOU PGDMH Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MPC-051",
+      "MPC-052",
+      "MPC-053",
+      "MPC-054"
+    ]
+  },
+  {
+    "code": "PGDNOV",
+    "title": "IGNOU PGDNOV Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MEG-03",
+      "MEG-05",
+      "MEG-11",
+      "MEG-19"
+    ]
+  },
+  {
+    "code": "PGDRPC",
+    "title": "IGNOU PGDRPC Programme",
+    "assignments_count": 8,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MPC-071",
+      "MPC-072",
+      "MPC-073",
+      "MPC-074"
+    ]
+  },
+  {
+    "code": "BAMSAPS",
+    "title": "IGNOU BAMSAPS Programme",
+    "assignments_count": 7,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BCOC-132",
+      "BCOE-141",
+      "BCOLA-138",
+      "BECC-101",
+      "BERC-131",
+      "BEVAE-181",
+      "BTMC-134"
+    ]
+  },
+  {
+    "code": "BCOMAPS",
+    "title": "IGNOU BCOMAPS Programme",
+    "assignments_count": 7,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BCOC-131",
+      "BCOC-132",
+      "BCOC-133",
+      "BCOC-134",
+      "BCOC-135",
+      "BCOC-136",
+      "BEVAE-181"
+    ]
+  },
+  {
+    "code": "CESEIHI",
+    "title": "IGNOU CESEIHI Programme",
+    "assignments_count": 7,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BCD-101",
+      "BCD-104",
+      "BCD-105",
+      "BPAE-143"
+    ]
+  },
+  {
+    "code": "DACM",
+    "title": "IGNOU DACM Programme",
+    "assignments_count": 7,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "BAM-001",
+      "BAM-002",
+      "BAM-003",
+      "BAM-004",
+      "BAM-005",
+      "BAM-006"
+    ]
+  },
+  {
+    "code": "DBPOFA",
+    "title": "IGNOU DBPOFA Programme",
+    "assignments_count": 7,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "BPOI-006",
+      "BPOI-007",
+      "BPOI-101",
+      "BPOI-102",
+      "BPOI-103",
+      "BPOI-104",
+      "BPOI-105"
+    ]
+  },
+  {
+    "code": "PGDAIC",
+    "title": "IGNOU PGDAIC Programme",
+    "assignments_count": 7,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MNM-021",
+      "MNM-022",
+      "MNM-023",
+      "MNM-024",
+      "MNM-025",
+      "MNM-026",
+      "MNM-027"
+    ]
+  },
+  {
+    "code": "PGDLAN",
+    "title": "IGNOU PGDLAN Programme",
+    "assignments_count": 7,
+    "subjects_count": 7,
+    "sample_subjects": [
+      "MLI-001",
+      "MLI-002",
+      "MLI-003",
+      "MLI-004",
+      "MLI-005",
+      "MLI-006",
+      "MLI-007"
+    ]
+  },
+  {
+    "code": "PGDWI",
+    "title": "IGNOU PGDWI Programme",
+    "assignments_count": 7,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MEG-05",
+      "MEG-07",
+      "MEG-10",
+      "MEG-14"
+    ]
+  },
+  {
+    "code": "PGDWM",
+    "title": "IGNOU PGDWM Programme",
+    "assignments_count": 7,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MEG-05",
+      "MEG-13",
+      "MEG-14",
+      "MEG-16"
+    ]
+  },
+  {
+    "code": "CAHC",
+    "title": "IGNOU CAHC Programme",
+    "assignments_count": 6,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "CNS-AH-001",
+      "CNS-AH-002"
+    ]
+  },
+  {
+    "code": "CAHT",
+    "title": "IGNOU CAHT Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BLE-031",
+      "BLE-032",
+      "BLE-033"
+    ]
+  },
+  {
+    "code": "CCP",
+    "title": "IGNOU CCP Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "CPI-101",
+      "CPI-102",
+      "CPI-103"
+    ]
+  },
+  {
+    "code": "CFN",
+    "title": "IGNOU CFN Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "CFN-1",
+      "CFN-2",
+      "CFN-3"
+    ]
+  },
+  {
+    "code": "CFNOL",
+    "title": "IGNOU CFNOL Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "CFN-1",
+      "CFN-2",
+      "CFN-3"
+    ]
+  },
+  {
+    "code": "CGAS",
+    "title": "IGNOU CGAS Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MGS-41",
+      "MGS-42",
+      "MGS-43"
+    ]
+  },
+  {
+    "code": "CGSL",
+    "title": "IGNOU CGSL Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BGS-011",
+      "BGS-012",
+      "BGS-013"
+    ]
+  },
+  {
+    "code": "CPAHM",
+    "title": "IGNOU CPAHM Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "OMU-001",
+      "OVA-001",
+      "OVA-002"
+    ]
+  },
+  {
+    "code": "CPDT",
+    "title": "IGNOU CPDT Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BES-061",
+      "BES-062",
+      "BES-063"
+    ]
+  },
+  {
+    "code": "CPF",
+    "title": "IGNOU CPF Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "OLP-001",
+      "OLPI-001",
+      "OLPI-002"
+    ]
+  },
+  {
+    "code": "CPSCM",
+    "title": "IGNOU CPSCM Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BGP-001",
+      "BGP-002",
+      "BGP-003"
+    ]
+  },
+  {
+    "code": "CPY",
+    "title": "IGNOU CPY Programme",
+    "assignments_count": 6,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BYG-001",
+      "BYG-002"
+    ]
+  },
+  {
+    "code": "CVAA",
+    "title": "IGNOU CVAA Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "OVA-001",
+      "OVA-002",
+      "OVA-003",
+      "OVAL-004",
+      "OVAL-007",
+      "OVAL-008"
+    ]
+  },
+  {
+    "code": "MSCAIML",
+    "title": "IGNOU MSCAIML Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MCS-061",
+      "MCS-081",
+      "MCS-082",
+      "MCS-208",
+      "MCSL-083",
+      "MCSL-209"
+    ]
+  },
+  {
+    "code": "PGDAPP",
+    "title": "IGNOU PGDAPP Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MJM-001",
+      "MJM-002",
+      "MJM-003"
+    ]
+  },
+  {
+    "code": "PGDBLT",
+    "title": "IGNOU PGDBLT Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MEG-01",
+      "MEG-03",
+      "MEG-05"
+    ]
+  },
+  {
+    "code": "PGDDC",
+    "title": "IGNOU PGDDC Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MDC-001",
+      "MDC-002",
+      "MDC-003",
+      "MDC-004",
+      "MDC-005",
+      "MDC-006"
+    ]
+  },
+  {
+    "code": "PGDDCOL",
+    "title": "IGNOU PGDDCOL Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MDC-001",
+      "MDC-002",
+      "MDC-003",
+      "MDC-004",
+      "MDC-005",
+      "MDC-006"
+    ]
+  },
+  {
+    "code": "PGDPSM",
+    "title": "IGNOU PGDPSM Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MVE-001",
+      "MVE-002",
+      "MVE-003",
+      "MVE-004",
+      "MVE-005",
+      "MVE-006"
+    ]
+  },
+  {
+    "code": "PGDTRBS",
+    "title": "IGNOU PGDTRBS Programme",
+    "assignments_count": 6,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MEDS-021",
+      "MEDS-022",
+      "MEDS-023"
+    ]
+  },
+  {
+    "code": "PGDWAM",
+    "title": "IGNOU PGDWAM Programme",
+    "assignments_count": 6,
+    "subjects_count": 6,
+    "sample_subjects": [
+      "MEV-018",
+      "MEV-051",
+      "MEV-052",
+      "MEV-053",
+      "MEVE-012",
+      "MEVE-019"
+    ]
+  },
+  {
+    "code": "CFE",
+    "title": "IGNOU CFE Programme",
+    "assignments_count": 5,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BEG-004",
+      "BEG-005",
+      "BEG-006"
+    ]
+  },
+  {
+    "code": "CFL",
+    "title": "IGNOU CFL Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BFLI-001",
+      "BFLI-002",
+      "BFLI-003",
+      "BFLI-004",
+      "BFLS-183"
+    ]
+  },
+  {
+    "code": "CFLOL",
+    "title": "IGNOU CFLOL Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BFLI-001",
+      "BFLI-002",
+      "BFLI-003",
+      "BFLI-004",
+      "BFLS-183"
+    ]
+  },
+  {
+    "code": "CMAD",
+    "title": "IGNOU CMAD Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BCS-091",
+      "BCS-092",
+      "BCS-093",
+      "BCS-094",
+      "BCSL-091"
+    ]
+  },
+  {
+    "code": "DCEOL",
+    "title": "IGNOU DCEOL Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "DCE-01",
+      "DCE-02",
+      "DCE-03",
+      "DCE-04",
+      "DCE-05"
+    ]
+  },
+  {
+    "code": "DEVMT",
+    "title": "IGNOU DEVMT Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "BHC-011",
+      "BHC-012",
+      "BHC-013",
+      "BHC-014",
+      "BHC-015"
+    ]
+  },
+  {
+    "code": "MAEG",
+    "title": "IGNOU MAEG Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEG-03",
+      "MEG-06",
+      "MEG-07",
+      "MEG-09",
+      "MEG-13"
+    ]
+  },
+  {
+    "code": "MTTM_NEW",
+    "title": "IGNOU MTTM_NEW Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MTTM-101",
+      "MTTM-102",
+      "MTTM-103",
+      "MTTM-104",
+      "MTTM-105"
+    ]
+  },
+  {
+    "code": "PGCAR",
+    "title": "IGNOU PGCAR Programme",
+    "assignments_count": 5,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MTT-031",
+      "MTT-032",
+      "MTT-033"
+    ]
+  },
+  {
+    "code": "PGCBHT",
+    "title": "IGNOU PGCBHT Programme",
+    "assignments_count": 5,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MTT-001",
+      "MTT-002",
+      "MTT-003",
+      "MTTP-001"
+    ]
+  },
+  {
+    "code": "PGDBD",
+    "title": "IGNOU PGDBD Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MSK-031",
+      "MSK-032",
+      "MSK-033",
+      "MSK-034",
+      "MSK-035"
+    ]
+  },
+  {
+    "code": "PGDCSR",
+    "title": "IGNOU PGDCSR Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEDS-051",
+      "MEDS-052",
+      "MEDS-054",
+      "MEDSE-046",
+      "MSW-009"
+    ]
+  },
+  {
+    "code": "PGDDE",
+    "title": "IGNOU PGDDE Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MDE-411",
+      "MDE-412",
+      "MDE-413",
+      "MDE-414",
+      "MDE-518"
+    ]
+  },
+  {
+    "code": "PGDDEOL",
+    "title": "IGNOU PGDDEOL Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MDE-411",
+      "MDE-412",
+      "MDE-413",
+      "MDE-414",
+      "MDE-518"
+    ]
+  },
+  {
+    "code": "PGDEVS",
+    "title": "IGNOU PGDEVS Programme",
+    "assignments_count": 5,
+    "subjects_count": 5,
+    "sample_subjects": [
+      "MEV-011",
+      "MEV-014",
+      "MEV-015",
+      "MEV-016",
+      "MEV-017"
+    ]
+  },
+  {
+    "code": "BAVMSME",
+    "title": "IGNOU BAVMSME Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BERC-133",
+      "BERE-143",
+      "BERE-144",
+      "BERG-172"
+    ]
+  },
+  {
+    "code": "BSCFFAD",
+    "title": "IGNOU BSCFFAD Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BFADC-101",
+      "BFADC-103",
+      "BFADM-162",
+      "BFADM-168"
+    ]
+  },
+  {
+    "code": "CBKG",
+    "title": "IGNOU CBKG Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "CBKG-001",
+      "CBKG-002",
+      "CBKG-003",
+      "CBKG-004"
+    ]
+  },
+  {
+    "code": "CCH",
+    "title": "IGNOU CCH Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BNS-041",
+      "BNS-042"
+    ]
+  },
+  {
+    "code": "CCLBL",
+    "title": "IGNOU CCLBL Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BLE-011",
+      "BLE-012",
+      "BLE-013",
+      "BLE-014"
+    ]
+  },
+  {
+    "code": "CCR",
+    "title": "IGNOU CCR Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BJM-001",
+      "BJM-002"
+    ]
+  },
+  {
+    "code": "CDM",
+    "title": "IGNOU CDM Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "CDM-01",
+      "CDM-02"
+    ]
+  },
+  {
+    "code": "CES",
+    "title": "IGNOU CES Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "AHE-001",
+      "TS-5"
+    ]
+  },
+  {
+    "code": "CEVMT",
+    "title": "IGNOU CEVMT Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BCOLA-138",
+      "BHC-011",
+      "BHC-012",
+      "BHC-013"
+    ]
+  },
+  {
+    "code": "CFDE",
+    "title": "IGNOU CFDE Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BFD-074",
+      "BFDI-071",
+      "BFDI-072",
+      "BFDI-073"
+    ]
+  },
+  {
+    "code": "CGHC",
+    "title": "IGNOU CGHC Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BHT-106",
+      "BHT-107"
+    ]
+  },
+  {
+    "code": "CHR",
+    "title": "IGNOU CHR Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "CHR-011",
+      "CHR-012"
+    ]
+  },
+  {
+    "code": "CIHL",
+    "title": "IGNOU CIHL Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BLE-035",
+      "BLE-036",
+      "BLE-037",
+      "BLEPP-38"
+    ]
+  },
+  {
+    "code": "CNCC",
+    "title": "IGNOU CNCC Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "CNCC-1",
+      "CNCC-2"
+    ]
+  },
+  {
+    "code": "COF",
+    "title": "IGNOU COF Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BAP-001",
+      "BAPI-001",
+      "BAPI-002",
+      "BAPI-003"
+    ]
+  },
+  {
+    "code": "CPEL",
+    "title": "IGNOU CPEL Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BPEL-011",
+      "BPEL-012"
+    ]
+  },
+  {
+    "code": "CSWCJS",
+    "title": "IGNOU CSWCJS Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "MSW-031",
+      "MSW-032"
+    ]
+  },
+  {
+    "code": "CSWM",
+    "title": "IGNOU CSWM Programme",
+    "assignments_count": 4,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BEV-001",
+      "BEV-002",
+      "BEV-003"
+    ]
+  },
+  {
+    "code": "CTPM",
+    "title": "IGNOU CTPM Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "AMT-01",
+      "LMT-01"
+    ]
+  },
+  {
+    "code": "CTS",
+    "title": "IGNOU CTS Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "TS-1",
+      "TS-2"
+    ]
+  },
+  {
+    "code": "CTSOL",
+    "title": "IGNOU CTSOL Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "TS-1",
+      "TS-2"
+    ]
+  },
+  {
+    "code": "CUL",
+    "title": "IGNOU CUL Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "OUL-001",
+      "OUL-002"
+    ]
+  },
+  {
+    "code": "CULOL",
+    "title": "IGNOU CULOL Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "OUL-001",
+      "OUL-002"
+    ]
+  },
+  {
+    "code": "DMOP",
+    "title": "IGNOU DMOP Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BSSI-011",
+      "BSSI-012",
+      "BSSI-013",
+      "BSSI-015"
+    ]
+  },
+  {
+    "code": "DTG",
+    "title": "IGNOU DTG Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "DTG-001",
+      "DTG-002",
+      "DTG-003",
+      "DTG-004"
+    ]
+  },
+  {
+    "code": "DTH",
+    "title": "IGNOU DTH Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "BTH-001",
+      "BTHI-004",
+      "BTHI-005",
+      "BTHL-002"
+    ]
+  },
+  {
+    "code": "PGCAIC",
+    "title": "IGNOU PGCAIC Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MNM-021",
+      "MNM-022",
+      "MNM-023",
+      "MNM-024"
+    ]
+  },
+  {
+    "code": "PGCAP",
+    "title": "IGNOU PGCAP Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MNR-001",
+      "MNR-002",
+      "MNRE-015",
+      "MNRE-16"
+    ]
+  },
+  {
+    "code": "PGCAPOL",
+    "title": "IGNOU PGCAPOL Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MNR-001",
+      "MNR-002",
+      "MNRE-015",
+      "MNRE-16"
+    ]
+  },
+  {
+    "code": "PGCMDM",
+    "title": "IGNOU PGCMDM Programme",
+    "assignments_count": 4,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "MME-011",
+      "MME-012"
+    ]
+  },
+  {
+    "code": "PGCMHT",
+    "title": "IGNOU PGCMHT Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MTT-001",
+      "MTT-004",
+      "MTT-005",
+      "MTTP-002"
+    ]
+  },
+  {
+    "code": "PGDAC",
+    "title": "IGNOU PGDAC Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MCH-001",
+      "MCH-002",
+      "MCH-003",
+      "MCH-004"
+    ]
+  },
+  {
+    "code": "PGDEME",
+    "title": "IGNOU PGDEME Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MNM-001",
+      "MNM-002",
+      "MNM-003",
+      "MNM-004"
+    ]
+  },
+  {
+    "code": "PGDEML",
+    "title": "IGNOU PGDEML Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MEV-003",
+      "MEVE-001",
+      "MEVE-003",
+      "MEVE-004"
+    ]
+  },
+  {
+    "code": "PGDPPED",
+    "title": "IGNOU PGDPPED Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MES-081",
+      "MES-082",
+      "MES-083",
+      "MES-084"
+    ]
+  },
+  {
+    "code": "PGDVS",
+    "title": "IGNOU PGDVS Programme",
+    "assignments_count": 4,
+    "subjects_count": 4,
+    "sample_subjects": [
+      "MVS-011",
+      "MVS-012",
+      "MVS-013",
+      "MVS-014"
+    ]
+  },
+  {
+    "code": "ACPDM",
+    "title": "IGNOU ACPDM Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BEE-001",
+      "BEE-002",
+      "BEE-003"
+    ]
+  },
+  {
+    "code": "CCPD",
+    "title": "IGNOU CCPD Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "OEE-001",
+      "OEE-002",
+      "OEEL-001"
+    ]
+  },
+  {
+    "code": "CESEIID",
+    "title": "IGNOU CESEIID Programme",
+    "assignments_count": 3,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BCD-106",
+      "BCD-107"
+    ]
+  },
+  {
+    "code": "CGL",
+    "title": "IGNOU CGL Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BGL-001",
+      "BGL-002",
+      "BGL-003"
+    ]
+  },
+  {
+    "code": "CGSCI",
+    "title": "IGNOU CGSCI Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BGS-002",
+      "BGS-003",
+      "BGS-004"
+    ]
+  },
+  {
+    "code": "CIB",
+    "title": "IGNOU CIB Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "OAPI-011",
+      "OAPI-012",
+      "OAPI-013"
+    ]
+  },
+  {
+    "code": "CNM",
+    "title": "IGNOU CNM Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BMS-001",
+      "BMS-002",
+      "BMS-003"
+    ]
+  },
+  {
+    "code": "CWHM",
+    "title": "IGNOU CWHM Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "ONR-001",
+      "ONR-002",
+      "ONR-003"
+    ]
+  },
+  {
+    "code": "DAPMER",
+    "title": "IGNOU DAPMER Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BHC-005",
+      "BHC-006",
+      "BHC-007"
+    ]
+  },
+  {
+    "code": "DAQ",
+    "title": "IGNOU DAQ Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "BAQ-001",
+      "BAQ-002",
+      "BAQ-003"
+    ]
+  },
+  {
+    "code": "PGCGI",
+    "title": "IGNOU PGCGI Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MGY-101",
+      "MGY-102",
+      "MGY-103"
+    ]
+  },
+  {
+    "code": "PGCIPWS",
+    "title": "IGNOU PGCIPWS Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MWR-01",
+      "MWR-02",
+      "MWR-03"
+    ]
+  },
+  {
+    "code": "PGCPP",
+    "title": "IGNOU PGCPP Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MIR-021",
+      "MIR-022",
+      "MIR-023"
+    ]
+  },
+  {
+    "code": "PGDGM",
+    "title": "IGNOU PGDGM Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MME-104",
+      "MME-105",
+      "MME-106"
+    ]
+  },
+  {
+    "code": "PGDHHM",
+    "title": "IGNOU PGDHHM Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MHH-101",
+      "MHH-102",
+      "MHH-103"
+    ]
+  },
+  {
+    "code": "PGDMCH",
+    "title": "IGNOU PGDMCH Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "MME-301",
+      "MME-302",
+      "MME-303"
+    ]
+  },
+  {
+    "code": "SSB",
+    "title": "IGNOU SSB Programme",
+    "assignments_count": 3,
+    "subjects_count": 3,
+    "sample_subjects": [
+      "SSB-001",
+      "SSB-002",
+      "SSB-003"
+    ]
+  },
+  {
+    "code": "ACPSD",
+    "title": "IGNOU ACPSD Programme",
+    "assignments_count": 2,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "ACPSD"
+    ]
+  },
+  {
+    "code": "BAAHD",
+    "title": "IGNOU BAAHD Programme",
+    "assignments_count": 2,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "BHDS-185"
+    ]
+  },
+  {
+    "code": "CAL",
+    "title": "IGNOU CAL Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BAL-001",
+      "BAL-002"
+    ]
+  },
+  {
+    "code": "CALOL",
+    "title": "IGNOU CALOL Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BAL-001",
+      "BAL-002"
+    ]
+  },
+  {
+    "code": "CAPMER",
+    "title": "IGNOU CAPMER Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BHC-005",
+      "BHC-006"
+    ]
+  },
+  {
+    "code": "CCITSK",
+    "title": "IGNOU CCITSK Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BPOI-006",
+      "BPOI-007"
+    ]
+  },
+  {
+    "code": "CESEIVI",
+    "title": "IGNOU CESEIVI Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BCD-102",
+      "BCD-103"
+    ]
+  },
+  {
+    "code": "CFAID",
+    "title": "IGNOU CFAID Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BNS-140",
+      "BNS-141"
+    ]
+  },
+  {
+    "code": "CHBHC",
+    "title": "IGNOU CHBHC Programme",
+    "assignments_count": 2,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "CNS-HC-001"
+    ]
+  },
+  {
+    "code": "CKLC",
+    "title": "IGNOU CKLC Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BKL-001",
+      "BKL-002"
+    ]
+  },
+  {
+    "code": "CSLC",
+    "title": "IGNOU CSLC Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BSL-001",
+      "BSL-002"
+    ]
+  },
+  {
+    "code": "CSLCOL",
+    "title": "IGNOU CSLCOL Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BSL-001",
+      "BSL-002"
+    ]
+  },
+  {
+    "code": "DCCN",
+    "title": "IGNOU DCCN Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "BNS-031",
+      "BNS-032"
+    ]
+  },
+  {
+    "code": "MPATHA",
+    "title": "IGNOU MPATHA Programme",
+    "assignments_count": 2,
+    "subjects_count": 2,
+    "sample_subjects": [
+      "MTH-031",
+      "MTH-034"
+    ]
+  },
+  {
+    "code": "PGDGPS",
+    "title": "IGNOU PGDGPS Programme",
+    "assignments_count": 2,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "MGPE-007"
+    ]
+  },
+  {
+    "code": "CMCHN",
+    "title": "IGNOU CMCHN Programme",
+    "assignments_count": 1,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "BNS-117"
+    ]
+  },
+  {
+    "code": "CNIN",
+    "title": "IGNOU CNIN Programme",
+    "assignments_count": 1,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "BNS-115"
+    ]
+  },
+  {
+    "code": "PGCIATIVI",
+    "title": "IGNOU PGCIATIVI Programme",
+    "assignments_count": 1,
+    "subjects_count": 1,
+    "sample_subjects": [
+      "MVEI-011"
+    ]
+  }
+]

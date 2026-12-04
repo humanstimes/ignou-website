@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "category": "Why IGNOUS & App",
+    "question": "Why did we create IGNOUS (ignous.in) and how does it help IGNOU students?",
+    "answer": "IGNOU's official resources are spread across dozens of different sub-domains (Samarth, eGyanKosh, Webservices, Regional Centers), making it frustrating for students to find the right session Assignment, Previous Year Question Paper (PYQ), or Study Material. IGNOUS fills this gap by providing a single, fast, SEO-organized platform with 5,720+ verified Assignments, 3,000+ Subject PYQ & Study Material hubs, step-by-step Video Solutions, and dedicated Student Support."
+  },
+  {
+    "id": 2,
+    "category": "Why IGNOUS & App",
+    "question": "Are the study materials, question papers, and assignments free on IGNOUS?",
+    "answer": "Yes! All official IGNOU Assignment Question Papers, Previous Year Question Papers (PYQs), eGyanKosh Study Material PDFs, Notifications, and YouTube Video Solutions on ignous.in are 100% free. Only select premium educator-prepared materials (such as ready-to-write Solved Assignments, Solved PYQ Answer Books, and Premium Guess Notes) inside our mobile app ('Ignou Materials' / 'IGNOUS' on Play Store) have a small nominal charge to help us cover server, hosting, and content creation costs."
+  },
+  {
+    "id": 3,
+    "category": "Assignments",
+    "question": "How do I know which IGNOU Assignment session (July 2026 / Jan 2027) is valid for me?",
+    "answer": "Check the 'Valid for Session' badge on our Assignments page. If you are submitting your assignments for the December 2026 Term-End Exam or March/April 2027 (for June 2027 TEE), download the latest 2026-27 TMA question paper listed for your Subject Code."
+  },
+  {
+    "id": 4,
+    "category": "Assignments",
+    "question": "Is it mandatory to submit IGNOU Assignments before filling the Term-End Exam Form?",
+    "answer": "Yes, submitting your Tutor Marked Assignments (TMAs) at your Study Center (offline or via Google Form link issued by your Regional Center) is a prerequisite for your Term-End Exam results to be declared Complete (COMPLETED status in Grade Card)."
+  },
+  {
+    "id": 5,
+    "category": "PYQ & Exams",
+    "question": "How many years of IGNOU Previous Year Question Papers (PYQs) should I solve?",
+    "answer": "Solving at least the last 3 to 5 years (6 to 10 sessions of June & December TEE) of IGNOU PYQs covers nearly 75-80% of the important recurring questions in most BAG, BCOMG, BSCG, BCA, MCA, MBA, and MA subjects."
+  },
+  {
+    "id": 6,
+    "category": "Study Materials",
+    "question": "What should I do if my IGNOU printed books have not arrived by post?",
+    "answer": "You do not need to wait for physical books. Simply search your Subject Code (e.g., BEGC-131, MCS-201, MMPC-001) on IGNOUS (ignous.in) or in the IGNOUS Mobile App to download the official Hindi/English medium PDF blocks and watch our video lectures."
+  }
+]

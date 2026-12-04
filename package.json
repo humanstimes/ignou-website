@@ -1,0 +1,19 @@
+{
+  "name": "ignous-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local scripts/prepare-static-data.mjs && node scripts/prepare-search-index.mjs && astro dev",
+    "build": "node --env-file-if-exists=.env.local scripts/prepare-static-data.mjs && node scripts/prepare-search-index.mjs && astro build && node scripts/remove-live-ticker.mjs",
+    "preview": "astro preview",
+    "seed:supabase": "node --env-file=.env.local scripts/seed-supabase.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "supabase": "^2.120.0"
+  }
+}

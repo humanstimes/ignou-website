@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+public/assets/js/supabase-config.js
+public/search-index.json
+*.log
+data/tickets.json
+.firebase/
+trash/legacy-php/

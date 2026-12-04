@@ -1,0 +1,388 @@
+---
+---
+<!doctype html>
+<html lang="en-IN">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content="noindex, nofollow" />
+        <title>IGNOUS Content Manager</title>
+        <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <style>
+            .admin-login-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #0f172a; }
+            .admin-login-card { width: min(100%, 440px); padding: 32px; }
+            .admin-workspace { min-height: 100vh; background: var(--slate-50); padding: 28px 0 64px; }
+            .admin-workspace[hidden], #adminLoginPanel[hidden], [data-admin-panel][hidden] { display: none; }
+            .admin-editor { min-height: 420px; font-family: Consolas, monospace; font-size: 0.9rem; }
+            .admin-error { border-left-color: var(--danger) !important; background: #fef2f2; }
+            .admin-topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+            .admin-workflow-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+            .admin-workflow-tabs .active { background: var(--primary); color: white; }
+            .admin-panel-stack { display: grid; gap: 18px; }
+            .admin-builder-layout { display: grid; grid-template-columns: minmax(220px, 0.75fr) minmax(0, 2fr); gap: 18px; }
+            .admin-widget-list { display: grid; gap: 8px; align-content: start; }
+            .admin-block { border: 1px solid var(--slate-200); border-radius: 10px; padding: 14px; margin-top: 10px; }
+            .admin-block-fields { display: grid; gap: 10px; margin-top: 10px; }
+            .admin-inline { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+            .admin-code { display: block; overflow-wrap: anywhere; white-space: pre-wrap; background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; }
+            .admin-preview { border: 1px dashed var(--slate-300); border-radius: 10px; padding: 16px; min-height: 60px; }
+            @media (max-width: 800px) { .admin-builder-layout { grid-template-columns: 1fr; } }
+        </style>
+        <script is:inline src="/assets/js/supabase-config.js"></script>
+        <script is:inline src="/assets/js/site.js" defer></script>
+        <script is:inline src="/assets/js/admin-workflows.js" defer></script>
+    </head>
+    <body>
+        <main class="admin-login-page" id="adminLoginPanel">
+            <section class="card admin-login-card">
+                <div class="text-center mb-4">
+                    <a href="/" class="site-brand"><img src="/assets/logo.svg" alt="IGNOUS" width="170" /></a>
+                    <h1 class="mt-3" style="font-size:1.4rem;">IGNOUS Content Manager</h1>
+                    <p style="font-size:0.9rem;color:var(--slate-500);">Sign in with an administrator account created in Supabase.</p>
+                </div>
+                <div id="adminLoginMessage" class="el-notice" role="status" aria-live="polite" hidden></div>
+                <form id="adminLoginForm">
+                    <div class="form-group mb-3">
+                        <label for="adminEmail">Admin email</label>
+                        <input id="adminEmail" name="email" type="email" class="form-control" autocomplete="username" required />
+                    </div>
+                    <div class="form-group mb-4">
+                        <label for="adminPassword">Password</label>
+                        <input id="adminPassword" name="password" type="password" class="form-control" autocomplete="current-password" required />
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Sign in</button>
+                </form>
+                <p class="mt-3 text-center"><a href="/">Back to IGNOUS</a></p>
+            </section>
+        </main>
+
+        <main id="adminWorkspace" class="admin-workspace" hidden>
+            <div class="container">
+                <div class="admin-topbar">
+                    <div>
+                        <span class="badge badge-blue">SUPABASE CONTENT MANAGER</span>
+                        <h1 class="mt-2">IGNOUS Admin Studio</h1>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <a href="/" class="btn btn-outline">View website</a>
+                        <button type="button" id="adminLogout" class="btn btn-primary">Sign out</button>
+                    </div>
+                </div>
+
+                <nav class="admin-workflow-tabs" aria-label="Admin tools">
+                    <button type="button" class="btn btn-outline active" data-admin-tab="records" aria-selected="true">Content records</button>
+                    <button type="button" class="btn btn-outline" data-admin-tab="builder" aria-selected="false">Page builder</button>
+                    <button type="button" class="btn btn-outline" data-admin-tab="imports" aria-selected="false">CSV import</button>
+                    <button type="button" class="btn btn-outline" data-admin-tab="settings" aria-selected="false">Site settings</button>
+                    <button type="button" class="btn btn-outline" data-admin-tab="automation" aria-selected="false">API automation</button>
+                </nav>
+
+                <div id="adminWorkspaceMessage" class="el-notice" role="status" aria-live="polite" hidden></div>
+                <div id="adminWorkflowMessage" class="el-notice" role="status" aria-live="polite" hidden></div>
+
+                <section data-admin-panel="records" class="admin-panel-stack">
+                    <section class="card">
+                        <div class="d-flex justify-between align-center flex-wrap gap-2 mb-3">
+                            <div>
+                                <h2>Site content and support tickets</h2>
+                                <p>Select a content group and edit a JSON record. Changes are stored in Supabase.</p>
+                            </div>
+                            <button type="button" id="reloadAdminRecords" class="btn btn-outline">Refresh</button>
+                        </div>
+                        <div class="grid-2 mb-3">
+                            <div class="form-group">
+                                <label for="contentKind">Content group</label>
+                                <select id="contentKind" class="form-control">
+                                    <option value="assignments">Assignments</option>
+                                    <option value="subjects">Subjects</option>
+                                    <option value="programmes">Programmes</option>
+                                    <option value="posts">Posts and pages</option>
+                                    <option value="notifications">Notifications</option>
+                                    <option value="faqs">FAQs</option>
+                                    <option value="official_links">Official links</option>
+                                    <option value="categories">Post categories</option>
+                                    <option value="settings">Public settings</option>
+                                    <option value="support_tickets">Support tickets</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contentRecord">Record</label>
+                                <select id="contentRecord" class="form-control"></select>
+                            </div>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="adminRecordSearch">Filter records</label>
+                            <input id="adminRecordSearch" class="form-control" type="search" placeholder="Search a ticket, assignment code, or content key" />
+                        </div>
+                        <div class="form-group">
+                            <label for="contentEditor">Record JSON</label>
+                            <textarea id="contentEditor" class="form-control admin-editor" spellcheck="false"></textarea>
+                        </div>
+                        <div class="d-flex gap-2 mt-3">
+                            <button type="button" id="saveAdminRecord" class="btn btn-primary">Save changes</button>
+                            <button type="button" id="createAdminRecord" class="btn btn-outline">Create record</button>
+                        </div>
+                    </section>
+                </section>
+
+                <section data-admin-panel="builder" class="admin-panel-stack" hidden>
+                    <section class="card">
+                        <div class="d-flex justify-between align-center flex-wrap gap-2 mb-3">
+                            <div>
+                                <span class="badge badge-purple">VISUAL PAGE &amp; BLOG BUILDER</span>
+                                <h2 class="mt-2">Create or edit a post/page</h2>
+                            </div>
+                            <div class="admin-inline">
+                                <label for="builderExistingPost">Edit existing</label>
+                                <select id="builderExistingPost" class="form-control">
+                                    <option value="">New post or page</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderTitle">Post / page title *</label>
+                                <input id="builderTitle" class="form-control" maxlength="255" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="builderSlug">Clean URL slug</label>
+                                <input id="builderSlug" class="form-control" maxlength="120" placeholder="Generated from the title if blank" />
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderType">Content type</label>
+                                <select id="builderType" class="form-control">
+                                    <option value="post">Blog post</option>
+                                    <option value="page">Standalone page</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="builderStatus">Publishing status</label>
+                                <select id="builderStatus" class="form-control">
+                                    <option value="published">Published</option>
+                                    <option value="draft">Draft</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderCategory">Category</label>
+                                <select id="builderCategory" class="form-control">
+                                    <option>PYQ</option>
+                                    <option>Assignments</option>
+                                    <option>Study Materials</option>
+                                    <option>Notes</option>
+                                    <option>Solved Video</option>
+                                    <option>Notifications</option>
+                                    <option>Syllabus</option>
+                                    <option>Exam Tips</option>
+                                    <option>General</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="builderProgramme">Programme code</label>
+                                <input id="builderProgramme" class="form-control" value="ALL" placeholder="BAG, BCA_NEW" />
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderSubject">Subject code</label>
+                                <input id="builderSubject" class="form-control" value="ALL" placeholder="BEGC-131" />
+                            </div>
+                            <div class="form-group">
+                                <label for="builderVideo">Featured YouTube URL</label>
+                                <input id="builderVideo" class="form-control" type="url" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="builderExcerpt">Short excerpt / summary</label>
+                            <textarea id="builderExcerpt" class="form-control" rows="2"></textarea>
+                        </div>
+                    </section>
+
+                    <div class="admin-builder-layout">
+                        <section class="card">
+                            <h3>Builder widgets</h3>
+                            <p class="mb-3">Add and arrange content blocks for your post or page.</p>
+                            <div class="admin-widget-list">
+                                <button type="button" class="btn btn-outline" data-add-block="heading">Add heading</button>
+                                <button type="button" class="btn btn-outline" data-add-block="paragraph">Add rich text</button>
+                                <button type="button" class="btn btn-outline" data-add-block="image">Add image</button>
+                                <button type="button" class="btn btn-outline" data-add-block="youtube">Add YouTube video</button>
+                                <button type="button" class="btn btn-outline" data-add-block="download_card">Add PDF download card</button>
+                                <button type="button" class="btn btn-outline" data-add-block="html">Add HTML block</button>
+                                <button type="button" class="btn btn-outline" data-add-block="faq">Add FAQ schema</button>
+                                <button type="button" class="btn btn-outline" data-add-block="notice">Add notice</button>
+                                <button type="button" class="btn btn-outline" data-add-block="cta_app">Add app banner</button>
+                                <button type="button" class="btn btn-outline" data-add-block="ad_slot">Add AdSense slot</button>
+                            </div>
+                        </section>
+                        <section class="card">
+                            <div class="d-flex justify-between align-center">
+                                <h3>Visual block canvas</h3>
+                                <span id="builderBlockCount" class="badge badge-blue">0 Blocks</span>
+                            </div>
+                            <div id="builderCanvas" class="mt-3"></div>
+                        </section>
+                    </div>
+
+                    <section class="card admin-panel-stack">
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderThumbnail">Thumbnail image URL</label>
+                                <input id="builderThumbnail" class="form-control" />
+                            </div>
+                            <div class="form-group">
+                                <label for="builderThumbnailFile">Upload thumbnail image</label>
+                                <input id="builderThumbnailFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif" class="form-control" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="builderHtmlFile">Upload .html/.htm file and extract its body content</label>
+                            <input id="builderHtmlFile" type="file" accept=".html,.htm,.txt,text/html,text/plain" class="form-control" />
+                        </div>
+                        <div class="form-group">
+                            <label for="builderRawHtml">Direct HTML content</label>
+                            <textarea id="builderRawHtml" class="form-control" rows="8" spellcheck="false"></textarea>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="builderMetaTitle">SEO meta title</label>
+                                <input id="builderMetaTitle" class="form-control" maxlength="255" />
+                            </div>
+                            <div class="form-group">
+                                <label for="builderKeywords">Focus keywords</label>
+                                <input id="builderKeywords" class="form-control" maxlength="1000" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="builderMetaDescription">SEO meta description</label>
+                            <textarea id="builderMetaDescription" class="form-control" rows="3"></textarea>
+                        </div>
+                        <div class="admin-inline">
+                            <button type="button" id="saveBuilderPost" class="btn btn-primary">Save post/page</button>
+                            <button type="button" id="deleteBuilderPost" class="btn btn-outline text-danger" disabled>Delete selected post</button>
+                            <a id="previewBuilderPost" class="btn btn-outline" href="/blog/">Preview live page</a>
+                        </div>
+                        <p class="mt-2" style="font-size:0.84rem;color:var(--slate-500);">New and edited published posts are available at <code>/blog/&lt;slug&gt;/</code>. Existing static SEO snapshots are refreshed only after a build and deploy.</p>
+                    </section>
+                </section>
+
+                <section data-admin-panel="imports" class="admin-panel-stack" hidden>
+                    <section class="card">
+                        <span class="badge badge-green">ASSIGNMENTS &amp; BULK CSV</span>
+                        <h2 class="mt-2">Import assignment records</h2>
+                        <p>Upload a UTF-8 CSV file. Column names are matched by name; legacy positional rows are accepted after the header.</p>
+                        <p class="mb-3">Expected columns: <code>sr_no,programme,subject_code,medium,valid_for_session,max_marks,weightage,due_date_june,due_date_dec,last_modified,url</code></p>
+                        <div class="form-group">
+                            <label for="assignmentCsvFile">CSV file</label>
+                            <input id="assignmentCsvFile" type="file" accept=".csv,text/csv" class="form-control" />
+                        </div>
+                        <div class="admin-inline mt-3">
+                            <button type="button" id="importAssignmentsCsv" class="btn btn-primary">Upload &amp; append CSV</button>
+                            <span id="assignmentImportProgress" role="status" aria-live="polite"></span>
+                        </div>
+                    </section>
+                    <section class="card">
+                        <h3>Add a single assignment / material</h3>
+                        <div class="grid-2">
+                            <div class="form-group"><label for="singleProgramme">Programme code(s) *</label><input id="singleProgramme" class="form-control" placeholder="BAG, BAM" required /></div>
+                            <div class="form-group"><label for="singleSubject">Subject code *</label><input id="singleSubject" class="form-control" placeholder="BEGC-131" required /></div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group"><label for="singleSubjectName">Course / subject title</label><input id="singleSubjectName" class="form-control" /></div>
+                            <div class="form-group"><label for="singleMedium">Medium</label><input id="singleMedium" class="form-control" value="English" /></div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group"><label for="singleSession">Valid session</label><input id="singleSession" class="form-control" value="July 2026, January 2027" /></div>
+                            <div class="form-group"><label for="singleUrl">PDF URL *</label><input id="singleUrl" type="url" class="form-control" required /></div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="form-group"><label for="singleDueJune">June TEE due date</label><input id="singleDueJune" class="form-control" value="31-03-2027" /></div>
+                            <div class="form-group"><label for="singleDueDec">December TEE due date</label><input id="singleDueDec" class="form-control" value="31-10-2026" /></div>
+                        </div>
+                        <div class="admin-inline">
+                            <label><input id="singlePaid" type="checkbox" checked /> Paid solution available in app</label>
+                            <button type="button" id="saveSingleAssignment" class="btn btn-outline">Save assignment</button>
+                        </div>
+                    </section>
+                </section>
+
+                <section data-admin-panel="settings" class="admin-panel-stack" hidden>
+                    <section class="card">
+                        <h2>Public site settings</h2>
+                        <p>Only browser-safe site settings are editable here. Database passwords, API keys, and other private credentials are not stored in public settings.</p>
+                        <div class="grid-2">
+                            <div class="form-group"><label for="settingSiteName">Site name</label><input id="settingSiteName" class="form-control" /></div>
+                            <div class="form-group"><label for="settingTagline">Site tagline</label><input id="settingTagline" class="form-control" /></div>
+                            <div class="form-group"><label for="settingDomain">Canonical domain</label><input id="settingDomain" type="url" class="form-control" /></div>
+                            <div class="form-group"><label for="settingLogoMode">Logo display mode</label><select id="settingLogoMode" class="form-control"><option value="dynamic">Dynamic text logo</option><option value="image">Custom image logo</option></select></div>
+                            <div class="form-group"><label for="settingLogoPrimary">Logo text</label><input id="settingLogoPrimary" class="form-control" /></div>
+                            <div class="form-group"><label for="settingLogoBadge">Logo badge</label><input id="settingLogoBadge" class="form-control" /></div>
+                            <div class="form-group"><label for="settingLogoSubtitle">Logo subtitle</label><input id="settingLogoSubtitle" class="form-control" /></div>
+                            <div class="form-group"><label for="settingLogoImage">Logo image URL</label><input id="settingLogoImage" class="form-control" /></div>
+                            <div class="form-group"><label for="settingSupportEmail">Support email</label><input id="settingSupportEmail" type="email" class="form-control" /></div>
+                            <div class="form-group"><label for="settingAppName">App name</label><input id="settingAppName" class="form-control" /></div>
+                            <div class="form-group"><label for="settingAppUrl">Play Store URL</label><input id="settingAppUrl" type="url" class="form-control" /></div>
+                            <div class="form-group"><label for="settingYoutube">YouTube channel URL</label><input id="settingYoutube" type="url" class="form-control" /></div>
+                            <div class="form-group"><label for="settingTelegram">Telegram URL</label><input id="settingTelegram" type="url" class="form-control" /></div>
+                            <div class="form-group"><label for="settingWhatsapp">WhatsApp URL</label><input id="settingWhatsapp" type="url" class="form-control" /></div>
+                            <div class="form-group"><label for="settingAdsMode">Ad mode</label><select id="settingAdsMode" class="form-control"><option value="placeholder">Placeholder</option><option value="adsense">AdSense</option><option value="off">Off</option></select></div>
+                            <div class="form-group"><label for="settingPublisher">AdSense publisher ID</label><input id="settingPublisher" class="form-control" /></div>
+                            <div class="form-group"><label for="settingDownloadSlot">Download modal slot</label><input id="settingDownloadSlot" class="form-control" /></div>
+                            <div class="form-group"><label for="settingInarticleSlot">In-article slot</label><input id="settingInarticleSlot" class="form-control" /></div>
+                            <div class="form-group"><label for="settingHeaderSlot">Header slot</label><input id="settingHeaderSlot" class="form-control" /></div>
+                            <div class="form-group"><label for="settingSidebarSlot">Sidebar slot</label><input id="settingSidebarSlot" class="form-control" /></div>
+                            <div class="form-group"><label for="settingTimer">Download timer (seconds)</label><input id="settingTimer" type="number" min="0" max="30" class="form-control" /></div>
+                        </div>
+                        <div class="form-group mt-3"><label><input id="settingDownloadModal" type="checkbox" /> Enable download ad modal</label></div>
+                        <div class="form-group"><label for="settingSeoTitle">SEO title suffix</label><input id="settingSeoTitle" class="form-control" /></div>
+                        <div class="form-group"><label for="settingDescription">Default meta description</label><textarea id="settingDescription" rows="3" class="form-control"></textarea></div>
+                        <div class="form-group"><label for="settingKeywords">Default keywords</label><textarea id="settingKeywords" rows="2" class="form-control"></textarea></div>
+                        <div class="form-group"><label for="settingAdsTxt">Public ads.txt contents</label><textarea id="settingAdsTxt" rows="3" class="form-control" spellcheck="false"></textarea></div>
+                        <div class="admin-inline"><button type="button" id="saveSiteSettings" class="btn btn-primary">Save public settings</button><button type="button" id="downloadAdsTxt" class="btn btn-outline">Download ads.txt for deployment</button><input id="settingLogoFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif" class="form-control" /><button type="button" id="uploadSettingLogo" class="btn btn-outline">Upload logo</button></div>
+                    </section>
+                </section>
+
+                <section data-admin-panel="automation" class="admin-panel-stack" hidden>
+                    <section class="card">
+                        <span class="badge badge-purple">AUTOMATION &amp; MOBILE APP API</span>
+                        <h2 class="mt-2">REST API automation</h2>
+                        <p>Use this API from Python, Make.com, n8n, Zapier, or a trusted app backend. Read endpoints are public. Writes require a named key created below and sent in the <code>X-API-Key</code> header. Keys are shown only once.</p>
+                        <div class="form-group admin-inline">
+                            <label for="newAutomationKeyName">New key name</label>
+                            <input id="newAutomationKeyName" class="form-control" maxlength="80" placeholder="n8n production" />
+                            <button type="button" id="createAutomationKey" class="btn btn-primary">Create API key</button>
+                        </div>
+                        <div id="newAutomationKeySecret" class="el-notice" role="status" aria-live="polite" hidden></div>
+                        <h3 class="mt-3">Active and revoked keys</h3>
+                        <div id="automationKeyList" class="admin-panel-stack mt-2"></div>
+                    </section>
+                    <section class="card">
+                        <h3>Endpoints and examples</h3>
+                        <p>Base URL: <code id="automationBaseUrl">Set PUBLIC_SUPABASE_URL in .env.local before building</code></p>
+                        <code class="admin-code">GET /functions/v1/automation-api?endpoint=stats
+GET /functions/v1/automation-api?endpoint=materials&amp;q=MCS-201&amp;programme=BCA_NEW&amp;page=1&amp;per_page=25
+GET /functions/v1/automation-api?endpoint=posts&amp;category=PYQ
+GET /functions/v1/automation-api?endpoint=notifications
+GET /functions/v1/automation-api?endpoint=official_links
+
+POST /functions/v1/automation-api?endpoint=materials
+POST /functions/v1/automation-api?endpoint=posts
+POST /functions/v1/automation-api?endpoint=notifications</code>
+                        <h4 class="mt-3">Automate a material upload</h4>
+                        <code class="admin-code">curl -X POST "SUPABASE_URL/functions/v1/automation-api?endpoint=materials" `
+  -H "Content-Type: application/json" `
+  -H "X-API-Key: YOUR_KEY" `
+  -d '&#123;"programme":"BCA_NEW","subject_code":"MCS-201","subject_name":"Programming","url":"https://example.com/file.pdf"&#125;'</code>
+                        <p class="mt-2">POST bodies also accept an <code>items</code> array, up to 250 material records per request. Revoke a key immediately if it is lost. The legacy PHP API key is not migrated.</p>
+                    </section>
+                </section>
+
+                <p class="mt-3" style="font-size:0.84rem;color:var(--slate-500);">Admin access is enforced by Supabase Auth, row-level security, and server-side checks; never put a service-role key in this site.</p>
+            </div>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "IGNOU Assignment Submission Last Date Extended for July 2026 & Dec 2026 TEE Session",
+    "slug": "ignou-assignment-submission-last-date-extended-2026",
+    "category": "Assignments",
+    "badge": "Urgent",
+    "date": "2026-10-09",
+    "summary": "IGNOU has officially extended the last date for submission of Tutor Marked Assignments (TMA) for both ODL and Online programmes up to 31st October 2026. Download your subject-wise assignments on IGNOUS.",
+    "official_url": "https://ignous.in/assignments.php",
+    "is_pinned": true
+  },
+  {
+    "id": 2,
+    "title": "IGNOU December 2026 Term-End Examination (TEE) Online Exam Form Filling Open",
+    "slug": "ignou-december-2026-exam-form-submission",
+    "category": "Exams",
+    "badge": "New",
+    "date": "2026-10-08",
+    "summary": "The online portal for submitting the IGNOU December 2026 Term-End Exam Form is now active at exam.ignou.ac.in. Students are advised to check their ABC ID and select exam centers early.",
+    "official_url": "https://exam.ignou.ac.in/",
+    "is_pinned": true
+  },
+  {
+    "id": 3,
+    "title": "IGNOU Grade Card & Term-End Result Latest Update Released",
+    "slug": "ignou-grade-card-latest-update-2026",
+    "category": "Results",
+    "badge": "Result",
+    "date": "2026-10-06",
+    "summary": "IGNOU Student Evaluation Division (SED) has published a fresh lot of Term-End Exam results and updated Assignment marks in the official IGNOU Grade Card portal.",
+    "official_url": "https://gradecard.ignou.ac.in/gradecard/",
+    "is_pinned": false
+  },
+  {
+    "id": 4,
+    "title": "IGNOU Date Sheet for December 2026 Examination Released (Tentative PDF)",
+    "slug": "ignou-date-sheet-december-2026-pdf",
+    "category": "Date Sheet",
+    "badge": "Important",
+    "date": "2026-10-04",
+    "summary": "Check the subject-wise morning and evening shift schedule for IGNOU BAG, BCOMG, BSCG, BCA, MCA, MBA, MAH, MEG, MHD, and all other programmes.",
+    "official_url": "http://www.ignou.ac.in/ignou/aboutignou/division/sed/datesheet",
+    "is_pinned": false
+  },
+  {
+    "id": 5,
+    "title": "IGNOUS App ('Ignou Materials') Updated with 2,700+ Solved PYQ Guides & Video Solutions",
+    "slug": "ignous-app-update-solved-pyq-video-solutions",
+    "category": "App Update",
+    "badge": "Featured",
+    "date": "2026-10-01",
+    "summary": "Our official Android application on Google Play Store now includes instant PDF previews, 5,700+ latest 2026-27 Assignments, 2,700+ PYQ hubs, and step-by-step video solutions.",
+    "official_url": "https://play.google.com/store/apps/details?id=com.amitonmission.ignou_free_materials",
+    "is_pinned": true
+  }
+]

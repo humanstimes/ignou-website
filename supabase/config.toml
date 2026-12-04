@@ -1,0 +1,13 @@
+project_id = "ignous-static-site"
+
+[functions.submit-ticket]
+verify_jwt = false
+
+[functions.track-ticket]
+verify_jwt = false
+
+[functions.admin-api]
+verify_jwt = false
+
+[functions.automation-api]
+verify_jwt = false

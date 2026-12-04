@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "IGNOU Samarth Student Portal Login",
+    "category": "Student Login",
+    "icon": "fa-id-badge",
+    "url": "https://ignou.samarth.edu.in/index.php/site/login",
+    "desc": "Download IGNOU ID Card, change regional/study center, and manage enrollment profile."
+  },
+  {
+    "id": 2,
+    "name": "IGNOU Grade Card Status Check",
+    "category": "Results & Marks",
+    "icon": "fa-award",
+    "url": "https://gradecard.ignou.ac.in/gradecard/",
+    "desc": "Check real-time IGNOU Assignment marks, practical marks, and Term-End Theory marks."
+  },
+  {
+    "id": 3,
+    "name": "IGNOU Term-End Exam Result",
+    "category": "Results & Marks",
+    "icon": "fa-square-poll-vertical",
+    "url": "https://termendresult.ignou.ac.in/",
+    "desc": "Check June & December Term-End Examination (TEE) results by 9/10-digit Enrollment No."
+  },
+  {
+    "id": 4,
+    "name": "IGNOU Online Re-Registration Portal",
+    "category": "Admission & RR",
+    "icon": "fa-rotate",
+    "url": "https://onlinerr.ignou.ac.in/",
+    "desc": "Apply for next year/semester IGNOU Re-Registration online before the last date."
+  },
+  {
+    "id": 5,
+    "name": "IGNOU New Admission Portal (Samarth)",
+    "category": "Admission & RR",
+    "icon": "fa-user-graduate",
+    "url": "https://ignouadmission.samarth.edu.in/",
+    "desc": "Apply for fresh IGNOU ODL & Online programmes for July / January admission cycles."
+  },
+  {
+    "id": 6,
+    "name": "IGNOU Official Assignments Portal",
+    "category": "Study & Exams",
+    "icon": "fa-file-Lines",
+    "url": "https://webservices.ignou.ac.in/assignments/",
+    "desc": "Official IGNOU TMA Assignment question papers repository."
+  },
+  {
+    "id": 7,
+    "name": "IGNOU Previous Year Question Papers",
+    "category": "Study & Exams",
+    "icon": "fa-book-open",
+    "url": "https://webservices.ignou.ac.in/Pre-Question/",
+    "desc": "Official IGNOU archive of previous year Term-End examination question papers."
+  },
+  {
+    "id": 8,
+    "name": "IGNOU Exam Form & Hall Ticket",
+    "category": "Study & Exams",
+    "icon": "fa-ticket",
+    "url": "https://exam.ignou.ac.in/",
+    "desc": "Fill IGNOU Term-End Exam form online and download your Admit Card / Hall Ticket."
+  },
+  {
+    "id": 9,
+    "name": "IGNOU Assignment & Project Submission Status",
+    "category": "Results & Marks",
+    "icon": "fa-clipboard-check",
+    "url": "https://isms.ignou.ac.in/changeadmdata/StatusAssignment.asp",
+    "desc": "Track whether your study center has updated your IGNOU Assignment submission status."
+  },
+  {
+    "id": 10,
+    "name": "IGNOU Exam Date Sheet Portal",
+    "category": "Study & Exams",
+    "icon": "fa-calendar-days",
+    "url": "http://www.ignou.ac.in/ignou/aboutignou/division/sed/datesheet",
+    "desc": "Download latest tentative & final IGNOU Exam Date Sheet PDF for June & Dec TEE."
+  },
+  {
+    "id": 11,
+    "name": "IGNOU Regional Websites & Study Centers",
+    "category": "Support",
+    "icon": "fa-building-columns",
+    "url": "http://www.ignou.ac.in/ignou/aboutignou/regional/website",
+    "desc": "Find your IGNOU Regional Center (RC) website, contact details, and assignment submission links."
+  },
+  {
+    "id": 12,
+    "name": "IGNOU Programme Guide & Prospectus",
+    "category": "Admission & RR",
+    "icon": "fa-compass",
+    "url": "https://ignouadmission.samarth.edu.in/index.php/site/programmes",
+    "desc": "Explore eligibility, fee structure, credit system, and subjects for all IGNOU programmes."
+  }
+]
