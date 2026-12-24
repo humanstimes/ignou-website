@@ -66,40 +66,12 @@
     }
 
     async function loadContent(kind, filename) {
-        if (!configured) {
-            return loadStaticData(filename);
-        }
-        try {
-            const result = [];
-            const pageSize = 1000;
-            for (let offset = 0; ; offset += pageSize) {
-                const query = new URLSearchParams({
-                    select: 'payload,content_key',
-                    kind: `eq.${kind}`,
-                    order: 'content_key.asc',
-                    limit: String(pageSize),
-                    offset: String(offset)
-                });
-                const rows = await request(`/rest/v1/site_content?${query}`);
-                result.push(...rows.map((row) => row.payload));
-                if (rows.length < pageSize) {
-                    return result;
-                }
-            }
-        } catch (error) {
-            console.error(`Loading live ${kind} content failed:`, error);
-            showGlobalMessage(`Live ${kind} data could not be loaded. Showing the last built copy instead. ${error.message}`);
-            return loadStaticData(filename);
-        }
+        // Static-first architecture: always serve bundled local JSON (zero Supabase egress).
+        return loadStaticData(filename);
     }
 
     async function loadRuntimeSettings() {
-        const [defaults, live] = await Promise.all([
-            loadStaticData('settings.json'),
-            loadContent('settings', 'settings.json'),
-        ]);
-        const settings = Array.isArray(live) ? (live[0] || {}) : live;
-        return { ...defaults, ...settings };
+        return loadStaticData('settings.json');
     }
 
     function showGlobalMessage(message) {
@@ -809,6 +781,11 @@
             }
             form.addEventListener('submit', async (event) => {
                 event.preventDefault();
+                if (!configured) {
+                    const email = (runtimeSettings && runtimeSettings.support_email) || 'support@ignous.in';
+                    showMessage(form, `To serve you faster without database delays, please email us directly at ${email} or reach us on our Telegram / WhatsApp channel linked in the footer. We reply within 24 hours!`, 'success');
+                    return;
+                }
                 const button = form.querySelector('[type="submit"]');
                 if (button) button.disabled = true;
                 try {
@@ -1148,6 +1125,16 @@
     async function wirePublishedPostPage() {
         const match = window.location.pathname.match(/^\/blog\/([^/]+)\/?$/i);
         if (!match || !document.querySelector('main')) return;
+        // Preserve rich pre-rendered static SEO articles untouched
+        if (document.body.dataset.staticArticle === 'true') {
+            try {
+                runtimeSettings = await loadRuntimeSettings();
+                wireAdsenseAds(runtimeSettings);
+            } catch (e) {
+                console.warn('Settings load skipped:', e);
+            }
+            return;
+        }
         let post = null;
         try {
             runtimeSettings = await loadRuntimeSettings();
@@ -1196,8 +1183,10 @@
             const settings = runtimeSettings;
             wireAdsenseAds(settings);
             document.querySelectorAll('.site-brand, .footer-brand').forEach((anchor) => {
+                if (anchor.querySelector('.brand-mark-stack')) return;
                 if (settings.logo_mode === 'image' && safePostUrl(settings.logo_image_url)) {
-                    anchor.innerHTML = `<img src="${escapeHtml(safePostUrl(settings.logo_image_url))}" alt="${escapeHtml(settings.site_name || 'IGNOUS')}" class="brand-logo-img" height="44">`;
+                    const isFooter = anchor.classList.contains('footer-brand');
+                    anchor.innerHTML = `<span class="dynamic-logo-wrap${isFooter ? ' dynamic-logo-footer' : ''}" aria-label="${escapeHtml(settings.site_name || 'IGNOUS')} Logo"><span class="brand-mark-stack"><img src="${escapeHtml(safePostUrl(settings.logo_image_url))}" alt="${escapeHtml(settings.site_name || 'IGNOUS')} logo" class="brand-logo-img" width="40" height="40"><span class="brand-mark-sub">IGNOU</span></span><span class="dynamic-logo-text"><span class="dynamic-logo-main" style="color:${isFooter ? '#FFFFFF' : '#0F172A'};">${escapeHtml(settings.logo_primary_text || 'IGNOUS')}<span class="dynamic-logo-badge">${escapeHtml(settings.logo_badge_text || '.IN')}</span></span><span class="dynamic-logo-sub" style="color:${isFooter ? '#93C5FD' : '#5B47F5'};">${escapeHtml(settings.logo_subtitle || 'IGNOU STUDENT HUB')}</span></span></span>`;
                     return;
                 }
                 const primary = anchor.querySelector('.dynamic-logo-main');
@@ -1309,8 +1298,8 @@
         wireRCCentres();
         wireAssignments();
         wireStudyMaterialsSearch();
-        wireProgrammePage();
-        wireSubjectPage();
+        // Subject and programme pages are 100% pre-rendered statically with real PDFs
+        // (no need to download 7.5MB of JSON on every subject/programme page load!).
         wireTicketForms();
         wireAdmin();
         wirePublishedPostPage();

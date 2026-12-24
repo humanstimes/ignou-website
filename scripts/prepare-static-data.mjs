@@ -14,6 +14,7 @@ const publicDataFiles = [
   'official_links.json',
   'posts.json',
   'programmes_index.json',
+  'pyqs.json',
   'subjects_catalog.json',
 ];
 const internalPageRoutes = {
@@ -95,7 +96,13 @@ await cp(path.join(root, 'uploads'), path.join(publicDirectory, 'uploads'), {
 });
 
 for (const filename of publicDataFiles) {
-  const source = await readFile(path.join(sourceDirectory, filename), 'utf8');
+  let source;
+  try {
+    source = await readFile(path.join(sourceDirectory, filename), 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT' && filename === 'pyqs.json') continue;
+    throw error;
+  }
   JSON.parse(source);
   const publicSource = source.replace(
     /https:\/\/ignous\.in\/[a-z-]+\.php/gi,
@@ -125,59 +132,80 @@ await writeFile(
   `${JSON.stringify(publicSettings, null, 2)}\n`,
 );
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
-  || process.env.PUBLIC_SUPABASE_URL
-  || '';
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
-  || process.env.PUBLIC_SUPABASE_PUBLISHABLE_KEY
-  || process.env.PUBLIC_SUPABASE_ANON_KEY
-  || '';
-if (supabaseUrl && !/^https:\/\/[a-z0-9-]+\.supabase\.co$|^http:\/\/(?:localhost|127\.0\.0\.1):54321$/i.test(supabaseUrl)) {
-  throw new Error('PUBLIC_SUPABASE_URL must be a Supabase HTTPS project URL or the local development URL.');
-}
-if ((supabaseUrl && !supabaseAnonKey) || (!supabaseUrl && supabaseAnonKey)) {
-  throw new Error('Set a Supabase URL and publishable/anon key, or leave both empty.');
-}
-
+// Supabase runtime API is intentionally disabled to eliminate free-tier egress.
+// All public pages serve 100% static HTML and cached local /data/*.json files.
 const browserConfig = `window.IGNOUS_SUPABASE = Object.freeze(${JSON.stringify({
-  url: supabaseUrl,
-  anonKey: supabaseAnonKey,
+  url: '',
+  anonKey: '',
 })});\n`;
 await writeFile(path.join(jsDirectory, 'supabase-config.js'), browserConfig);
 
+// Root favicon copy for crawlers/browsers requesting /favicon.ico directly
+try {
+  await cp(path.join(root, 'assets', 'favicon.ico'), path.join(publicDirectory, 'favicon.ico'));
+  await cp(path.join(root, 'assets', 'site.webmanifest'), path.join(publicDirectory, 'site.webmanifest'));
+} catch {
+  // Optional if not yet generated
+}
+
 const domain = (process.env.PUBLIC_SITE_URL || 'https://ignous.in').replace(/\/$/, '');
+const today = new Date().toISOString().slice(0, 10);
 const subjectCatalog = JSON.parse(
   await readFile(path.join(sourceDirectory, 'subjects_catalog.json'), 'utf8'),
 );
-const sitemap = [
+const postsList = JSON.parse(await readFile(path.join(sourceDirectory, 'posts.json'), 'utf8'))
+  .filter((post) => (post.status || 'published') === 'published');
+const programmesList = JSON.parse(await readFile(path.join(sourceDirectory, 'programmes_index.json'), 'utf8'));
+
+function buildUrlset(entries) {
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries
+    .map(([route, frequency, priority]) => `  <url><loc>${domain}${route}</loc><lastmod>${today}</lastmod><changefreq>${frequency}</changefreq><priority>${priority}</priority></url>`)
+    .join('\n')}\n</urlset>\n`;
+}
+
+const coreEntries = [
   ['/', 'daily', '1.0'],
-  ...routePages.map((page) => [`/${page}`, 'weekly', '0.8']),
-  ...JSON.parse(await readFile(path.join(sourceDirectory, 'posts.json'), 'utf8'))
-    .filter((post) => (post.status || 'published') === 'published')
-    .map((post) => [`/blog/${encodeURIComponent(post.slug)}/`, 'weekly', '0.85']),
-  ...JSON.parse(await readFile(path.join(sourceDirectory, 'programmes_index.json'), 'utf8'))
-    .slice(0, 250)
-    .map((programme) => [`/programme/${encodeURIComponent(programme.code)}/`, 'weekly', '0.8']),
-  ...subjectCatalog
-    .slice(0, 1500)
-    .flatMap((subject) => [
-      [`/subject/assignment/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.78'],
-      [`/subject/pyq/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.78'],
-    ]),
-  ...subjectCatalog
-    .filter((subject) => !String(subject.subject_code || '').includes('/'))
-    .map((subject) => [`/subject/study-material/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.82']),
+  ...routePages.map((page) => [`/${page}/`, page === 'notifications' || page === 'assignments' || page === 'pyq' ? 'daily' : 'weekly', page === 'privacy-policy' || page === 'terms' || page === 'disclaimer' ? '0.4' : '0.9']),
 ];
-const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap
-  .map(([route, frequency, priority]) => `  <url><loc>${domain}${route}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>${frequency}</changefreq><priority>${priority}</priority></url>`)
-  .join('\n')}\n</urlset>\n`;
-await writeFile(path.join(publicDirectory, 'sitemap.xml'), sitemapXml);
+const blogEntries = [
+  ['/blog/ignou-exam-admit-card-update/', 'weekly', '0.85'],
+  ...postsList.map((post) => [`/blog/${encodeURIComponent(post.slug)}/`, 'weekly', '0.9']),
+];
+const programmeEntries = programmesList
+  .filter((programme) => programme.code && !String(programme.code).includes('/'))
+  .map((programme) => [`/programme/${encodeURIComponent(programme.code)}/`, 'weekly', '0.8']);
+const cleanSubjects = subjectCatalog.filter((subject) => subject.subject_code && !String(subject.subject_code).includes('/'));
+const studyEntries = cleanSubjects.map((subject) => [`/subject/study-material/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.82']);
+const pyqEntries = cleanSubjects.map((subject) => [`/subject/pyq/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.85']);
+const assignmentEntries = cleanSubjects.map((subject) => [`/subject/assignment/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.82']);
+const notesEntries = cleanSubjects.map((subject) => [`/subject/notes/${encodeURIComponent(subject.subject_code)}/`, 'weekly', '0.78']);
+
+await Promise.all([
+  writeFile(path.join(publicDirectory, 'sitemap-core.xml'), buildUrlset(coreEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-blog.xml'), buildUrlset(blogEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-programmes.xml'), buildUrlset(programmeEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-subjects-study.xml'), buildUrlset(studyEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-subjects-pyq.xml'), buildUrlset(pyqEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-subjects-assignment.xml'), buildUrlset(assignmentEntries)),
+  writeFile(path.join(publicDirectory, 'sitemap-subjects-notes.xml'), buildUrlset(notesEntries)),
+]);
+
+const sitemapFiles = [
+  'sitemap-core.xml',
+  'sitemap-blog.xml',
+  'sitemap-programmes.xml',
+  'sitemap-subjects-study.xml',
+  'sitemap-subjects-pyq.xml',
+  'sitemap-subjects-assignment.xml',
+  'sitemap-subjects-notes.xml',
+];
+const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapFiles
+  .map((file) => `  <sitemap><loc>${domain}/${file}</loc><lastmod>${today}</lastmod></sitemap>`)
+  .join('\n')}\n</sitemapindex>\n`;
+await writeFile(path.join(publicDirectory, 'sitemap.xml'), sitemapIndexXml);
 await writeFile(
   path.join(publicDirectory, 'robots.txt'),
   `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /data/\n\nSitemap: ${domain}/sitemap.xml\n`,
 );
 await cp(path.join(root, 'ads.txt'), path.join(publicDirectory, 'ads.txt'));
-
-if (!supabaseUrl) {
-  console.warn('Supabase is not configured. Static browsing works; forms and admin sign-in will report that setup is required.');
-}
+console.log(`Static mode enabled (Supabase runtime disabled). Built sitemap index covering ${(coreEntries.length + blogEntries.length + programmeEntries.length + studyEntries.length + pyqEntries.length + assignmentEntries.length + notesEntries.length).toLocaleString()} URLs.`);

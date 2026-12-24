@@ -10,21 +10,27 @@
       "**/node_modules/**",
       "**/*.log"
     ],
-    "rewrites": [
-      {
-        "source": "/blog/**",
-        "destination": "/blog/index.html"
-      }
-    ],
     "headers": [
       {
         "source": "/data/**",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=300" }
+          { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
         ]
       },
       {
         "source": "/assets/**",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }
+        ]
+      },
+      {
+        "source": "/search-index.json",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+        ]
+      },
+      {
+        "source": "/sitemap*.xml",
         "headers": [
           { "key": "Cache-Control", "value": "public, max-age=3600" }
         ]
@@ -36,7 +42,7 @@
           { "key": "X-Content-Type-Options", "value": "nosniff" },
           { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
           { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" },
-          { "key": "Cache-Control", "value": "no-cache" }
+          { "key": "Cache-Control", "value": "public, max-age=600" }
         ]
       }
     ]

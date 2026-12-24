@@ -1,0 +1,21 @@
+{
+  "name": "IGNOUS - IGNOU Study Materials, Assignments & PYQs",
+  "short_name": "IGNOUS",
+  "description": "Free IGNOU Assignments, PYQ Question Papers, eGyanKosh Study Materials, Notes & Student Guides.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#5B47F5",
+  "icons": [
+    {
+      "src": "/assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo-mark-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
