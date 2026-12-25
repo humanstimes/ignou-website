@@ -1,129 +1,98 @@
-# IGNOUS (ignous.in) — SEO Growth, Zero-Supabase & AdSense Content Roadmap
+# IGNOUS (ignous.in) — SEO Growth, Core Web Vitals & AdSense Roadmap
 
-> **Last Updated:** 2026-12-24 (Session 1 Completed)
-> **GSC Baseline (2026-11-25 to 2026-12-22 — 28 Days):**
-> - **Growth Trend:** 17 clicks / 735 imp (Nov 25) → **77 clicks / 1,852 imp (Dec 22)** (peak: 93 clicks / 1,708 imp on Dec 20) — **4.5x growth in 4 weeks**
-> - **Average Position:** Improved from ~12–14 down to **6.9 – 8.3**
-> - **Device Split:** Mobile 886 clicks / 22,321 imp (79%) · Desktop 193 clicks / 5,814 imp (17%) · Tablet 43 clicks / 682 imp (3.8%, highest CTR 6.30%)
-> - **Language Opportunity:** Translated results = 129 clicks / 3,082 imp (**4.19% CTR at position 5.90**)
-> - **Indexed Pages Gap:** Only **71 pages** received impressions out of **14,100+ built pages** (caused by broken duplicate canonical URLs & capped sitemap!)
+> **Last Updated:** 2026-12-25 (Session 2 / Milestone 2 Completed)
+> **GSC Traffic Baseline (2026-11-25 to 2026-12-22 — 28 Days):**
+> - **Clicks:** 17/day → **77/day** (peak 93/day) · Avg Position **6.9 – 8.3**
+> - **Device Split:** Mobile 79% · Desktop 17% · Tablet 3.8% (6.30% CTR)
+> - **Translated Results (Hindi/Regional):** 129 clicks / 3,082 imp (4.19% CTR at pos 5.90)
 
 ---
 
-## Root Causes Found & Fixed in Session 1
+## Core Web Vitals & Technical Fixes (Session 2 — 2026-12-25)
 
-1. **Supabase Free Tier Overuse (Fixed — 100% Static)**
-   - `assets/js/site.js` was calling Supabase REST API (`/rest/v1/site_content`) on **every single page load**, paginating through megabytes of JSON (`assignments.json` 3.1 MB + `subjects_catalog.json` 4.4 MB).
-   - **Fix:** Disabled runtime Supabase API calls in `scripts/prepare-static-data.mjs` and `assets/js/site.js`, stopped downloading 7.5 MB JSON on static subject/programme pages, and switched Firebase Hosting cache headers to long-lived CDN caching (`max-age=86400` / `604800`).
-   - Result: **Zero Supabase database requests & zero egress from public website visitors.**
+### Why Core Web Vitals Failed on Dec 25 PageSpeed Insights
+- **Desktop:** LCP `1.5s` ✅ · INP `85ms` ✅ · FCP `1.5s` ✅ · TTFB `0.8s` ✅ · **CLS `0.52` (field) / `0.378` (lab) ❌**
+- **Mobile:** LCP `1.8s` ✅ · INP `178ms` ✅ · FCP `1.7s` ✅ · TTFB `0.9s` · **CLS `0.86` (field) / `0.816` (lab) ❌**
+- **Exact Root Causes Found & Fixed:**
+  1. **Above-the-fold ad collapse shift:** `.ad-slot-header` sat directly above the homepage hero and collapsed via `container.hidden = true` when AdSense returned unfilled, making the entire hero jump upward by 150–300px! **Fixed:** Moved homepage ad slot **below** the hero, locked `min-height`, and stopped collapsing header slots on unfilled status.
+  2. **Dynamic JS DOM injection below hero:** `wireResourceSearch()` injected the entire search panel via JS after page paint. **Fixed:** Pre-rendered `<section id="resourceSearchPanel">` statically inside `index.astro`.
+  3. **8.5 MB wasted download on homepage:** `search-index.json` was auto-fetched on every homepage load even when nobody searched! **Fixed:** Lazy-loads ONLY on search focus/input/filter.
+  4. **Logo delivery weight:** Replaced `logo-mark.png` (47 KB, 256px) with crisp `logo-mark-96.png` (10.7 KB, 96px) across all 14,100+ pages (~37 KB saved per page load).
+  5. **Render-blocking Font Awesome CSS:** Switched to non-blocking `rel="preload"` + `<noscript>` fallback across all pages.
+  6. **Accessibility `94` → ~`98–100`:** Added `<main id="main-content">` landmark on homepage & subpages, fixed skipped heading levels (`h4` → `h3` in portal cards & footer), darkened badge contrast (`badge-amber`, `badge-blue`, `badge-green`).
+  7. **Cache lifetimes:** Extended `/assets/**` and `/favicon.ico` `Cache-Control` to 30 days (`max-age=2592000`) with `?v=3.2` cache-busting.
 
-2. **Broken Duplicate Canonical URLs Across 14,100+ Pages (Fixed)**
-   - ALL 13,708 subject pages had `<link rel="canonical" href="https://ignous.in/subject-blog/">`.
-   - ALL 388 programme pages had `<link rel="canonical" href="https://ignous.in/programme/">`.
-   - ALL 4 blog posts had `<link rel="canonical" href="https://ignous.in/post/">`.
-   - **Fix:** Replaced every page's canonical and `og:url` with its exact self-referencing URL (`/subject/<type>/<CODE>/`, `/programme/<CODE>/`, `/blog/<slug>/`).
-
-3. **Capped Sitemap (Fixed)**
-   - Old `sitemap.xml` stopped at 1,500 subjects and 250 programmes.
-   - **Fix:** Upgraded to a clean **Sitemap Index** (`sitemap.xml` → `sitemap-core.xml`, `sitemap-blog.xml`, `sitemap-programmes.xml`, `sitemap-subjects-study.xml`, `sitemap-subjects-pyq.xml`, `sitemap-subjects-assignment.xml`, `sitemap-subjects-notes.xml`) covering **all valid URLs** on the site.
-
-4. **Missing Real PYQ Download Links (Fixed)**
-   - `/subject/pyq/<CODE>/` pages only linked to generic `webservices.ignou.ac.in/Pre-Question/` even though **4 full exam sessions** sat in `csv files/`.
-   - **Fix:** Extracted `2025 jun pyq subase final_gdrive_urls.xlsx` + merged Dec 2024, June 2025, Dec 2025, June 2026 CSVs into `data/pyqs.json` (**10,531 unique verified Google Drive PYQ PDFs across 3,717 subjects**) and injected them directly into static subject HTML pages!
-
-5. **Placeholder Rickroll Link in Blog Post #1 (Fixed — AdSense Safety)**
-   - Removed placeholder YouTube URL `dQw4w9WgXcQ` from `data/posts.json`.
-
-6. **Brand Logo & Multi-Device Favicon Replacement (Completed)**
-   - Replaced all old blue graduation-cap SVG logos & favicons everywhere with your uploaded brand mark + stacked `IGNOU` lockup (`logo-mark.png`, `logo.png` 1200×630 OG image, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png`, `favicon-192x192.png`, `apple-touch-icon.png`, `site.webmanifest`, and updated SVG fallbacks).
-   - Responsive sizing tuned for **phone, tablet, and laptop**.
+### 404 Errors & Canonical Cleanup (Session 2)
+- **Custom branded `public/404.html` created** — replaces Firebase's default 404 page with your logo, search box, and links to all hubs.
+- **301 Redirects added in `firebase.json`:**
+  - `/subject-blog`, `/subject-blog/`, `/subject-blog/**` → `/pyq/` (fixes 3 of the 6 GSC 404 URLs!)
+  - `/programme`, `/programme/` → `/study-materials/`
+  - `/post`, `/post/`, `/post/**` → `/blog/`
+  - All legacy `*.php` URLs (`assignments.php`, `pyq.php`, etc.) → clean Astro routes!
+- **Schema.org `SearchAction` bug fixed:** `%7Bsearch_term_string%7D` → `{search_term_string}` across all pages (stops Google from literally crawling `/assignments/?q=%7Bsearch_term_string%7D`!).
+- **Action needed in Firebase Console:** Confirm `www.ignous.in` is configured to redirect to apex `ignous.in` inside **Firebase Console → Hosting → Custom Domains** (domain-level `www` redirect cannot be set inside `firebase.json`).
+- **About the 354 "Alternate page with proper canonical tag" URLs:** Almost all were crawled **before** the Dec 24 canonical fix or are `?programme=...` / `?subject=...` filter links pointing cleanly to their base hub. Now that self-canonicals + full sitemap index are live, re-check GSC in 2–4 weeks.
 
 ---
 
-## Multi-Session Milestone Plan
+## Multi-Session Milestone Progress
 
-### ✅ Milestone 1 — Session 1 (COMPLETED: 2026-12-24)
-**Target:** Zero Supabase egress + Fix critical SEO bugs + Brand logo rollout + 12 new AdSense-ready blog guides (16 total in `posts.json`).
+### ✅ Milestone 1 — Session 1 (DONE: 2026-12-24)
+- [x] Eliminated Supabase runtime fetching (100% static/local CDN architecture — zero free-tier egress)
+- [x] Rolled out uploaded brand logo + `IGNOU` lockup + multi-device favicons everywhere
+- [x] Fixed broken duplicate canonicals across all 14,100+ pages
+- [x] Extracted `2025 jun pyq` xlsx + built `data/pyqs.json` (**10,531 unique Google Drive PYQ PDFs across 3,717 subjects**) and injected into **9,736 subject HTML pages**
+- [x] Split `sitemap.xml` into a full 7-child Sitemap Index covering **14,134+ URLs**
+- [x] Published **12 new SEO blog articles** (16 total in `posts.json` / 17 blog URLs)
 
-- [x] Disable Supabase runtime fetching completely (100% static/local CDN architecture)
-- [x] Replace logo & favicons across all Astro pages, programme pages, subject pages, and blog pages
-- [x] Fix broken canonicals & `og:url` on all 14,100+ pages
-- [x] Build `data/pyqs.json` (10,531 verified PDFs across Dec 2024 – June 2026) and inject directly into subject HTML
-- [x] Split `sitemap.xml` into a full Sitemap Index covering every route
-- [x] Optimize titles/meta descriptions on top low-CTR hubs (`/`, `/pyq/`, `/rc-centres/`, `/notifications/`, `/assignments/`, `/study-materials/`, `/notes/`, `/blog/`)
-- [x] Remove `/blog/**` catch-all rewrite in `firebase.json` (prevents soft-404s)
-- [x] Publish **12 new human-written, GSC-targeted SEO blog articles** (total **17 blog URLs** including `ignou-exam-admit-card-update`):
-  1. `ignou-pyq-download-strategy-june-dec-tee` (targets `ignou pyq` — 500+ imp, 1.4% CTR)
-  2. `ignou-mhd-01-hindi-kavya-complete-guide-pyq-notes` (targets `mhd 1 question paper 2026` cluster)
-  3. `ignou-study-material-download-hindi-english-pdf` (targets `ignou study material` — 1,200+ imp)
-  4. `ignou-short-notes-exam-revision-7-day-plan` (targets `ignou short notes` — 34.6% CTR!)
-  5. `ignou-regional-centre-list-address-finder-guide` (targets `ignou regional centre` — 2,047 imp on `/rc-centres/`)
-  6. `ignou-maedu-programme-guide-subjects-assignments-pyq` (targets `maedu` — 253 imp, 0 clicks)
-  7. `ignou-bafhd-ba-hindi-honours-guide-syllabus-notes` (targets `bafhd` — 140 imp, 1 click)
-  8. `ignou-baegh-begc-subjects-assignments-pyq-guide` (targets `baegh`, `begc 101`, `begc 113`)
-  9. `ignou-exam-hall-documents-rules-calculator-guide` (targets `ignou exam hall me kya kya document chahiye`, calculator rules)
-  10. `ignou-samarth-login-egyankosh-not-working-solutions` (targets `ignus login`, `egyankosh not working` — 400+ imp)
-  11. `ignou-mps-ma-political-science-assignment-pyq-guide` (targets `ignou mps assignment 2026`, `mps 2nd year`)
-  12. `ignou-mcs-023-bca-mca-dbms-pyq-study-guide` (targets `mcs 23`, `mcs023`, `bca new ignou`)
-- [x] Pre-render all 16 blog post cards statically on `/blog/` (no JS needed for Googlebot)
-- [x] Build, push to GitHub, and deploy to Firebase Hosting
+### ✅ Milestone 2 — Session 2 (DONE: 2026-12-25)
+- [x] **Core Web Vitals CLS overhaul** (relocated homepage ad below hero, static search panel, locked ad heights, lazy-loaded 8.5 MB search index, 96px lightweight logo, non-blocking Font Awesome, 30-day asset caching)
+- [x] **Accessibility fixes** (`<main>` landmark, sequential `h1→h2→h3` hierarchy, stronger badge contrast)
+- [x] **Custom branded `404.html`** + **301 redirects** for all legacy `/subject-blog/`, `/programme/`, `/post/`, and `*.php` URLs
+- [x] Fixed Schema.org `SearchAction` literal URL bug (`%7Bsearch_term_string%7D` → `{search_term_string}`)
+- [x] Created **`data/rc_centres.json` (56 IGNOU Regional Centres)** and pre-rendered all 56 statically on `/rc-centres/`
+- [x] Built interactive, zero-backend **[IGNOU Grade Card & Percentage Calculator](https://ignous.in/grade-card-calculator/)** (`/grade-card-calculator/`)
+- [x] Published **15 brand-new Milestone 2 SEO articles** (**31 total in `posts.json` / 32 blog URLs!**):
+  - **10 Programme Deep-Dives:** `MSW`, `MSO`, `MCOM`, `MAEC/MEC`, `MEG`, `BSCM/BSCG`, `B.ED`, `DECE`, `PGDCA_NEW/MSCIS`, `BAHIH`
+  - **5 Hindi / Bilingual High-CTR Guides:** असाइनमेंट कैसे बनाएं, परीक्षा में पास होने के तरीके, रीजनल सेंटर कैसे पता करें, पासिंग मार्क्स व 30:70 नियम, MHD-02 to MHD-16 Hindi PYQ Hub
 
 ---
 
-### ⏳ Milestone 2 — Session 2 (NEXT SESSION)
-**Target:** High-demand Programme & Subject Hubs + Hindi/Hinglish SEO Cluster (15 new articles → 32 total blog URLs)
+### ⏳ Milestone 3 — Session 3 (NEXT SESSION)
+**Target:** Template Differentiation + Top 30 Subject-Code Deep Guides + Free Printable Assignment Front Page Generator
 
-**Why:** GSC shows huge zero-click impressions on **MSW, MSO, MCOM, MAEC, MEG, BSCM, B.Ed, DECE, PGDCA_NEW, MSCIS, BLIS**, plus **3,082 impressions in Translated Results** (Hindi/regional demand).
+**Why:** Eliminates near-duplicate content across the 4 subject page types (`/assignment/`, `/pyq/`, `/study-material/`, `/notes/`), directly solving Google's *"Crawled – currently not indexed"* warnings and raising AdSense approval confidence!
 
-- [ ] Add `data/rc_centres.json` with all 56+ verified IGNOU Regional Centres (addresses, RC codes, phones, emails, Google Maps links) so `/rc-centres/` renders **statically** (turning 2,047 imp / 0.39% CTR into 100+ monthly clicks!)
-- [ ] Write **10 Programme Deep-Dive Guides** (each 1,200+ words, linked to real PDFs & syllabus):
-  - `MSW` (MA Social Work) & `MSO` (MA Sociology — `MSO-001` to `MSO-004`)
-  - `MCOM` (`MCO-01` to `MCO-22`, synopsis & assignment guide)
-  - `MAEC` / `MEC` (MA Economics — `MEC-101`, `MEC-102`, `MEC-203`)
-  - `MEG` (MA English — `MEG-01`, `MEG-02`, `MEG-08`, `MEG-10`)
-  - `BSCM` & `BSCG` (full form, subject codes, practicals & lab rules)
-  - `B.ED` (assignments, study material in Hindi/English, teaching practice)
-  - `DECE` (`DECE-01`, `DECE-02`, `DECE-03`, project work & Odia/Hindi/English tips)
-  - `PGDCA_NEW` & `MSCIS` (`MCS-201`, `MCS-202`, practicals & PYQs)
-  - `BLIS` (Bachelor of Library & Information Science — assignments & practicals)
-  - `BAHIH` (BA History Honours — `BHIC-106`, `BHIC-108`, `BHIC-110`)
-- [ ] Write **5 Hindi / Bilingual High-CTR Guides** (capturing Devanagari & Hinglish search volume!):
-  - इग्नू असाइनमेंट 2026–27 कैसे बनाएं और जमा करें (Front Page + 90+ अंक टिप्स)
-  - इग्नू परीक्षा में पास होने के आसान तरीके (Short Notes + PYQ रणनीति)
-  - इग्नू रीजनल सेंटर और स्टडी सेंटर कैसे पता करें
-  - इग्नू का पेपर कैसा आता है? पासिंग मार्क्स और ग्रेड कार्ड नियम
-  - `MHD-02`, `MHD-03`, `MHD-04`, `MHD-07`, `MHD-10`, `MHD-11` PYQ & Notes Hub (Hindi)
-- [ ] Add interactive **IGNOU Grade Card / Percentage Calculator** (pure client-side JS tool — massive backlink & repeat-visit magnet!)
-
----
-
-### ⏳ Milestone 3 — Session 3
-**Target:** Top 50 High-Search Subject Code Deep-Dive Articles + Internal Linking Boost (Total: 60–80+ guides)
-
-- [ ] Differentiate `/subject/assignment/`, `/subject/pyq/`, `/subject/study-material/`, and `/subject/notes/` templates so Google does **not** see near-duplicate content across the 4 tabs (huge crawl-budget & helpful-content win for AdSense!)
-- [ ] Publish **20–25 Subject-Specific Deep Guides** for the exact codes showing up in GSC (e.g., `MHD-02`..`MHD-16`, `BEGC-102`, `BEGC-105`, `BEGC-107`, `BEGC-110`, `BEGC-112`, `BEGC-113`, `BEGE-142`, `BEGE-144`, `BEGG-174`, `BPAC-104`, `BPAC-111`, `BCS-40`, `BCS-151`, `MCS-202`, `BSOC-110`, `BPCS-183`, `MANI-003`, `BANS-183`, `BANS-184`, `MTTM-009`, `MCOP-001`)
-- [ ] Add **BreadcrumbList** JSON-LD across all subject & programme pages
-- [ ] Optimize **Assignment Front Page Generator** (free printable PDF/HTML tool inside `/assignments/` — huge organic traffic + social sharing!)
+- [ ] Differentiate `/subject/assignment/`, `/subject/pyq/`, `/subject/study-material/`, and `/subject/notes/` layouts so each tab has **unique primary content & H2 structure** (no duplicate boilerplate!)
+- [ ] Build free interactive **[IGNOU Assignment Front Page Generator](/assignment-front-page/)** (fill details → instant printable A4 PDF via browser print — huge organic traffic & WhatsApp sharing magnet!)
+- [ ] Publish **15–20 High-Demand Subject Deep Guides** targeting exact GSC queries:
+  - `BEGC-101`, `BEGC-102`, `BEGC-105`, `BEGC-107`, `BEGC-110`, `BEGC-112`, `BEGC-113`
+  - `BEGE-142`, `BEGE-144`, `BEGG-174`, `BPAC-104`, `BPAC-111`
+  - `BCS-40`, `BCS-151`, `MCS-202`, `BSOC-110`, `BPCS-183`
+  - `BLIS` (Bachelor of Library & Information Science) complete guide
+  - `BANS-183`, `BANS-184`, `MANI-003`, `MTTM-009`, `MCOP-001`
+- [ ] Add `BreadcrumbList` JSON-LD across all 13,708 subject & 388 programme pages
+- [ ] Add lightweight `noindex, follow` review check for ultra-thin subject pages (0 assignments + 0 PYQs + 0 units)
 
 ---
 
 ### ⏳ Milestone 4 — Session 4
-**Target:** AdSense Revenue Optimization, Core Web Vitals & Search Console Check-In
+**Target:** AdSense Revenue Optimization, Sticky Mobile Quick-Bar & Fresh GSC Check-In
 
-- [ ] Review fresh 28-day GSC report after Session 1–3 deployments (compare indexed pages, CTR, top movers, impressions)
-- [ ] Prune/noindex ultra-thin subject pages that have zero assignments, zero PYQs, and zero study material units (maximizes domain quality score for Google AdSense!)
-- [ ] Verify AdSense policy checklist:
-  - Clear `About Us`, `Contact`, `Privacy Policy`, `Terms`, `Disclaimer` linked in footer
-  - Original value-added editorial content on every monetized landing page (no thin download-only pages)
-  - Fast mobile CLS/LCP with reserved ad container heights
-  - `ads.txt` verified at `https://ignous.in/ads.txt`
-- [ ] Add sticky mobile bottom quick-bar (Assignments · PYQs · Books · Notes) for return-visit retention
+- [ ] Compare new 28-day GSC report & PageSpeed Insights (verify CLS `< 0.1` green pass in CrUX 28-day field data!)
+- [ ] Check `"Not found (404)"` & `"Crawled – currently not indexed"` validation progress in GSC
+- [ ] Add clean, zero-CLS **sticky mobile bottom quick-nav** (Home · Assignments · PYQs · Books · Calc) for higher return visits & pages/session
+- [ ] Add Hindi versions of top 5 remaining programme guides (`BAG`, `BCOMG`, `MSW`, `MPS`, `MSO`)
+- [ ] Audit AdSense policy readiness (About, Contact, Privacy Policy, Terms, Disclaimer, `ads.txt`, E-E-A-T editorial credits)
 
 ---
 
-## Quick Resume Checklist for Next Session
+## Quick Resume Command for Next Session
 
-When you come back next session, just tell me:
-> **"Continue SEO_CONTENT_ROADMAP.md — let's execute Milestone 2."**
+When you come back next time, just say:
+> **"Continue SEO_CONTENT_ROADMAP.md — let's execute Milestone 3."**
 
-And remember after this deployment to **submit the new `https://ignous.in/sitemap.xml` inside Google Search Console → Sitemaps** so Google immediately discovers all 7 child sitemaps and re-crawls the fixed canonical URLs!
+And remember after this deployment:
+1. Check **PageSpeed Insights** on `https://ignous.in/` to confirm the new lab CLS dropped sharply!
+2. In **Google Search Console**, click **"Validate Fix"** on **Not found (404)** and re-submit `https://ignous.in/sitemap.xml`!
+3. In **Firebase Console → Hosting → Custom Domains**, make sure `www.ignous.in` redirects to `ignous.in`.

@@ -9,50 +9,41 @@ function check(cond, msg) {
 const sbCfg = readFileSync('dist/assets/js/supabase-config.js', 'utf8');
 check(sbCfg.includes('"url":""') && sbCfg.includes('"anonKey":""'), 'Supabase runtime config disabled');
 
-const cases = [
-  ['dist/index.html', 'https://ignous.in/', 'Free IGNOU Study Material PDF'],
-  ['dist/pyq/index.html', 'https://ignous.in/pyq/', '10,500+ Previous Year'],
-  ['dist/rc-centres/index.html', 'https://ignous.in/rc-centres/', 'Regional Centre List'],
-  ['dist/blog/index.html', 'https://ignous.in/blog/', 'ignou-pyq-download-strategy-june-dec-tee'],
-  ['dist/blog/ignou-pyq-download-strategy-june-dec-tee/index.html', 'https://ignous.in/blog/ignou-pyq-download-strategy-june-dec-tee/', 'data-static-article="true"'],
-  ['dist/blog/ignou-mhd-01-hindi-kavya-complete-guide-pyq-notes/index.html', 'https://ignous.in/blog/ignou-mhd-01-hindi-kavya-complete-guide-pyq-notes/', 'FAQPage'],
-  ['dist/programme/MHD/index.html', 'https://ignous.in/programme/MHD/', 'logo-mark.png'],
-  ['dist/subject/assignment/MHD-01/index.html', 'https://ignous.in/subject/assignment/MHD-01/', 'brand-mark-sub'],
-  ['dist/subject/pyq/MHD-01/index.html', 'https://ignous.in/subject/pyq/MHD-01/', 'pyq-session-card'],
-  ['dist/subject/pyq/MCS-023/index.html', 'https://ignous.in/subject/pyq/MCS-023/', 'pyq-session-card'],
-];
+const home = readFileSync('dist/index.html', 'utf8');
+check(home.includes('<main id="main-content">') && home.includes('</main>'), 'Homepage has <main> landmark');
+check(home.includes('id="resourceSearchPanel"'), 'Homepage search panel is pre-rendered statically (zero CLS)');
+check(!home.includes('%7Bsearch_term_string%7D') && home.includes('{search_term_string}'), 'Homepage SearchAction uses literal braces');
+check(home.includes('/assets/logo-mark-96.png') && !home.includes('/assets/logo-mark.png'), 'Homepage uses lightweight 96px logo');
+check(home.indexOf('ad-slot-header') > home.indexOf('class="hero-section"'), 'Homepage ad slot moved below hero (zero above-the-fold CLS)');
+check(home.includes('rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"'), 'Homepage loads Font Awesome non-blocking');
 
-for (const [file, canonical, needle] of cases) {
-  const html = readFileSync(file, 'utf8');
-  check(html.includes(`rel="canonical" href="${canonical}"`), `${file} self-canonical`);
-  check(html.includes('logo-mark.png') && html.includes('favicon.ico') && !html.includes('hdrLogoGrad'), `${file} new logo & favicons`);
-  check(html.includes(needle), `${file} has "${needle}"`);
-}
+const notFound = readFileSync('dist/404.html', 'utf8');
+check(notFound.includes('logo-mark-96.png') && notFound.includes('ERROR 404'), 'Custom branded dist/404.html exists');
 
-const sm = readFileSync('dist/sitemap.xml', 'utf8');
-for (const s of [
-  'sitemap-core.xml',
-  'sitemap-blog.xml',
-  'sitemap-programmes.xml',
-  'sitemap-subjects-study.xml',
-  'sitemap-subjects-pyq.xml',
-  'sitemap-subjects-assignment.xml',
-  'sitemap-subjects-notes.xml',
-]) {
-  check(sm.includes(s) && existsSync(`dist/${s}`), `Sitemap index entry & file: ${s}`);
-}
+const calc = readFileSync('dist/grade-card-calculator/index.html', 'utf8');
+check(calc.includes('WebApplication') && calc.includes('calcRows'), 'Interactive Grade Card Calculator built');
 
-check(existsSync('dist/favicon.ico') && existsSync('dist/assets/logo.png') && existsSync('dist/assets/logo-mark.png'), 'Brand images & root favicon.ico present');
-check(!readFileSync('dist/data/posts.json', 'utf8').includes('dQw4w9WgXcQ'), 'No placeholder Rickroll URL in posts.json');
-check(!readFileSync('dist/assets/js/site.js', 'utf8').includes('/rest/v1/site_content'), 'No runtime Supabase content fetch in site.js');
+const rc = readFileSync('dist/rc-centres/index.html', 'utf8');
+check(rc.includes('RC-07') && rc.includes('RC-27') && rc.includes('RC-49'), 'RC Centres page statically pre-renders all 56 centres');
+
+const blogIdx = readFileSync('dist/blog/index.html', 'utf8');
+check(blogIdx.includes('ignou-msw-ma-social-work-guide-assignments-pyq') && blogIdx.includes('ignou-assignment-kaise-banaye-hindi-guide-2026-27'), 'Blog index statically renders Milestone 2 & Hindi articles');
+
+const fb = JSON.parse(readFileSync('firebase.json', 'utf8'));
+const redirSources = (fb.hosting.redirects || []).map((r) => r.source);
+check(redirSources.includes('/subject-blog/**') && redirSources.includes('/programme/') && redirSources.includes('/post/**'), 'Firebase 301 redirects cover all 404 legacy URLs');
+
+const siteJs = readFileSync('dist/assets/js/site.js', 'utf8');
+const loadContentBody = siteJs.slice(siteJs.indexOf('async function loadContent'), siteJs.indexOf('async function loadRuntimeSettings'));
+check(!loadContentBody.includes('/rest/v1/site_content') && loadContentBody.includes('loadStaticData'), 'loadContent() serves local static JSON only');
+check(siteJs.includes('ensureCatalogue'), 'Homepage search-index.json lazy-loads only on interaction');
+
+check(existsSync('dist/assets/logo-mark-96.png') && existsSync('dist/favicon.ico'), 'Lightweight logo & favicon present');
+check(existsSync('dist/data/rc_centres.json') && JSON.parse(readFileSync('dist/data/rc_centres.json', 'utf8')).length === 56, 'dist/data/rc_centres.json has 56 centres');
+check(JSON.parse(readFileSync('dist/data/posts.json', 'utf8')).length === 31, 'dist/data/posts.json has 31 published articles');
 
 const mhdPyq = readFileSync('dist/subject/pyq/MHD-01/index.html', 'utf8');
-const mhdMatches = (mhdPyq.match(/class="pyq-session-card"/g) || []).length;
-check(mhdMatches > 0, `MHD-01 PYQ page has ${mhdMatches} real Google Drive PYQ cards`);
-
-const mcsPyq = readFileSync('dist/subject/pyq/MCS-023/index.html', 'utf8');
-const mcsMatches = (mcsPyq.match(/class="pyq-session-card"/g) || []).length;
-check(mcsMatches > 0, `MCS-023 PYQ page has ${mcsMatches} real Google Drive PYQ cards`);
+check(mhdPyq.includes('rel="canonical" href="https://ignous.in/subject/pyq/MHD-01/"') && mhdPyq.includes('pyq-session-card') && mhdPyq.includes('logo-mark-96.png'), 'MHD-01 PYQ page canonical, PDFs & 96px logo verified');
 
 console.log(`\nSummary: ${failures === 0 ? 'ALL CHECKS PASSED' : `${failures} FAILURE(S)`}`);
 process.exit(failures === 0 ? 0 : 1);

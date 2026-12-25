@@ -41,8 +41,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="/assets/css/style.css?v=3.1">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="/assets/css/style.css?v=3.2">
 
     
     <!-- Schema.org JSON-LD for IGNOU SEO -->
@@ -71,7 +72,7 @@
           "publisher": {"@id": "https://ignous.in/#organization"},
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://ignous.in/assignments/?q=%7Bsearch_term_string%7D",
+            "target": "https://ignous.in/assignments/?q={search_term_string}",
             "query-input": "required name=search_term_string"
           }
         }
@@ -107,7 +108,7 @@
             <a href="/" class="site-brand">
                 <span class="dynamic-logo-wrap" aria-label="IGNOUS Logo">
         <span class="brand-mark-stack">
-            <img src="/assets/logo-mark.png" alt="IGNOUS logo" class="brand-logo-img" width="38" height="38" decoding="async">
+            <img src="/assets/logo-mark-96.png" alt="IGNOUS logo" class="brand-logo-img" width="38" height="38" decoding="async">
             <span class="brand-mark-sub">IGNOU</span>
         </span>
         <span class="dynamic-logo-text">
@@ -480,7 +481,7 @@
             <!-- SEO Quick Silo Links for Google Crawlers -->
             <div class="seo-silo-box">
                 <div class="seo-silo-group">
-                    <h4>Popular IGNOU Programme Assignments 2026-27:</h4>
+                    <h3>Popular IGNOU Programme Assignments 2026-27:</h3>
                     <div class="seo-tag-cloud">
                                                 <a href="/programme/BAG/">IGNOU BAG Assignments & PYQ</a>
                                                 <a href="/programme/BCOMG/">IGNOU BCOMG Assignments & PYQ</a>
@@ -538,7 +539,7 @@
                     <a href="/" class="footer-brand">
                     <span class="dynamic-logo-wrap dynamic-logo-footer" aria-label="IGNOUS Logo">
         <span class="brand-mark-stack">
-            <img src="/assets/logo-mark.png" alt="IGNOUS logo" class="brand-logo-img" width="38" height="38" decoding="async">
+            <img src="/assets/logo-mark-96.png" alt="IGNOUS logo" class="brand-logo-img" width="38" height="38" decoding="async">
             <span class="brand-mark-sub">IGNOU</span>
         </span>
         <span class="dynamic-logo-text">
@@ -557,7 +558,7 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>IGNOU Study Hub</h4>
+                    <h3>IGNOU Study Hub</h3>
                     <ul class="footer-links">
                         <li><a href="/assignments/">IGNOU Assignments 2026-27</a></li>
                         <li><a href="/pyq/">IGNOU PYQ Question Papers (2,700+)</a></li>
@@ -569,7 +570,7 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Student Services</h4>
+                    <h3>Student Services</h3>
                     <ul class="footer-links">
                         <li><a href="/notifications/">IGNOU Latest Notifications</a></li>
                         <li><a href="/blog/">IGNOU Exam Tips & Blogs</a></li>
@@ -584,7 +585,7 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Legal & Admin</h4>
+                    <h3>Legal & Admin</h3>
                     <ul class="footer-links">
                         <li><a href="/privacy-policy/">Privacy Policy (AdSense Ready)</a></li>
                         <li><a href="/disclaimer/">Disclaimer</a></li>

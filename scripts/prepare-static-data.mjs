@@ -71,6 +71,7 @@ const routePages = [
   'contact',
   'disclaimer',
   'faq',
+  'grade-card-calculator',
   'help-center',
   'ignou-links',
   'notes',

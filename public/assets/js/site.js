@@ -94,62 +94,44 @@
 
     function wireResourceSearch() {
         if (window.location.pathname !== '/') return;
-        const hero = document.querySelector('.hero-section');
-        if (!hero) return;
-
-        const panel = document.createElement('section');
-        panel.className = 'resource-search-panel';
-        panel.setAttribute('aria-labelledby', 'resourceSearchHeading');
-        panel.innerHTML = `
-            <style>
-                .resource-search-panel{max-width:1120px;margin:28px auto 36px;padding:24px;background:#fff;border:1px solid #dce5f2;border-radius:18px;box-shadow:0 12px 34px rgba(30,58,138,.08)}
-                .resource-search-panel h2{margin:0 0 6px;color:#1e3a8a;font-size:clamp(1.35rem,3vw,1.8rem)}
-                .resource-search-panel p{margin:0 0 16px;color:#52627a}
-                .resource-search-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:16px 0}
-                .resource-search-controls input[type=search]{width:100%;min-height:48px;padding:10px 14px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
-                .resource-search-controls button{min-height:48px;padding:0 20px;border:0;border-radius:10px;background:#1e3a8a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
-                .resource-filter-groups{display:flex;flex-wrap:wrap;gap:12px 24px;margin:12px 0}
-                .resource-filter-group{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
-                .resource-filter-group strong{font-size:.9rem;color:#334155}
-                .resource-filter-group label{display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:#334155;cursor:pointer}
-                .resource-search-status{min-height:24px;margin:14px 0!important;font-size:.92rem}
-                .resource-search-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
-                .resource-result{padding:15px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc}
-                .resource-result h3{margin:8px 0;font-size:1rem;line-height:1.4}
-                .resource-result p{margin:0 0 10px;font-size:.88rem;line-height:1.5}
-                .resource-result a{color:#1e3a8a;font-weight:700}
-                .resource-result-type{display:inline-block;padding:3px 8px;background:#e8efff;color:#1e3a8a;border-radius:99px;font-size:.75rem;font-weight:700}
-                .resource-result-links{display:flex;flex-wrap:wrap;gap:12px}
-                @media(max-width:560px){.resource-search-panel{margin:20px 14px;padding:18px}.resource-search-controls{grid-template-columns:1fr}.resource-search-controls button{width:100%}}
-            </style>
-            <h2 id="resourceSearchHeading">Find IGNOU study resources</h2>
-            <p>Search by subject code, course name, programme, or Regional Centre. Choose the resource types you need.</p>
-            <form class="resource-search-controls" role="search">
-                <input type="search" name="resource-q" aria-label="Search IGNOU resources" placeholder="Try MEG-01, MPS-003, assignments, or a centre name">
-                <button type="submit">Search resources</button>
-            </form>
-            <div class="resource-filter-groups">
-                <fieldset class="resource-filter-group" style="border:0;padding:0;margin:0">
-                    <legend style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Resource types</legend>
-                    <strong>Resource types:</strong>
-                    <label><input type="checkbox" data-resource-type="assignments"> Assignments</label>
-                    <label><input type="checkbox" data-resource-type="pyq"> PYQs</label>
-                    <label><input type="checkbox" data-resource-type="books"> Study materials</label>
-                    <label><input type="checkbox" data-resource-type="notes"> Notes</label>
-                    <label><input type="checkbox" data-resource-type="articles"> Guides</label>
-                    <label><input type="checkbox" data-resource-type="centres"> RC centres</label>
-                </fieldset>
-                <fieldset class="resource-filter-group" style="border:0;padding:0;margin:0">
-                    <legend style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Solution availability</legend>
-                    <strong>Solutions:</strong>
-                    <label><input type="checkbox" data-resource-status="solved"> Solved / solution available</label>
-                    <label><input type="checkbox" data-resource-status="unsolved"> Unsolved / question paper only</label>
-                </fieldset>
-            </div>
-            <p class="resource-search-status" role="status" aria-live="polite">Enter a subject code or keyword to search the resource catalogue.</p>
-            <div class="resource-search-results"></div>
-        `;
-        hero.insertAdjacentElement('afterend', panel);
+        let panel = document.getElementById('resourceSearchPanel');
+        if (!panel) {
+            const hero = document.querySelector('.hero-section');
+            if (!hero) return;
+            panel = document.createElement('section');
+            panel.id = 'resourceSearchPanel';
+            panel.className = 'resource-search-panel';
+            panel.setAttribute('aria-labelledby', 'resourceSearchHeading');
+            panel.innerHTML = `
+                <h2 id="resourceSearchHeading">Find IGNOU study resources</h2>
+                <p>Search by subject code, course name, programme, or Regional Centre. Choose the resource types you need.</p>
+                <form class="resource-search-controls" role="search">
+                    <input type="search" name="resource-q" aria-label="Search IGNOU resources" placeholder="Try MEG-01, MPS-003, assignments, or a centre name">
+                    <button type="submit">Search resources</button>
+                </form>
+                <div class="resource-filter-groups">
+                    <fieldset class="resource-filter-group" style="border:0;padding:0;margin:0">
+                        <legend class="sr-only">Resource types</legend>
+                        <strong>Resource types:</strong>
+                        <label><input type="checkbox" data-resource-type="assignments"> Assignments</label>
+                        <label><input type="checkbox" data-resource-type="pyq"> PYQs</label>
+                        <label><input type="checkbox" data-resource-type="books"> Study materials</label>
+                        <label><input type="checkbox" data-resource-type="notes"> Notes</label>
+                        <label><input type="checkbox" data-resource-type="articles"> Guides</label>
+                        <label><input type="checkbox" data-resource-type="centres"> RC centres</label>
+                    </fieldset>
+                    <fieldset class="resource-filter-group" style="border:0;padding:0;margin:0">
+                        <legend class="sr-only">Solution availability</legend>
+                        <strong>Solutions:</strong>
+                        <label><input type="checkbox" data-resource-status="solved"> Solved / solution available</label>
+                        <label><input type="checkbox" data-resource-status="unsolved"> Unsolved / question paper only</label>
+                    </fieldset>
+                </div>
+                <p class="resource-search-status" role="status" aria-live="polite">Enter a subject code or keyword to search the resource catalogue.</p>
+                <div class="resource-search-results"></div>
+            `;
+            hero.insertAdjacentElement('afterend', panel);
+        }
 
         const form = panel.querySelector('form');
         const input = form.elements.namedItem('resource-q');
@@ -216,32 +198,56 @@
             }
         };
 
-        form.addEventListener('submit', (event) => {
+        // Lazy-load 8.5MB search-index.json ONLY when user actually searches or has ?q=
+        // Prevents huge wasted download & main-thread blocking on homepage initial load!
+        let loadingPromise = null;
+        const ensureCatalogue = () => {
+            if (catalogue.length) return Promise.resolve(catalogue);
+            if (!loadingPromise) {
+                status.textContent = 'Loading IGNOU resource catalogue...';
+                loadingPromise = fetch('/search-index.json')
+                    .then((response) => {
+                        if (!response.ok) throw new Error(`Resource catalogue could not be loaded (${response.status}).`);
+                        return response.json();
+                    })
+                    .then((data) => {
+                        if (!Array.isArray(data)) throw new Error('Resource catalogue has an invalid format.');
+                        catalogue = data;
+                        return data;
+                    })
+                    .catch((error) => {
+                        console.error('Loading the resource search catalogue failed:', error);
+                        status.textContent = 'The resource search is temporarily unavailable. Please try the links below.';
+                        loadingPromise = null;
+                        return [];
+                    });
+            }
+            return loadingPromise;
+        };
+
+        form.addEventListener('submit', async (event) => {
             event.preventDefault();
             const nextUrl = new URL(window.location.href);
             if (input.value.trim()) nextUrl.searchParams.set('q', input.value.trim());
             else nextUrl.searchParams.delete('q');
             window.history.replaceState({}, '', `${nextUrl.pathname}${nextUrl.search}${nextUrl.hash}`);
+            await ensureCatalogue();
             renderResults();
         });
-        input.addEventListener('input', renderResults);
-        panel.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
-            checkbox.addEventListener('change', renderResults);
+        input.addEventListener('focus', () => { ensureCatalogue(); }, { once: true });
+        input.addEventListener('input', async () => {
+            if (!catalogue.length) await ensureCatalogue();
+            renderResults();
         });
-        fetch('/search-index.json')
-            .then((response) => {
-                if (!response.ok) throw new Error(`Resource catalogue could not be loaded (${response.status}).`);
-                return response.json();
-            })
-            .then((data) => {
-                if (!Array.isArray(data)) throw new Error('Resource catalogue has an invalid format.');
-                catalogue = data;
-                if (input.value) renderResults();
-            })
-            .catch((error) => {
-                console.error('Loading the resource search catalogue failed:', error);
-                status.textContent = 'The resource search is temporarily unavailable. Please try the links below.';
+        panel.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
+            checkbox.addEventListener('change', async () => {
+                if (!catalogue.length) await ensureCatalogue();
+                renderResults();
             });
+        });
+        if (input.value) {
+            ensureCatalogue().then(() => renderResults());
+        }
     }
 
     function wireRCCentres() {
@@ -500,6 +506,7 @@
         placements.forEach((placement) => {
             document.querySelectorAll(placement.selector).forEach((container) => {
                 if (container.dataset.adsenseMounted === 'true') return;
+                const fallbackMarkup = container.innerHTML;
                 const ad = document.createElement('ins');
                 ad.className = 'adsbygoogle';
                 ad.style.display = 'block';
@@ -511,12 +518,20 @@
                     ad.style.textAlign = 'center';
                     ad.dataset.adLayout = 'in-article';
                 }
-                const collapseUnfilledAd = () => {
+                const restoreFallbackOnUnfilled = () => {
                     if (ad.dataset.adStatus !== 'unfilled') return;
-                    container.hidden = true;
+                    // Never collapse above-the-fold containers (causes huge CLS spikes).
+                    // Restore compact placeholder instead so page geometry stays locked.
+                    if (placement.selector === '.ad-slot-header' && fallbackMarkup) {
+                        container.innerHTML = fallbackMarkup;
+                        container.classList.add('ad-placeholder-box');
+                    } else {
+                        container.style.minHeight = '0';
+                        container.hidden = true;
+                    }
                     adStatusObserver.disconnect();
                 };
-                const adStatusObserver = new MutationObserver(collapseUnfilledAd);
+                const adStatusObserver = new MutationObserver(restoreFallbackOnUnfilled);
                 adStatusObserver.observe(ad, {
                     attributes: true,
                     attributeFilter: ['data-ad-status']
@@ -526,11 +541,12 @@
                 container.dataset.adsenseMounted = 'true';
                 try {
                     (window.adsbygoogle = window.adsbygoogle || []).push({});
-                    collapseUnfilledAd();
+                    restoreFallbackOnUnfilled();
                 } catch (error) {
                     adStatusObserver.disconnect();
+                    container.innerHTML = fallbackMarkup;
+                    container.classList.add('ad-placeholder-box');
                     container.dataset.adsenseMounted = 'false';
-                    console.warn('AdSense could not initialize this placement:', error);
                 }
             });
         });

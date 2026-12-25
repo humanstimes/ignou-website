@@ -10,6 +10,34 @@
       "**/node_modules/**",
       "**/*.log"
     ],
+    "redirects": [
+      { "source": "/subject-blog", "destination": "/pyq/", "type": 301 },
+      { "source": "/subject-blog/", "destination": "/pyq/", "type": 301 },
+      { "source": "/subject-blog/**", "destination": "/pyq/", "type": 301 },
+      { "source": "/programme", "destination": "/study-materials/", "type": 301 },
+      { "source": "/programme/", "destination": "/study-materials/", "type": 301 },
+      { "source": "/post", "destination": "/blog/", "type": 301 },
+      { "source": "/post/", "destination": "/blog/", "type": 301 },
+      { "source": "/post/**", "destination": "/blog/", "type": 301 },
+      { "source": "/index.php", "destination": "/", "type": 301 },
+      { "source": "/assignments.php", "destination": "/assignments/", "type": 301 },
+      { "source": "/pyq.php", "destination": "/pyq/", "type": 301 },
+      { "source": "/study-materials.php", "destination": "/study-materials/", "type": 301 },
+      { "source": "/notes.php", "destination": "/notes/", "type": 301 },
+      { "source": "/blog.php", "destination": "/blog/", "type": 301 },
+      { "source": "/rc-centres.php", "destination": "/rc-centres/", "type": 301 },
+      { "source": "/notifications.php", "destination": "/notifications/", "type": 301 },
+      { "source": "/faq.php", "destination": "/faq/", "type": 301 },
+      { "source": "/about.php", "destination": "/about/", "type": 301 },
+      { "source": "/contact.php", "destination": "/contact/", "type": 301 },
+      { "source": "/support.php", "destination": "/support/", "type": 301 },
+      { "source": "/help-center.php", "destination": "/help-center/", "type": 301 },
+      { "source": "/ignou-links.php", "destination": "/ignou-links/", "type": 301 },
+      { "source": "/videos.php", "destination": "/videos/", "type": 301 },
+      { "source": "/privacy-policy.php", "destination": "/privacy-policy/", "type": 301 },
+      { "source": "/terms.php", "destination": "/terms/", "type": 301 },
+      { "source": "/disclaimer.php", "destination": "/disclaimer/", "type": 301 }
+    ],
     "headers": [
       {
         "source": "/data/**",
@@ -20,7 +48,13 @@
       {
         "source": "/assets/**",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }
+          { "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }
+        ]
+      },
+      {
+        "source": "/favicon.ico",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=2592000" }
         ]
       },
       {
