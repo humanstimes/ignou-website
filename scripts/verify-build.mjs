@@ -40,7 +40,26 @@ check(siteJs.includes('ensureCatalogue'), 'Homepage search-index.json lazy-loads
 
 check(existsSync('dist/assets/logo-mark-96.png') && existsSync('dist/favicon.ico'), 'Lightweight logo & favicon present');
 check(existsSync('dist/data/rc_centres.json') && JSON.parse(readFileSync('dist/data/rc_centres.json', 'utf8')).length === 56, 'dist/data/rc_centres.json has 56 centres');
-check(JSON.parse(readFileSync('dist/data/posts.json', 'utf8')).length === 31, 'dist/data/posts.json has 31 published articles');
+check(JSON.parse(readFileSync('dist/data/posts.json', 'utf8')).length === 36, 'dist/data/posts.json has 36 published articles');
+
+const m3Slugs = [
+  'ignou-mps-003-india-democracy-development-guide-books-pyq',
+  'ignou-bans-184-public-health-epidemiology-guide-books-pyq',
+  'ignou-bpac-104-state-district-administration-guide-books-pyq',
+  'ignou-begc-102-european-classical-literature-guide-books-pyq',
+  'ignou-bevae-181-environmental-studies-aecc-guide-books-pyq',
+];
+const smBlog = readFileSync('dist/sitemap-blog.xml', 'utf8');
+for (const slug of m3Slugs) {
+  const html = readFileSync(`dist/blog/${slug}/index.html`, 'utf8');
+  const jm = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  const parsed = JSON.parse(jm[1]);
+  const types = parsed['@graph'].map((x) => x['@type']).sort().join(',');
+  check(html.includes(`rel="canonical" href="https://ignous.in/blog/${slug}/"`), `${slug} self-canonical`);
+  check(types === 'BlogPosting,BreadcrumbList,Course,FAQPage,LearningResource', `${slug} 5-type Schema.org (${types})`);
+  check(html.includes('egyankosh.ac.in/bitstream/') && html.includes('drive.google.com/file/d/'), `${slug} real eGyanKosh & Drive PYQ links`);
+  check(smBlog.includes(slug) && blogIdx.includes(slug), `${slug} listed in sitemap-blog.xml & /blog/`);
+}
 
 const mhdPyq = readFileSync('dist/subject/pyq/MHD-01/index.html', 'utf8');
 check(mhdPyq.includes('rel="canonical" href="https://ignous.in/subject/pyq/MHD-01/"') && mhdPyq.includes('pyq-session-card') && mhdPyq.includes('logo-mark-96.png'), 'MHD-01 PYQ page canonical, PDFs & 96px logo verified');
